@@ -101,6 +101,11 @@ h2 { font-size: 1.2rem; margin-top: 28px; }
 
 .links { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: .88rem; }
 .links a { white-space: nowrap; }
+.links .copy-line {
+  font: inherit; font-size: inherit; padding: 0; border: 0; background: none; cursor: pointer;
+  color: var(--t6-green); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; white-space: nowrap;
+}
+.links .copy-line:hover { text-decoration-thickness: 2px; }
 
 .absents { margin-top: 20px; color: var(--text-2); font-size: .92rem; }
 .absents li { margin: 2px 0; }

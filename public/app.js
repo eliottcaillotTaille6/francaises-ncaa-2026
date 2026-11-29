@@ -105,8 +105,36 @@ function gameLinks(g, team, line) {
   const clips = clipLinks(g, line);
   return [...out, ...youtubeLinks(g), ...clips];
 }
+// Bouton « Ligne » : la ligne de stats en français, copiée dans le presse-papiers (« 15 points à 4/8 au tir dont 2/2
+// à 3 points, 8 rebonds, 3 passes décisives, 2 interceptions et 1 contre en 18 minutes »). Les valeurs nulles sont
+// omises (sauf les points) ; les lancers francs ne sont pas cités.
+function statLine(s) {
+  const n = (x) => Number(x) || 0;
+  const pl = (v, one, many) => `${v} ${v > 1 ? many : one}`;
+  let head = pl(n(s.pts), 'point', 'points');
+  if (n(s.fga)) head += ` à ${n(s.fgm)}/${n(s.fga)} au tir${n(s.tpa) ? ` dont ${n(s.tpm)}/${n(s.tpa)} à 3 points` : ''}`;
+  const parts = [head];
+  for (const [v, one, many] of [[s.reb, 'rebond', 'rebonds'], [s.ast, 'passe décisive', 'passes décisives'],
+    [s.stl, 'interception', 'interceptions'], [s.blk, 'contre', 'contres']]) if (n(v)) parts.push(pl(n(v), one, many));
+  const txt = parts.length > 1 ? `${parts.slice(0, -1).join(', ')} et ${parts.at(-1)}` : parts[0];
+  const m = Math.round(n(s.min));
+  return m ? `${txt} en ${pl(m, 'minute', 'minutes')}` : txt;
+}
+const lineButton = (line) => (line?.status === 'played' && line.stats
+  ? `<button type="button" class="copy-line" data-line="${esc(statLine(line.stats))}" title="Copier : ${esc(statLine(line.stats))}">Ligne</button>` : '');
+document.addEventListener('click', async (e) => {
+  const b = e.target.closest?.('.copy-line');
+  if (!b) return;
+  try {
+    await navigator.clipboard.writeText(b.dataset.line);
+    b.textContent = 'Copiée ✓';
+  } catch {
+    b.textContent = 'Copie impossible';
+  }
+  setTimeout(() => { b.textContent = 'Ligne'; }, 1500);
+});
 const linksHTML = (g, team, line) =>
-  `<div class="links">${gameLinks(g, team, line).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener"${l.title ? ` title="${esc(l.title)}"` : ''}>${esc(l.label)}</a>`).join('')}</div>`;
+  `<div class="links">${gameLinks(g, team, line).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener"${l.title ? ` title="${esc(l.title)}"` : ''}>${esc(l.label)}</a>`).join('')}${lineButton(line)}</div>`;
 
 // ---------- calculs ----------
 function perspective(g, team) {
