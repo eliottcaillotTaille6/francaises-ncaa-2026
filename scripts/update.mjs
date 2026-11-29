@@ -314,7 +314,7 @@ if (channel) {
   };
   for (const g of games.values()) {
     // vidéos trouvées avant le classement match complet / résumé : classement d'après le titre
-    if (g.youtube?.url && !g.youtube.kind) g.youtube.kind = youtube.videoKind(g.youtube.title, g.youtube.duration_s);
+    if (g.youtube?.url && (!g.youtube.kind || g.youtube.kind === 'other')) g.youtube.kind = youtube.videoKind(g.youtube.title, g.youtube.duration_s);
     if (g.youtube?.url) continue;
     if (g.date_et < addDays(today, -10) && !dates.includes(g.date_et)) continue;
     try {

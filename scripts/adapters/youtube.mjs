@@ -28,13 +28,16 @@ function seconds(text) {
 }
 
 /**
- * « full » : match complet, sûr (titre « Full Game » et, si la durée est connue, au moins 45 min : 4 × 10 min de jeu, temps morts coupés).
+ * « full » : match complet (titre « Full Game » et, si la durée est connue, au moins 45 min : 4 × 10 min de jeu,
+ * temps morts coupés ; ou, sans « Full Game » dans le titre, au moins 45 min et pas un résumé : Walter Gaming publie
+ * souvent les matchs complets sous « Tennessee State vs South Carolina | Women Basketball Nov 28,2026 », 56 min à 1 h 43).
  * « highlights » : résumé. « other » : le reste.
  */
 export function videoKind(title, durationS) {
   const t = plain(title ?? '');
   if (/\b(full game|full replay|match complet|rediffusion)\b/.test(t) && (durationS == null || durationS >= 45 * 60)) return 'full';
   if (/\b(highlights?|resume|best of)\b/.test(t)) return 'highlights';
+  if (durationS != null && durationS >= 45 * 60) return 'full';
   return 'other';
 }
 
