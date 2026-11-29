@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:07:16.170Z",
+ "updated": "2026-11-29T16:04:24.820Z",
  "season": "2026-27",
  "games": [
   {
@@ -26441,12 +26441,12 @@
     "lucile-jerome": {
      "player_id": "lucile-jerome",
      "team": "Xavier",
-     "jersey": "02",
+     "jersey": "2",
      "status": "played",
      "starter": true,
      "reason": "",
      "stats": {
-      "min": 29,
+      "min": 30,
       "pts": 19,
       "fgm": 7,
       "fga": 14,
@@ -26463,14 +26463,14 @@
       "to": 3,
       "pf": 1
      },
-     "source": "fac",
-     "source_url": "https://goxavier.com/sports/womens-basketball/stats/2026-27/air-force/boxscore/13454",
-     "updated": "2026-11-29T10:02:12.455Z"
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401921212",
+     "updated": "2026-11-29T15:59:35.383Z"
     },
     "stella-mavuanga": {
      "player_id": "stella-mavuanga",
      "team": "Xavier",
-     "jersey": "06",
+     "jersey": "6",
      "status": "played",
      "starter": false,
      "reason": "",
@@ -26492,13 +26492,14 @@
       "to": 3,
       "pf": 1
      },
-     "source": "fac",
-     "source_url": "https://goxavier.com/sports/womens-basketball/stats/2026-27/air-force/boxscore/13454",
-     "updated": "2026-11-29T10:02:12.455Z"
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401921212",
+     "updated": "2026-11-29T15:59:35.383Z"
     }
    },
    "sources": [
-    "fac"
+    "fac",
+    "espn"
    ],
    "youtube": {
     "url": null,
@@ -26573,7 +26574,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927040",
-     "updated": "2026-11-29T10:02:13.792Z"
+     "updated": "2026-11-29T15:59:39.164Z"
     }
    },
    "sources": [
@@ -26650,7 +26651,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401914494",
-     "updated": "2026-11-29T10:02:12.523Z"
+     "updated": "2026-11-29T15:59:38.987Z"
     }
    },
    "sources": [
@@ -26710,7 +26711,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401911741",
-     "updated": "2026-11-29T10:02:12.480Z"
+     "updated": "2026-11-29T15:59:35.400Z"
     }
    },
    "sources": [
@@ -26786,7 +26787,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401923334",
-     "updated": "2026-11-29T10:02:13.091Z"
+     "updated": "2026-11-29T15:59:39.010Z"
     }
    },
    "sources": [
@@ -26866,7 +26867,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913041",
-     "updated": "2026-11-29T10:02:12.513Z"
+     "updated": "2026-11-29T15:59:37.258Z"
     }
    },
    "sources": [
@@ -26946,7 +26947,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401929103",
-     "updated": "2026-11-29T10:02:15.183Z"
+     "updated": "2026-11-29T15:59:41.684Z"
     }
    },
    "sources": [
@@ -27023,7 +27024,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401921215",
-     "updated": "2026-11-29T10:02:12.501Z"
+     "updated": "2026-11-29T15:59:35.474Z"
     }
    },
    "sources": [
@@ -27080,17 +27081,18 @@
      "player_id": "maya-shifrin",
      "team": "Dartmouth",
      "jersey": "1",
-     "status": "absent",
+     "status": "dnp",
      "starter": false,
      "reason": "",
      "stats": null,
-     "source": "fac",
-     "source_url": "https://dartmouthsports.com/sports/womens-basketball/stats/2026-27/st-josephs-university-new-york/boxscore/31801",
-     "updated": "2026-11-29T10:02:13.810Z"
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401921395",
+     "updated": "2026-11-29T15:59:41.661Z"
     }
    },
    "sources": [
-    "fac"
+    "fac",
+    "espn"
    ],
    "youtube": {
     "url": null,
@@ -27158,7 +27160,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918005",
-     "updated": "2026-11-29T10:02:12.398Z"
+     "updated": "2026-11-29T15:59:30.833Z"
     }
    },
    "sources": [
@@ -27231,7 +27233,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918852",
-     "updated": "2026-11-29T10:02:12.405Z"
+     "updated": "2026-11-29T15:59:30.883Z"
     },
     "justine-loubens": {
      "player_id": "justine-loubens",
@@ -27260,7 +27262,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918852",
-     "updated": "2026-11-29T10:02:12.405Z"
+     "updated": "2026-11-29T15:59:30.884Z"
     }
    },
    "sources": [
@@ -27342,7 +27344,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927002",
-     "updated": "2026-11-29T10:02:11.700Z"
+     "updated": "2026-11-29T15:59:28.493Z"
     }
    },
    "sources": [
@@ -27424,7 +27426,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401919063",
-     "updated": "2026-11-29T10:02:12.432Z"
+     "updated": "2026-11-29T15:59:33.154Z"
     },
     "salome-boyomo-keedi": {
      "player_id": "salome-boyomo-keedi",
@@ -27436,7 +27438,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401919063",
-     "updated": "2026-11-29T10:02:13.784Z"
+     "updated": "2026-11-29T15:59:39.156Z"
     }
    },
    "sources": [
@@ -27513,7 +27515,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401923133",
-     "updated": "2026-11-29T10:02:11.591Z"
+     "updated": "2026-11-29T15:59:28.421Z"
     },
     "aziliz-le-guen": {
      "player_id": "aziliz-le-guen",
@@ -27542,7 +27544,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401923133",
-     "updated": "2026-11-29T10:02:11.591Z"
+     "updated": "2026-11-29T15:59:28.421Z"
     }
    },
    "sources": [
@@ -27619,7 +27621,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401906987",
-     "updated": "2026-11-29T10:02:11.692Z"
+     "updated": "2026-11-29T15:59:28.439Z"
     }
    },
    "sources": [
@@ -27682,7 +27684,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401920501",
-     "updated": "2026-11-29T10:02:14.492Z"
+     "updated": "2026-11-29T15:59:41.676Z"
     }
    },
    "sources": [

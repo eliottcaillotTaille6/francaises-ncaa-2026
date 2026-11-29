@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:07:16.168Z",
+ "updated": "2026-11-29T16:04:24.818Z",
  "games": [
   {
    "espn_event_id": "401929111",
@@ -745,6 +745,64 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401903560"
+  },
+  {
+   "espn_event_id": "401918514",
+   "tipoff_utc": "2026-12-02T16:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Eastern Kentucky",
+    "team": null,
+    "espn_id": "2198"
+   },
+   "away": {
+    "name": "Presbyterian",
+    "team": "Presbyterian",
+    "espn_id": "2506"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Presbyterian"
+   ],
+   "players": [
+    {
+     "id": "fiona-diomande",
+     "name": "Fiona Diomande",
+     "team": "Presbyterian"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918514"
+  },
+  {
+   "espn_event_id": "401927991",
+   "tipoff_utc": "2026-12-02T16:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Mercer",
+    "team": null,
+    "espn_id": "2382"
+   },
+   "away": {
+    "name": "Jacksonville State",
+    "team": "Jacksonville State",
+    "espn_id": "55"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Jacksonville State"
+   ],
+   "players": [
+    {
+     "id": "kayna-chnina",
+     "name": "Kayna Chnina",
+     "team": "Jacksonville State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927991"
   }
  ]
 }
