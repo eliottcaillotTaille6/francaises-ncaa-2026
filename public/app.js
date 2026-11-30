@@ -129,7 +129,13 @@ document.addEventListener('click', async (e) => {
     await navigator.clipboard.writeText(b.dataset.line);
     b.textContent = 'Copiée ✓';
   } catch {
-    b.textContent = 'Copie impossible';
+    // secours (presse-papiers refusé, page dans un cadre…) : copie par une zone de texte temporaire
+    const ta = Object.assign(document.createElement('textarea'), { value: b.dataset.line });
+    ta.style.cssText = 'position:fixed;opacity:0';
+    document.body.append(ta);
+    ta.select();
+    b.textContent = document.execCommand('copy') ? 'Copiée ✓' : 'Copie impossible';
+    ta.remove();
   }
   setTimeout(() => { b.textContent = 'Ligne'; }, 1500);
 });
