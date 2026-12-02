@@ -1,6 +1,6 @@
 # Matchs joués sans stats
 
-Mis à jour le 2026-12-01. Référence : calendrier officiel de chaque fac (ou calendrier ESPN quand le site est illisible). Les matchs d'exhibition sont exclus.
+Mis à jour le 2026-12-02. Référence : calendrier officiel de chaque fac (ou calendrier ESPN quand le site est illisible). Les matchs d'exhibition sont exclus.
 
 - 27 novembre 2026 — **FIU** vs NIU vs Manhattan : date passée mais aucun résultat publié sur le calendrier. [Calendrier](https://fiusports.com/sports/womens-basketball/schedule/2026-27)
 - 29 novembre 2026 — **FIU** vs NIU vs North Dakota : date passée mais aucun résultat publié sur le calendrier. [Calendrier](https://fiusports.com/sports/womens-basketball/schedule/2026-27)
@@ -9,21 +9,6 @@ Mis à jour le 2026-12-01. Référence : calendrier officiel de chaque fac (ou c
 ## Sources en échec ou désactivées
 
 - Site fac South Carolina désactivé (blocked) : gamecocksonline.com renvoie 403 (protection anti-bot) : non contourné. Calendrier de référence = API ESPN.
-- Box score site fac UTRGV incomplet (2026-11-30-utrgv-at-sam-houston) : 65 points listés pour un score de 73. https://goutrgv.com/sports/womens-basketball/stats/2026-27/sam-houston/boxscore/29678
-- Recherche YouTube Walter Gaming (2026-11-21-ball-state-at-uic) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-florida-state-at-ucf) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-grand-canyon-at-smu) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-houston-christian-at-houston) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-james-madison-at-george-mason) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-la-salle-at-american-university) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-loyola-chicago-at-western-illinois) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-new-mexico-state-at-new-mexico) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-njit-at-marquette) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-presbyterian-at-wofford) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-purdue-at-texas-tech) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-st-marys-md-at-mount-st-marys) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-tarleton-state-at-nicholls) : fetch failed
-- Recherche YouTube Walter Gaming (2026-11-21-xavier-at-ohio) : fetch failed
 - Recherche YouTube Walter Gaming (2026-11-22-cal-state-bakersfield-at-san-francisco) : fetch failed
 - Recherche YouTube Walter Gaming (2026-11-22-central-michigan-at-minnesota) : fetch failed
 - Recherche YouTube Walter Gaming (2026-11-22-drexel-at-loyola-maryland) : fetch failed
@@ -123,16 +108,10 @@ Mis à jour le 2026-12-01. Référence : calendrier officiel de chaque fac (ou c
 - Recherche YouTube Walter Gaming (2026-11-30-lipscomb-at-middle-tennessee) : fetch failed
 - Recherche YouTube Walter Gaming (2026-11-30-mount-st-marys-at-maryland-eastern-shore) : fetch failed
 - Recherche YouTube Walter Gaming (2026-11-30-utrgv-at-sam-houston) : fetch failed
+- Recherche YouTube Walter Gaming (2026-12-01-ball-state-at-maryland) : fetch failed
 - Recherche YouTube Walter Gaming (2026-12-01-central-arkansas-at-kansas-state) : fetch failed
 - Recherche YouTube Walter Gaming (2026-12-01-texas-southern-at-texas-tech) : fetch failed
-- Recherche YouTube Walter Gaming (2026-12-01-ball-state-at-maryland) : fetch failed
-- Recherche du résumé YouTube (2026-11-26-air-force-at-texas-tech) : fetch failed
-- Recherche du résumé YouTube (2026-11-26-cincinnati-at-miami-ohio) : fetch failed
-- Recherche du résumé YouTube (2026-11-26-clemson-at-robert-morris) : fetch failed
-- Recherche du résumé YouTube (2026-11-26-grambling-at-colorado-state) : fetch failed
-- Recherche du résumé YouTube (2026-11-26-kansas-at-washington-state) : fetch failed
-- Recherche du résumé YouTube (2026-11-26-santa-clara-at-xavier) : fetch failed
-- Recherche du résumé YouTube (2026-11-26-wisconsin-at-syracuse) : fetch failed
+- Recherche YouTube Walter Gaming (2026-12-01-washington-state-at-nevada) : fetch failed
 - Recherche du résumé YouTube (2026-11-27-auburn-at-syracuse) : fetch failed
 - Recherche du résumé YouTube (2026-11-27-creighton-at-houston) : fetch failed
 - Recherche du résumé YouTube (2026-11-27-fresno-state-at-louisiana-monroe) : fetch failed
@@ -179,6 +158,7 @@ Mis à jour le 2026-12-01. Référence : calendrier officiel de chaque fac (ou c
 - Recherche du résumé YouTube (2026-11-30-grand-canyon-at-san-francisco) : fetch failed
 - Recherche du résumé YouTube (2026-11-30-lipscomb-at-middle-tennessee) : fetch failed
 - Recherche du résumé YouTube (2026-11-30-utrgv-at-sam-houston) : fetch failed
+- Recherche du résumé YouTube (2026-12-01-ball-state-at-maryland) : fetch failed
 - Recherche du résumé YouTube (2026-12-01-central-arkansas-at-kansas-state) : fetch failed
 - Recherche du résumé YouTube (2026-12-01-texas-southern-at-texas-tech) : fetch failed
-- Recherche du résumé YouTube (2026-12-01-ball-state-at-maryland) : fetch failed
+- Recherche du résumé YouTube (2026-12-01-washington-state-at-nevada) : fetch failed

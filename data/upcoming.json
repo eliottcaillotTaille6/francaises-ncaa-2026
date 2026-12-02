@@ -1,40 +1,6 @@
 {
- "updated": "2026-12-02T05:00:43.315Z",
+ "updated": "2026-12-02T09:22:16.177Z",
  "games": [
-  {
-   "espn_event_id": "401903560",
-   "tipoff_utc": "2026-12-02T02:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Nevada",
-    "team": null,
-    "espn_id": "2440"
-   },
-   "away": {
-    "name": "Washington State",
-    "team": "Washington State",
-    "espn_id": "265"
-   },
-   "tv": [
-    "MW+"
-   ],
-   "teams": [
-    "Washington State"
-   ],
-   "players": [
-    {
-     "id": "charlotte-abraham",
-     "name": "Charlotte Abraham",
-     "team": "Washington State"
-    },
-    {
-     "id": "tahara-magassa",
-     "name": "Tahara Magassa",
-     "team": "Washington State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401903560"
-  },
   {
    "espn_event_id": "401918514",
    "tipoff_utc": "2026-12-02T16:00Z",

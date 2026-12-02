@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:00:43.316Z",
+ "updated": "2026-12-02T09:22:16.178Z",
  "season": "2026-27",
  "games": [
   {
@@ -29574,7 +29574,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918921",
-     "updated": "2026-12-02T03:54:48.771Z"
+     "updated": "2026-12-02T08:23:22.731Z"
     }
    },
    "sources": [
@@ -29648,7 +29648,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401906988",
-     "updated": "2026-12-02T03:54:40.842Z"
+     "updated": "2026-12-02T08:23:22.671Z"
     },
     "tea-cleante": {
      "player_id": "tea-cleante",
@@ -29677,7 +29677,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401906988",
-     "updated": "2026-12-02T03:54:42.335Z"
+     "updated": "2026-12-02T08:23:22.687Z"
     }
    },
    "sources": [
@@ -29746,7 +29746,88 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918945",
-     "updated": "2026-12-02T03:54:46.427Z"
+     "updated": "2026-12-02T08:23:22.712Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ]
+  },
+  {
+   "id": "2026-12-01-washington-state-at-nevada",
+   "date_et": "2026-12-01",
+   "tipoff_utc": "2026-12-02T02:00Z",
+   "time_local": "",
+   "neutral": false,
+   "home": {
+    "name": "Nevada",
+    "team": null,
+    "score": 57,
+    "espn_id": "2440"
+   },
+   "away": {
+    "name": "Washington State",
+    "team": "Washington State",
+    "score": 56,
+    "espn_id": "265"
+   },
+   "teams": [
+    "Washington State"
+   ],
+   "espn_event_id": "401903560",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401903560",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401903560",
+    "fac": {
+     "Washington State": {
+      "box": "https://wsucougars.com/boxscore/13681",
+      "pbp": "https://wmt.games/wsucougars/stats/match/full/6649031"
+     }
+    },
+    "official_box": "https://wsucougars.com/boxscore/13681"
+   },
+   "lines": {
+    "charlotte-abraham": {
+     "player_id": "charlotte-abraham",
+     "team": "Washington State",
+     "jersey": "10",
+     "status": "played",
+     "starter": true,
+     "reason": "",
+     "stats": {
+      "min": 31,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 10,
+      "tpm": 2,
+      "tpa": 7,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 5,
+      "reb": 7,
+      "ast": 3,
+      "stl": 2,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401903560",
+     "updated": "2026-12-02T08:23:22.662Z"
+    },
+    "tahara-magassa": {
+     "player_id": "tahara-magassa",
+     "team": "Washington State",
+     "jersey": "6",
+     "status": "dnp",
+     "starter": false,
+     "reason": "",
+     "stats": null,
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401903560",
+     "updated": "2026-12-02T08:23:22.662Z"
     }
    },
    "sources": [
