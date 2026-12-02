@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:10:20.975Z",
+ "updated": "2026-12-02T05:00:43.316Z",
  "season": "2026-27",
  "games": [
   {
@@ -29091,7 +29091,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401921396",
-     "updated": "2026-12-01T11:05:36.572Z"
+     "updated": "2026-12-02T03:54:55.070Z"
     }
    },
    "sources": [
@@ -29147,7 +29147,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918437",
-     "updated": "2026-12-01T11:05:36.504Z"
+     "updated": "2026-12-02T03:54:39.043Z"
     },
     "astrid-mukulumpe": {
      "player_id": "astrid-mukulumpe",
@@ -29176,7 +29176,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918437",
-     "updated": "2026-12-01T11:05:36.504Z"
+     "updated": "2026-12-02T03:54:39.043Z"
     }
    },
    "sources": [
@@ -29258,7 +29258,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401917731",
-     "updated": "2026-12-01T11:05:36.522Z"
+     "updated": "2026-12-02T03:54:44.721Z"
     },
     "ines-babaya": {
      "player_id": "ines-babaya",
@@ -29287,7 +29287,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401917731",
-     "updated": "2026-12-01T11:05:36.559Z"
+     "updated": "2026-12-02T03:54:53.493Z"
     }
    },
    "sources": [
@@ -29364,7 +29364,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401916073",
-     "updated": "2026-12-01T11:05:36.545Z"
+     "updated": "2026-12-02T03:54:52.504Z"
     }
    },
    "sources": [
@@ -29424,7 +29424,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401916167",
-     "updated": "2026-12-01T11:05:36.534Z"
+     "updated": "2026-12-02T03:54:50.604Z"
     }
    },
    "sources": [
@@ -29497,7 +29497,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401922845",
-     "updated": "2026-12-01T11:05:36.581Z"
+     "updated": "2026-12-02T03:54:56.264Z"
     }
    },
    "sources": [
@@ -29512,6 +29512,247 @@
     "url": null,
     "checked": "2026-12-01"
    }
+  },
+  {
+   "id": "2026-12-01-ball-state-at-maryland",
+   "date_et": "2026-12-01",
+   "tipoff_utc": "2026-12-01T23:30Z",
+   "time_local": "6:30 pm ",
+   "neutral": false,
+   "home": {
+    "name": "Maryland",
+    "team": null,
+    "score": 77,
+    "espn_id": "120"
+   },
+   "away": {
+    "name": "Ball State",
+    "team": "Ball State",
+    "score": 65,
+    "espn_id": "2050"
+   },
+   "teams": [
+    "Ball State"
+   ],
+   "espn_event_id": "401918921",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918921",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401918921",
+    "fac": {
+     "Ball State": {
+      "box": "https://ballstatesports.com/sports/womens-basketball/stats/2026-27/university-of-maryland/boxscore/14618",
+      "pbp": "https://ballstatesports.com/sports/womens-basketball/stats/2026-27/university-of-maryland/boxscore/14618"
+     }
+    },
+    "official_box": "https://ballstatesports.com/sports/womens-basketball/stats/2026-27/university-of-maryland/boxscore/14618"
+   },
+   "lines": {
+    "aniss-tagayi": {
+     "player_id": "aniss-tagayi",
+     "team": "Ball State",
+     "jersey": "24",
+     "status": "played",
+     "starter": true,
+     "reason": "",
+     "stats": {
+      "min": 31,
+      "pts": 11,
+      "fgm": 5,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 1,
+      "fta": 3,
+      "oreb": 2,
+      "dreb": 4,
+      "reb": 6,
+      "ast": 5,
+      "stl": 2,
+      "blk": 1,
+      "to": 3,
+      "pf": 3
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918921",
+     "updated": "2026-12-02T03:54:48.771Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ]
+  },
+  {
+   "id": "2026-12-01-central-arkansas-at-kansas-state",
+   "date_et": "2026-12-01",
+   "tipoff_utc": "2026-12-02T00:30Z",
+   "time_local": "6:30 P.M.",
+   "neutral": false,
+   "home": {
+    "name": "Kansas State",
+    "team": "Kansas State",
+    "score": 70,
+    "espn_id": "2306"
+   },
+   "away": {
+    "name": "Central Arkansas",
+    "team": "Central Arkansas",
+    "score": 48,
+    "espn_id": "2110"
+   },
+   "teams": [
+    "Central Arkansas",
+    "Kansas State"
+   ],
+   "espn_event_id": "401906988",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401906988",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401906988",
+    "fac": {
+     "Central Arkansas": {
+      "box": "https://ucasports.com/sports/womens-basketball/stats/2026-27/kansas-state/boxscore/12507",
+      "pbp": "https://ucasports.com/sports/womens-basketball/stats/2026-27/kansas-state/boxscore/12507#play-by-play"
+     },
+     "Kansas State": {
+      "box": "https://kstatesports.com/sports/womens-basketball/stats/2026-27/central-arkansas/boxscore/19313",
+      "pbp": "https://kstatesports.com/sports/womens-basketball/stats/2026-27/central-arkansas/boxscore/19313"
+     }
+    },
+    "official_box": "https://ucasports.com/sports/womens-basketball/stats/2026-27/kansas-state/boxscore/12507"
+   },
+   "lines": {
+    "linda-amaning": {
+     "player_id": "linda-amaning",
+     "team": "Central Arkansas",
+     "jersey": "25",
+     "status": "played",
+     "starter": true,
+     "reason": "",
+     "stats": {
+      "min": 20,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 3,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 4,
+      "dreb": 3,
+      "reb": 7,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 3
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401906988",
+     "updated": "2026-12-02T03:54:40.842Z"
+    },
+    "tea-cleante": {
+     "player_id": "tea-cleante",
+     "team": "Kansas State",
+     "jersey": "25",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 15,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 1,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 0
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401906988",
+     "updated": "2026-12-02T03:54:42.335Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ]
+  },
+  {
+   "id": "2026-12-01-texas-southern-at-texas-tech",
+   "date_et": "2026-12-01",
+   "tipoff_utc": "2026-12-02T00:00Z",
+   "time_local": "6 p.m.",
+   "neutral": false,
+   "home": {
+    "name": "Texas Tech",
+    "team": "Texas Tech",
+    "score": 94,
+    "espn_id": "2641"
+   },
+   "away": {
+    "name": "Texas Southern",
+    "team": null,
+    "score": 51,
+    "espn_id": "2640"
+   },
+   "teams": [
+    "Texas Tech"
+   ],
+   "espn_event_id": "401918945",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918945",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401918945",
+    "fac": {
+     "Texas Tech": {
+      "box": "https://texastech.com/sports/womens-basketball/stats/2026-27/texas-southern-university/boxscore/21925",
+      "pbp": "https://texastech.com/sports/womens-basketball/stats/2026-27/texas-southern-university/boxscore/21925"
+     }
+    },
+    "official_box": "https://texastech.com/sports/womens-basketball/stats/2026-27/texas-southern-university/boxscore/21925"
+   },
+   "lines": {
+    "tahys-da-silva": {
+     "player_id": "tahys-da-silva",
+     "team": "Texas Tech",
+     "jersey": "25",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 19,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 3,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 0,
+      "reb": 1,
+      "ast": 1,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 1
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918945",
+     "updated": "2026-12-02T03:54:46.427Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ]
   }
  ]
 }

@@ -1,99 +1,6 @@
 {
- "updated": "2026-12-01T11:10:20.974Z",
+ "updated": "2026-12-02T05:00:43.315Z",
  "games": [
-  {
-   "espn_event_id": "401918921",
-   "tipoff_utc": "2026-12-01T23:30Z",
-   "neutral": false,
-   "home": {
-    "name": "Maryland",
-    "team": null,
-    "espn_id": "120"
-   },
-   "away": {
-    "name": "Ball State",
-    "team": "Ball State",
-    "espn_id": "2050"
-   },
-   "tv": [
-    "B1G+"
-   ],
-   "teams": [
-    "Ball State"
-   ],
-   "players": [
-    {
-     "id": "aniss-tagayi",
-     "name": "Aniss Tagayi",
-     "team": "Ball State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918921"
-  },
-  {
-   "espn_event_id": "401918945",
-   "tipoff_utc": "2026-12-02T00:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Texas Tech",
-    "team": "Texas Tech",
-    "espn_id": "2641"
-   },
-   "away": {
-    "name": "Texas Southern",
-    "team": null,
-    "espn_id": "2640"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "Texas Tech"
-   ],
-   "players": [
-    {
-     "id": "tahys-da-silva",
-     "name": "Tahys Da Silva",
-     "team": "Texas Tech"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918945"
-  },
-  {
-   "espn_event_id": "401906988",
-   "tipoff_utc": "2026-12-02T00:30Z",
-   "neutral": false,
-   "home": {
-    "name": "Kansas State",
-    "team": "Kansas State",
-    "espn_id": "2306"
-   },
-   "away": {
-    "name": "Central Arkansas",
-    "team": "Central Arkansas",
-    "espn_id": "2110"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "Central Arkansas",
-    "Kansas State"
-   ],
-   "players": [
-    {
-     "id": "linda-amaning",
-     "name": "Linda Amaning",
-     "team": "Central Arkansas"
-    },
-    {
-     "id": "tea-cleante",
-     "name": "Téa Cléante",
-     "team": "Kansas State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906988"
-  },
   {
    "espn_event_id": "401903560",
    "tipoff_utc": "2026-12-02T02:00Z",
@@ -1062,6 +969,138 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912958"
+  },
+  {
+   "espn_event_id": "401923014",
+   "tipoff_utc": "2026-12-04T16:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Xavier",
+    "team": "Xavier",
+    "espn_id": "2752"
+   },
+   "away": {
+    "name": "Marquette",
+    "team": "Marquette",
+    "espn_id": "269"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Xavier",
+    "Marquette"
+   ],
+   "players": [
+    {
+     "id": "lucile-jerome",
+     "name": "Lucile Jerome",
+     "team": "Xavier"
+    },
+    {
+     "id": "stella-mavuanga",
+     "name": "Stella Mavuanga",
+     "team": "Xavier"
+    },
+    {
+     "id": "amina-traore",
+     "name": "Amina Traore",
+     "team": "Marquette"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401923014"
+  },
+  {
+   "espn_event_id": "401916191",
+   "tipoff_utc": "2026-12-04T23:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Cincinnati",
+    "team": null,
+    "espn_id": "2132"
+   },
+   "away": {
+    "name": "Ball State",
+    "team": "Ball State",
+    "espn_id": "2050"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Ball State"
+   ],
+   "players": [
+    {
+     "id": "aniss-tagayi",
+     "name": "Aniss Tagayi",
+     "team": "Ball State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401916191"
+  },
+  {
+   "espn_event_id": "401918438",
+   "tipoff_utc": "2026-12-05T01:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Tarleton State",
+    "team": "Tarleton State",
+    "espn_id": "2627"
+   },
+   "away": {
+    "name": "Schreiner",
+    "team": null,
+    "espn_id": "2544"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Tarleton State"
+   ],
+   "players": [
+    {
+     "id": "rose-boisnel",
+     "name": "Rose Boisnel",
+     "team": "Tarleton State"
+    },
+    {
+     "id": "astrid-mukulumpe",
+     "name": "Astrid Mukulumpe",
+     "team": "Tarleton State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918438"
+  },
+  {
+   "espn_event_id": "401917739",
+   "tipoff_utc": "2026-12-05T02:00Z",
+   "neutral": false,
+   "home": {
+    "name": "San Francisco",
+    "team": "San Francisco",
+    "espn_id": "2539"
+   },
+   "away": {
+    "name": "Boise State",
+    "team": null,
+    "espn_id": "68"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "San Francisco"
+   ],
+   "players": [
+    {
+     "id": "ines-babaya",
+     "name": "Ines Babaya",
+     "team": "San Francisco"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401917739"
   }
  ]
 }
