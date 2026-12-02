@@ -78,6 +78,7 @@ export function matchesGame(title, game, names) {
 export async function findOnChannel(channel, game, names) {
   const query = `${names.home[0]} ${names.away[0]}`;
   const html = await fetchText(channel.search_url + encodeURIComponent(query), {
+    retries: 1, // YouTube qui refuse la connexion ne répond pas mieux 4 fois de suite (coupe-circuit dans update.mjs)
     ttl: 300, // cache très court : le cache est gardé d'une mise à jour à l'autre, une vidéo publiée entre-temps doit être vue
     headers: { 'Accept-Language': 'en-US,en;q=0.8' },
   });

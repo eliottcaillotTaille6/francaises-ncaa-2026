@@ -113,6 +113,7 @@ export async function findHighlights(game, names, extra, today) {
   const html = await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
     // cache court : un résumé tout juste publié peut manquer dans la recherche du matin ; une mise à jour
     // relancée plus tard doit refaire la recherche, pas reprendre l'ancienne (le cache passe d'une Action à l'autre)
+    retries: 1, // YouTube qui refuse la connexion ne répond pas mieux 4 fois de suite (coupe-circuit dans update.mjs)
     ttl: 300,
     headers: { 'Accept-Language': 'en-US,en;q=0.8' },
   });

@@ -306,6 +306,14 @@ for (const team of teamNames) {
 // et on retente chaque jour pendant 10 jours (les vidéos sont souvent publiées le lendemain).
 const channel = siteConfig.youtube?.channels?.[0];
 let ytFound = 0;
+// Coupe-circuit : YouTube refuse parfois toutes les connexions des serveurs de GitHub (« fetch failed », depuis le
+// 1er décembre 2026, surtout la nuit). Chaque recherche ratée coûtait 20 à 30 s de nouveaux essais : 172 échecs ont
+// fait durer une mise à jour 68 min. Après 3 échecs d'affilée, plus de recherche YouTube pour ce passage : les matchs
+// restent à chercher au passage suivant (rien n'est marqué « vérifié »).
+const YT_BREAK = 3;
+let ytFails = 0, ytSkipped = 0;
+const ytDown = () => ytFails >= YT_BREAK;
+const ytFailed = (e) => { ytFails++; if (ytFails === YT_BREAK) errors.push(`YouTube injoignable (${e.message}) : recherches de vidéos suspendues pour cette mise à jour`); };
 if (channel) {
   const alias = siteConfig.team_names ?? {};
   const namesOf = (side) => {
@@ -317,11 +325,14 @@ if (channel) {
     if (g.youtube?.url && (!g.youtube.kind || g.youtube.kind === 'other')) g.youtube.kind = youtube.videoKind(g.youtube.title, g.youtube.duration_s);
     if (g.youtube?.url) continue;
     if (g.date_et < addDays(today, -10) && !dates.includes(g.date_et)) continue;
+    if (ytDown()) { ytSkipped++; continue; }
     try {
       const hit = await youtube.findOnChannel(channel, g, { home: namesOf(g.home), away: namesOf(g.away) });
       g.youtube = hit ? { ...hit, channel: channel.label } : { url: null, checked: today };
       if (hit) ytFound++;
+      ytFails = 0;
     } catch (e) {
+      if (!e.status || e.status === 403 || e.status === 429 || e.status >= 500) { ytFailed(e); continue; }   // refus de YouTube : coupe-circuit
       errors.push(`Recherche YouTube ${channel.label} (${g.id}) : ${e.message}`);
     }
   }
@@ -342,6 +353,7 @@ let hlFound = 0;
   for (const g of games.values()) {
     if (g.date_et < addDays(today, -5)) continue;
     if (!Object.values(g.lines ?? {}).some((l) => l.status === 'played')) continue;
+    if (ytDown()) { ytSkipped++; continue; }
     try {
       const hit = await highlights.findHighlights(g, { home: [searchName(g.home)], away: [searchName(g.away)] },
         { home: extraOf(g.home), away: extraOf(g.away) }, today);
@@ -350,7 +362,9 @@ let hlFound = 0;
         if (!g.highlights?.url) hlFound++;
         g.highlights = hit;
       } else if (!g.highlights?.url) g.highlights = { url: null, checked: today };
+      ytFails = 0;
     } catch (e) {
+      if (!e.status || e.status === 403 || e.status === 429 || e.status >= 500) { ytFailed(e); continue; }
       errors.push(`Recherche du résumé YouTube (${g.id}) : ${e.message}`);
     }
   }
@@ -452,4 +466,4 @@ for (const m of missing.sort((a, b) => a.date.localeCompare(b.date)))
 if (errors.length) mm += `\n## Sources en échec ou désactivées\n\n${[...new Set(errors)].map((e) => `- ${e}`).join('\n')}\n`;
 fs.writeFileSync('data/missing-games.md', mm);
 
-console.log(`Dates : ${dates[0]} → ${dates.at(-1)} · matchs traités : ${processed} · total games.json : ${all.length} · manquants : ${missing.length} · écarts : ${nDisc} · vidéos trouvées : ${ytFound} · résumés trouvés : ${hlFound} · erreurs : ${errors.length}`);
+console.log(`Dates : ${dates[0]} → ${dates.at(-1)} · matchs traités : ${processed} · total games.json : ${all.length} · manquants : ${missing.length} · écarts : ${nDisc} · vidéos trouvées : ${ytFound} · résumés trouvés : ${hlFound}${ytSkipped ? ` · recherches YouTube reportées : ${ytSkipped}` : ''} · erreurs : ${errors.length}`);
