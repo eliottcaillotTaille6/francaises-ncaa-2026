@@ -2,6 +2,7 @@
 // Une vidéo n'est retenue que si son titre contient les deux équipes, une mention « women/féminin »
 // et la date du match (± 1 jour). Chaque vidéo retenue est classée : match complet, résumé ou autre.
 import { fetchText } from '../lib/http.mjs';
+import * as ytapi from '../lib/ytapi.mjs';
 import { teamSimilarity } from '../lib/match.mjs';
 import { addDays } from '../lib/time.mjs';
 
@@ -76,6 +77,14 @@ export function matchesGame(title, game, names) {
  * Renvoie { url, title, kind, duration_s } ou null.
  */
 export async function findOnChannel(channel, game, names) {
+  if (ytapi.hasApi() && channel.channel_id) {
+    // API : toutes les vidéos de la chaîne des 13 derniers jours, lues une fois par mise à jour
+    const since = `${addDays(new Date().toISOString().slice(0, 10), -13)}T00:00:00Z`;
+    const hit = (await ytapi.channelVideos(channel.channel_id, since)).find((v) => matchesGame(v.title, game, names));
+    return hit
+      ? { url: `https://www.youtube.com/watch?v=${hit.id}`, title: hit.title, kind: videoKind(hit.title, hit.duration_s), duration_s: hit.duration_s }
+      : null;
+  }
   const query = `${names.home[0]} ${names.away[0]}`;
   const html = await fetchText(channel.search_url + encodeURIComponent(query), {
     retries: 1, // YouTube qui refuse la connexion ne répond pas mieux 4 fois de suite (coupe-circuit dans update.mjs)

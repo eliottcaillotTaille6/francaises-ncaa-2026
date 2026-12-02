@@ -11,6 +11,7 @@
 import { fetchJSON, fetchText } from '../lib/http.mjs';
 import { addDays } from '../lib/time.mjs';
 import { titleDate } from './youtube.mjs';
+import * as ytapi from '../lib/ytapi.mjs';
 
 const ESPN_TEAMS = 'https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams?limit=500';
 const plain = (s) => (s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -106,10 +107,25 @@ export function isHighlightsOf(v, game, home, away, today) {
  * Cherche le résumé du match. names = { home: [noms], away: [noms] } (le premier sert à la recherche),
  * extra = { home: [alias], away: [alias] }. Renvoie { url, title, channel, duration_s } ou null.
  */
-export async function findHighlights(game, names, extra, today) {
+export async function findHighlights(game, names, extra, today, opts = {}) {
   const home = await aliasesOf(game.home, extra.home);
   const away = await aliasesOf(game.away, extra.away);
   const query = `${names.home[0]} vs ${names.away[0]} women's basketball highlights`;
+  if (ytapi.hasApi()) {
+    // API : chaînes des conférences d'abord (presque gratuit), recherche seulement si rien et si permise
+    // (opts.allowSearch : une fois par match et par jour, voir update.mjs)
+    const since = `${addDays(today, -7)}T00:00:00Z`;
+    let pool = [];
+    for (const id of Object.values(opts.channels ?? {})) if (/^UC/.test(id)) pool.push(...await ytapi.channelVideos(id, since));
+    let hit = pick(pool.filter((v) => isHighlightsOf(v, game, home, away, today)), home, away);
+    let searched = false;
+    if (!hit && opts.allowSearch) {
+      searched = true;
+      const found = await ytapi.search(query, `${addDays(game.date_et, -1)}T00:00:00Z`);
+      hit = pick(found.filter((v) => isHighlightsOf(v, game, home, away, today)), home, away);
+    }
+    return { hit, searched };
+  }
   const html = await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
     // cache court : un résumé tout juste publié peut manquer dans la recherche du matin ; une mise à jour
     // relancée plus tard doit refaire la recherche, pas reprendre l'ancienne (le cache passe d'une Action à l'autre)
@@ -117,7 +133,11 @@ export async function findHighlights(game, names, extra, today) {
     ttl: 300,
     headers: { 'Accept-Language': 'en-US,en;q=0.8' },
   });
-  const hits = results(html).filter((v) => isHighlightsOf(v, game, home, away, today));
+  return { hit: pick(results(html).filter((v) => isHighlightsOf(v, game, home, away, today)), home, away), searched: true };
+}
+
+// d'abord les chaînes officielles (fac, conférence, ESPN…), puis la plus longue
+function pick(hits, home, away) {
   const official = (v) => (mentions(v.channel, v.channel, home) || mentions(v.channel, v.channel, away)
     || /conference|athletics|sports|network|espn|ncaa|march madness|big ten|big 12|big east|\bacc\b|\bsec\b|women'?s basketball|\bwbb\b/i.test(v.channel)) ? 1 : 0;
   hits.sort((a, b) => official(b) - official(a) || b.duration_s - a.duration_s);

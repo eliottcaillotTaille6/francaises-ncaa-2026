@@ -8,9 +8,21 @@
     "channels": [
       {
         "label": "Walter Gaming",
-        "search_url": "https://www.youtube.com/@WALTERGAMINGYT/search?query="
+        "search_url": "https://www.youtube.com/@WALTERGAMINGYT/search?query=",
+        "channel_id": "UCuc1YiAjTRklULbPrJ5wBYA"
       }
     ]
+  },
+  "highlight_channels": {
+    "_doc": "Chaînes lues en premier pour les résumés (API YouTube : dernières vidéos, presque gratuit en quota). Les autres résumés (chaînes des facs) viennent d'une recherche, une fois par match et par jour.",
+    "Big 12 Conference": "UCLnfOCTbfqMy_3ah8OmTHEQ",
+    "ACC Digital Network": "UC0hy7TcR1gGD8nQBqrF2FaA",
+    "BIG EAST Conference": "UCAcXdiimhsuivSn2PxtsRFw",
+    "Big Ten Women's Basketball": "UCpPY0eWJiNWxth5b2vz5Rwg",
+    "American Conference": "UCL0lloeftexqjO8DXVMkOkA",
+    "Pac-12": "UCtxdtF8iCxZw593FSUIPrxg",
+    "Sun Belt Conference": "UCwRkms-Zb61HtMDIjmKofmw",
+    "Atlantic 10 Conference": "UCnegS5LE3WUUDV80m1uwvwA"
   },
   "team_names": {
     "Florida Atlantic": "FAU",

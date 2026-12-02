@@ -11,6 +11,7 @@ import * as sidearm from './adapters/sidearm.mjs';
 import * as wmt from './adapters/wmt.mjs';
 import * as youtube from './adapters/youtube.mjs';
 import * as highlights from './adapters/highlights.mjs';
+import * as ytapi from './lib/ytapi.mjs';
 import { fetchJSON } from './lib/http.mjs';
 import { todayET, addDays, dateRange } from './lib/time.mjs';
 import { slugify, normalizeName } from './lib/normalize.mjs';
@@ -355,13 +356,16 @@ let hlFound = 0;
     if (!Object.values(g.lines ?? {}).some((l) => l.status === 'played')) continue;
     if (ytDown()) { ytSkipped++; continue; }
     try {
-      const hit = await highlights.findHighlights(g, { home: [searchName(g.home)], away: [searchName(g.away)] },
-        { home: extraOf(g.home), away: extraOf(g.away) }, today);
+      // API YouTube : une recherche (100 unités) au plus une fois par match et par jour, et 4 000 unités par passage
+      const allowSearch = g.highlights?.searched !== today && ytapi.usedUnits() < 4000;
+      const { hit, searched } = await highlights.findHighlights(g, { home: [searchName(g.home)], away: [searchName(g.away)] },
+        { home: extraOf(g.home), away: extraOf(g.away) }, today, { channels: siteConfig.highlight_channels, allowSearch });
       const better = (a, b) => (a.official ? 1 : 0) - (b.official ? 1 : 0) || a.duration_s - b.duration_s;
       if (hit && (!g.highlights?.url || better(hit, g.highlights) > 0)) {
         if (!g.highlights?.url) hlFound++;
         g.highlights = hit;
       } else if (!g.highlights?.url) g.highlights = { url: null, checked: today };
+      if (searched && ytapi.hasApi()) g.highlights.searched = today;
       ytFails = 0;
     } catch (e) {
       if (!e.status || e.status === 403 || e.status === 429 || e.status >= 500) { ytFailed(e); continue; }
@@ -466,4 +470,4 @@ for (const m of missing.sort((a, b) => a.date.localeCompare(b.date)))
 if (errors.length) mm += `\n## Sources en échec ou désactivées\n\n${[...new Set(errors)].map((e) => `- ${e}`).join('\n')}\n`;
 fs.writeFileSync('data/missing-games.md', mm);
 
-console.log(`Dates : ${dates[0]} → ${dates.at(-1)} · matchs traités : ${processed} · total games.json : ${all.length} · manquants : ${missing.length} · écarts : ${nDisc} · vidéos trouvées : ${ytFound} · résumés trouvés : ${hlFound}${ytSkipped ? ` · recherches YouTube reportées : ${ytSkipped}` : ''} · erreurs : ${errors.length}`);
+console.log(`Dates : ${dates[0]} → ${dates.at(-1)} · matchs traités : ${processed} · total games.json : ${all.length} · manquants : ${missing.length} · écarts : ${nDisc} · vidéos trouvées : ${ytFound} · résumés trouvés : ${hlFound}${ytSkipped ? ` · recherches YouTube reportées : ${ytSkipped}` : ''}${ytapi.hasApi() ? ` · API YouTube : ${ytapi.usedUnits()} unités` : ' · API YouTube : pas de clé, pages YouTube'} · erreurs : ${errors.length}`);
