@@ -8,5 +8,3 @@ Mis à jour le 2026-12-03. Référence : calendrier officiel de chaque fac (ou c
 ## Sources en échec ou désactivées
 
 - Site fac South Carolina désactivé (blocked) : gamecocksonline.com renvoie 403 (protection anti-bot) : non contourné. Calendrier de référence = API ESPN.
-- Calendrier site fac Michigan State (https://msuspartans.com/sports/womens-basketball/schedule/2026-27) : calendrier Nuxt introuvable
-- Calendrier site fac Xavier (https://goxavier.com/sports/womens-basketball/schedule/2026-27) : calendrier Nuxt introuvable
