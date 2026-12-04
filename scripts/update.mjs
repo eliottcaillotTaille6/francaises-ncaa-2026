@@ -375,15 +375,18 @@ let hlFound = 0;
 }
 
 // ---------- matchs à venir ----------
-// Matchs non joués des facs suivies dans les 3 jours qui viennent (calendriers ESPN). Le site en tire, à l'heure
+// Matchs des facs suivies dans les 3 jours qui viennent, et matchs joués pas encore sur la page principale (calendriers ESPN). Le site en tire, à l'heure
 // de Paris, la nuit qui vient et la suivante. Un match entre deux facs suivies n'apparaît qu'une fois.
+// Un match reste dans la liste, même fini, tant qu'il n'est pas passé sur la page principale (avec les stats d'une
+// Française) ; au-delà de 3 jours sans stats (match annulé, reporté), il en sort.
 const upcoming = new Map();
 {
   const now = Date.now();
+  const onMain = new Set([...games.values()].filter((g) => g.espn_event_id && Object.keys(g.lines ?? {}).length).map((g) => String(g.espn_event_id)));
   for (const team of teamNames) {
     for (const e of calendars[team]?.espn ?? []) {
       const t = Date.parse(e.tipoff_utc);
-      if (e.completed || !(t > now - 4 * 3600e3 && t < now + 3 * 86400e3)) continue;
+      if (onMain.has(String(e.espn_event_id)) || !(t > now - 3 * 86400e3 && t < now + 3 * 86400e3)) continue;
       const oppTracked = trackedTeamFor(e.opp.name, e.opp.espn_id);
       const g = upcoming.get(e.espn_event_id) ?? {
         espn_event_id: e.espn_event_id,

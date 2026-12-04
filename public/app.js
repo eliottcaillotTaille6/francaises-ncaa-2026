@@ -493,23 +493,28 @@ const shortDay = (ymd) => noon(ymd).toLocaleDateString('fr-FR', { weekday: 'long
 function pageUpcoming() {
   const now = Date.now();
   const tonight = parisYmd(now - 6 * 3600e3);   // avant 6 h du matin, on est encore dans la nuit de la veille
-  const nights = [tonight, nightOf(new Date(noon(tonight).getTime() + 36 * 3600e3).toISOString())];
+  // un match reste affiché, même fini, jusqu'à la mise à jour qui le fait passer sur la page principale
+  const onMain = new Set(state.games.map((g) => String(g.espn_event_id ?? '')));
+  const pending = state.upcoming.filter((g) => !onMain.has(String(g.espn_event_id)));
+  const next = nightOf(new Date(noon(tonight).getTime() + 36 * 3600e3).toISOString());
+  const nights = [...new Set([...pending.map((g) => nightOf(g.tipoff_utc)).filter((d) => d < tonight), tonight, next])].sort();
   const block = (g) => {
     const started = Date.parse(g.tipoff_utc) <= now;
+    const over = Date.parse(g.tipoff_utc) <= now - 2.5 * 3600e3;
     const when = new Date(g.tipoff_utc).toLocaleDateString('fr-FR', { weekday: 'short', timeZone: 'Europe/Paris' });
     const players = g.players.map((p) => `<li><a href="#/joueuse/${esc(p.id)}"><strong>${esc(state.byId.get(p.id)?.name ?? p.name)}</strong></a> <span class="muted">${esc(p.team)}</span></li>`).join('');
     return `<section class="game-block">
       <h3><span class="kick">${esc(timeParis(g.tipoff_utc))}</span> ${esc(teamName(g.away.name))} ${g.neutral ? 'vs' : '@'} ${esc(teamName(g.home.name))}</h3>
-      <div class="game-meta">${esc(when)} · heure de Paris${g.neutral ? ' · terrain neutre' : ''}${started ? ' · <strong>commencé</strong>' : ''}</div>
+      <div class="game-meta">${esc(when)} · heure de Paris${g.neutral ? ' · terrain neutre' : ''}${over ? ' · <strong>terminé, stats à la prochaine mise à jour</strong>' : started ? ' · <strong>commencé</strong>' : ''}</div>
       <div class="badges">${g.tv.map((t) => `<span class="badge">${esc(t)}</span>`).join('') || '<span class="badge">diffusion non annoncée</span>'}</div>
       <ul>${players}</ul>
       <div class="links"><a href="${esc(g.espn_url)}" target="_blank" rel="noopener">Fiche ESPN</a></div>
     </section>`;
   };
   const section = (d, i) => {
-    const games = state.upcoming.filter((g) => nightOf(g.tipoff_utc) === d && Date.parse(g.tipoff_utc) > now - 3 * 3600e3);
+    const games = pending.filter((g) => nightOf(g.tipoff_utc) === d);
     const n = games.reduce((a, g) => a + g.players.length, 0);
-    return `<h2>${i === 0 ? 'Cette nuit' : 'La nuit suivante'} <span class="muted">· du ${esc(shortDay(d))} au ${esc(shortDay(new Date(noon(d).getTime() + 86400e3).toISOString().slice(0, 10)))} ${esc(noon(d).toLocaleDateString('fr-FR', { month: 'long', timeZone: 'UTC' }))}</span></h2>
+    return `<h2>${d < tonight ? 'Nuit passée, stats pas encore publiées' : d === tonight ? 'Cette nuit' : 'La nuit suivante'} <span class="muted">· du ${esc(shortDay(d))} au ${esc(shortDay(new Date(noon(d).getTime() + 86400e3).toISOString().slice(0, 10)))} ${esc(noon(d).toLocaleDateString('fr-FR', { month: 'long', timeZone: 'UTC' }))}</span></h2>
       <p class="page-sub">${games.length} match${games.length > 1 ? 's' : ''} · ${n} Française${n > 1 ? 's' : ''}</p>
       ${games.map(block).join('') || '<p class="empty">Aucun match de Française.</p>'}`;
   };
