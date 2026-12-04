@@ -1,46 +1,6 @@
 {
- "updated": "2026-12-04T15:38:21.391Z",
+ "updated": "2026-12-04T22:50:16.764Z",
  "games": [
-  {
-   "espn_event_id": "401923014",
-   "tipoff_utc": "2026-12-04T16:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Xavier",
-    "team": "Xavier",
-    "espn_id": "2752"
-   },
-   "away": {
-    "name": "Marquette",
-    "team": "Marquette",
-    "espn_id": "269"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "Xavier",
-    "Marquette"
-   ],
-   "players": [
-    {
-     "id": "lucile-jerome",
-     "name": "Lucile Jerome",
-     "team": "Xavier"
-    },
-    {
-     "id": "stella-mavuanga",
-     "name": "Stella Mavuanga",
-     "team": "Xavier"
-    },
-    {
-     "id": "amina-traore",
-     "name": "Amina Traore",
-     "team": "Marquette"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401923014"
-  },
   {
    "espn_event_id": "401916191",
    "tipoff_utc": "2026-12-04T23:30Z",
