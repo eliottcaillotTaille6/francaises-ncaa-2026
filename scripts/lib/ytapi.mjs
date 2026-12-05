@@ -35,12 +35,15 @@ const isoSeconds = (d) => {
 async function details(ids) {
   const out = [];
   for (let i = 0; i < ids.length; i += 50) {
-    const j = await call('/videos', { part: 'snippet,contentDetails', id: ids.slice(i, i + 50).join(','), maxResults: 50 }, 1);
+    const j = await call('/videos', { part: 'snippet,contentDetails,liveStreamingDetails', id: ids.slice(i, i + 50).join(','), maxResults: 50 }, 1);
     for (const v of j.items ?? []) {
+      // direct : la date de mise en ligne est celle de sa programmation (parfois des jours avant le match),
+      // on retient l'heure où il a vraiment commencé
+      const published = v.liveStreamingDetails?.actualStartTime ?? v.snippet.publishedAt;
       out.push({
         id: v.id, title: v.snippet.title, channel: v.snippet.channelTitle, channel_id: v.snippet.channelId,
-        published: v.snippet.publishedAt, duration_s: isoSeconds(v.contentDetails.duration),
-        age_days: (Date.now() - Date.parse(v.snippet.publishedAt)) / 86400000,
+        published, duration_s: isoSeconds(v.contentDetails.duration),
+        age_days: (Date.now() - Date.parse(published)) / 86400000,
       });
     }
   }
