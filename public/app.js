@@ -356,7 +356,7 @@ function gameLogTable(log) {
     const stats = s
       ? `<td>${l.starter ? 'oui' : ''}</td><td>${Math.round(s.min)}</td><td class="hl">${s.pts}</td><td>${s.reb} <span class="muted">(${s.oreb}/${s.dreb})</span></td><td>${s.ast}</td><td>${s.stl}</td><td>${s.blk}</td><td>${s.to}</td><td>${s.pf}</td><td>${s.fgm}-${s.fga}</td><td>${s.tpm}-${s.tpa}</td><td>${s.ftm}-${s.fta}</td>`
       : `<td colspan="12" class="l muted">${statusText(l)}</td>`;
-    return `<tr class="${big ? 'big' : ''}"><td class="first-col">${esc(dateShortFR(g.date_et))}</td><td class="l">${where} ${esc(teamName(them.name))}</td><td class="l">${us.score != null ? `${res} ${us.score}-${them.score}` : ''}</td>${stats}<td class="l">${srcBadge(l)}</td><td class="l">${links}</td></tr>`;
+    return `<tr class="${big ? 'big' : ''}"><td class="first-col">${esc(dateShortFR(g.date_et))}</td><td class="l">${where} ${esc(teamName(them.name))}</td><td class="l">${us.score != null ? `${res} ${us.score}-${them.score}` : ''}</td>${stats}<td class="l">${srcBadge(l)}</td><td class="l">${links}${lineButton(l) ? ` · ${lineButton(l)}` : ''}</td></tr>`;
   });
   return `<div class="table-wrap"><table>
     <thead><tr><th class="first-col">Date</th><th class="l">Adversaire</th><th class="l">Score</th><th>Tit.</th><th>MIN</th><th>PTS</th><th>REB (O/D)</th><th>PD</th><th>INT</th><th>CTR</th><th>BP</th><th>FTE</th><th>TIRS</th><th>3 PTS</th><th>LF</th><th class="l">Source</th><th class="l">Liens</th></tr></thead>
