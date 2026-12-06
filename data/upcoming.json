@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:51:28.610Z",
+ "updated": "2026-12-06T16:07:14.140Z",
  "games": [
   {
    "espn_event_id": "401930981",
@@ -903,6 +903,35 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401917745"
+  },
+  {
+   "espn_event_id": "401929144",
+   "tipoff_utc": "2026-12-09T16:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Ball State",
+    "team": "Ball State",
+    "espn_id": "2050"
+   },
+   "away": {
+    "name": "IU Indianapolis",
+    "team": null,
+    "espn_id": "85"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Ball State"
+   ],
+   "players": [
+    {
+     "id": "aniss-tagayi",
+     "name": "Aniss Tagayi",
+     "team": "Ball State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401929144"
   }
  ]
 }
