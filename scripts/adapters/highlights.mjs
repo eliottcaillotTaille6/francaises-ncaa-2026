@@ -1,9 +1,9 @@
 // Recherche du résumé vidéo (« highlights ») d'un match sur YouTube : chaînes des facs, des conférences,
 // télés locales… Une vidéo n'est retenue que si on est sûr que c'est ce match :
 // - « highlights » ou « condensed game » dans le titre (« Full Game Highlights » compris, mais pas un match complet) ;
-// - match féminin (women, WBB, Lady… dans le titre ou le nom de la chaîne ; à défaut, une Française du match
-//   citée dans la description : Conference USA publie ses résumés féminins sans le dire dans le titre, mais avec la
-//   liste des actions et leurs joueuses) ;
+// - pas un match masculin (« men's », MBB… dans le titre ou le nom de la chaîne, sans « women ») : une vidéo
+//   qui ne précise pas est prise (Conference USA ne le dit pas dans ses titres). Entre plusieurs vidéos, celle qui
+//   est sûrement féminine passe d'abord (women, WBB, Lady…, ou une Française du match citée dans la description) ;
 // - les deux équipes reconnues, dans le titre ou le nom de la chaîne (ex. chaîne « Xavier Musketeers ») ;
 // - publiée après le match, dans les 5 jours (date relative de YouTube : « 14h ago », « 2 days ago ») ;
 // - si le titre porte une date, c'est celle du match (± 1 jour) ;
@@ -89,15 +89,20 @@ function results(html) {
   return out;
 }
 
+/** Vidéo sûrement d'un match féminin : women, WBB, Lady… dans le titre ou la chaîne, ou une Française du match
+ * citée dans la description. */
+function isWomen(v, players = []) {
+  const desc = ` ${plain(v.description)} `;
+  return /\b(women|womens|wbb|lady|ladies)\b/.test(plain(`${v.title} | ${v.channel}`))
+    || players.some((n) => plain(n).includes(' ') && desc.includes(` ${plain(n)} `));
+}
+
 /** La vidéo est-elle sûrement le résumé de ce match ? today = date du jour (US Eastern). */
 export function isHighlightsOf(v, game, home, away, today, players = []) {
   const both = `${v.title} | ${v.channel}`;
   if (!/highlight|condensed game/i.test(v.title)) return false;
   if (/full (game|replay)(?!\s*highlight)/i.test(v.title)) return false;
-  const desc = ` ${plain(v.description)} `;
-  const women = /\b(women|womens|wbb|lady|ladies)\b/.test(plain(both))
-    || players.some((n) => plain(n).includes(' ') && desc.includes(` ${plain(n)} `));
-  if (!women) return false;
+  if (!isWomen(v, players) && /\b(men|mens|mbb)\b/.test(plain(both))) return false;
   if (!mentions(both, both, home) || !mentions(both, both, away)) return false;
   if (v.duration_s == null || v.duration_s < 30 || v.duration_s > 25 * 60) return false;
   // publiée entre le jour du match et 5 jours après
@@ -123,12 +128,12 @@ export async function findHighlights(game, names, extra, today, opts = {}) {
     let pool = [];
     for (const id of Object.values(opts.channels ?? {})) if (/^UC/.test(id)) pool.push(...await ytapi.channelVideos(id, since));
     const players = opts.players ?? [];
-    let hit = pick(pool.filter((v) => isHighlightsOf(v, game, home, away, today, players)), home, away);
+    let hit = pick(pool.filter((v) => isHighlightsOf(v, game, home, away, today, players)), home, away, players);
     let searched = false;
     if (!hit && opts.allowSearch) {
       searched = true;
       const found = await ytapi.search(query, `${addDays(game.date_et, -1)}T00:00:00Z`);
-      hit = pick(found.filter((v) => isHighlightsOf(v, game, home, away, today, players)), home, away);
+      hit = pick(found.filter((v) => isHighlightsOf(v, game, home, away, today, players)), home, away, players);
     }
     return { hit, searched };
   }
@@ -142,11 +147,12 @@ export async function findHighlights(game, names, extra, today, opts = {}) {
   return { hit: pick(results(html).filter((v) => isHighlightsOf(v, game, home, away, today)), home, away), searched: true };
 }
 
-// d'abord les chaînes officielles (fac, conférence, ESPN…), puis la plus longue
-function pick(hits, home, away) {
+// d'abord les vidéos sûrement féminines, puis les chaînes officielles (fac, conférence, ESPN…), puis la plus longue
+function pick(hits, home, away, players = []) {
   const official = (v) => (mentions(v.channel, v.channel, home) || mentions(v.channel, v.channel, away)
     || /conference|athletics|sports|network|espn|ncaa|march madness|big ten|big 12|big east|\bacc\b|\bsec\b|women'?s basketball|\bwbb\b/i.test(v.channel)) ? 1 : 0;
-  hits.sort((a, b) => official(b) - official(a) || b.duration_s - a.duration_s);
+  const women = (v) => (isWomen(v, players) ? 1 : 0);
+  hits.sort((a, b) => women(b) - women(a) || official(b) - official(a) || b.duration_s - a.duration_s);
   const best = hits[0];
   return best
     ? { url: `https://www.youtube.com/watch?v=${best.id}`, title: best.title, channel: best.channel, duration_s: best.duration_s, official: !!official(best) }
