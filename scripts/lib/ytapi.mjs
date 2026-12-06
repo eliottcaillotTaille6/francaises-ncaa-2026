@@ -42,7 +42,7 @@ async function details(ids) {
       const published = v.liveStreamingDetails?.actualStartTime ?? v.snippet.publishedAt;
       out.push({
         id: v.id, title: v.snippet.title, channel: v.snippet.channelTitle, channel_id: v.snippet.channelId,
-        published, duration_s: isoSeconds(v.contentDetails.duration),
+        description: v.snippet.description ?? '', published, duration_s: isoSeconds(v.contentDetails.duration),
         age_days: (Date.now() - Date.parse(published)) / 86400000,
       });
     }

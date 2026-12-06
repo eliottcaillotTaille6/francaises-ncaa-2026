@@ -1,7 +1,9 @@
 // Recherche du résumé vidéo (« highlights ») d'un match sur YouTube : chaînes des facs, des conférences,
 // télés locales… Une vidéo n'est retenue que si on est sûr que c'est ce match :
 // - « highlights » ou « condensed game » dans le titre (« Full Game Highlights » compris, mais pas un match complet) ;
-// - match féminin (women, WBB, Lady… dans le titre ou le nom de la chaîne) ;
+// - match féminin (women, WBB, Lady… dans le titre ou le nom de la chaîne ; à défaut, une Française du match
+//   citée dans la description : Conference USA publie ses résumés féminins sans le dire dans le titre, mais avec la
+//   liste des actions et leurs joueuses) ;
 // - les deux équipes reconnues, dans le titre ou le nom de la chaîne (ex. chaîne « Xavier Musketeers ») ;
 // - publiée après le match, dans les 5 jours (date relative de YouTube : « 14h ago », « 2 days ago ») ;
 // - si le titre porte une date, c'est celle du match (± 1 jour) ;
@@ -88,11 +90,14 @@ function results(html) {
 }
 
 /** La vidéo est-elle sûrement le résumé de ce match ? today = date du jour (US Eastern). */
-export function isHighlightsOf(v, game, home, away, today) {
+export function isHighlightsOf(v, game, home, away, today, players = []) {
   const both = `${v.title} | ${v.channel}`;
   if (!/highlight|condensed game/i.test(v.title)) return false;
   if (/full (game|replay)(?!\s*highlight)/i.test(v.title)) return false;
-  if (!/\b(women|womens|wbb|lady|ladies)\b/.test(plain(both))) return false;
+  const desc = ` ${plain(v.description)} `;
+  const women = /\b(women|womens|wbb|lady|ladies)\b/.test(plain(both))
+    || players.some((n) => plain(n).includes(' ') && desc.includes(` ${plain(n)} `));
+  if (!women) return false;
   if (!mentions(both, both, home) || !mentions(both, both, away)) return false;
   if (v.duration_s == null || v.duration_s < 30 || v.duration_s > 25 * 60) return false;
   // publiée entre le jour du match et 5 jours après
@@ -117,12 +122,13 @@ export async function findHighlights(game, names, extra, today, opts = {}) {
     const since = `${addDays(today, -7)}T00:00:00Z`;
     let pool = [];
     for (const id of Object.values(opts.channels ?? {})) if (/^UC/.test(id)) pool.push(...await ytapi.channelVideos(id, since));
-    let hit = pick(pool.filter((v) => isHighlightsOf(v, game, home, away, today)), home, away);
+    const players = opts.players ?? [];
+    let hit = pick(pool.filter((v) => isHighlightsOf(v, game, home, away, today, players)), home, away);
     let searched = false;
     if (!hit && opts.allowSearch) {
       searched = true;
       const found = await ytapi.search(query, `${addDays(game.date_et, -1)}T00:00:00Z`);
-      hit = pick(found.filter((v) => isHighlightsOf(v, game, home, away, today)), home, away);
+      hit = pick(found.filter((v) => isHighlightsOf(v, game, home, away, today, players)), home, away);
     }
     return { hit, searched };
   }

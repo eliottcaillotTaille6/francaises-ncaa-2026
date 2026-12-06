@@ -359,7 +359,8 @@ let hlFound = 0;
       // API YouTube : une recherche (100 unités) au plus une fois par match et par jour, et 4 000 unités par passage
       const allowSearch = g.highlights?.searched !== today && ytapi.usedUnits() < 4000;
       const { hit, searched } = await highlights.findHighlights(g, { home: [searchName(g.home)], away: [searchName(g.away)] },
-        { home: extraOf(g.home), away: extraOf(g.away) }, today, { channels: siteConfig.highlight_channels, allowSearch });
+        { home: extraOf(g.home), away: extraOf(g.away) }, today, { channels: siteConfig.highlight_channels, allowSearch,
+          players: Object.keys(g.lines ?? {}).map((id) => players.find((p) => p.id === id)?.name).filter(Boolean) });
       const better = (a, b) => (a.official ? 1 : 0) - (b.official ? 1 : 0) || a.duration_s - b.duration_s;
       if (hit && (!g.highlights?.url || better(hit, g.highlights) > 0)) {
         if (!g.highlights?.url) hlFound++;
