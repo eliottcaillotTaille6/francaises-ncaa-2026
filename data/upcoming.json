@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:05:15.240Z",
+ "updated": "2026-12-07T20:29:24.817Z",
  "games": [
   {
    "espn_event_id": "401921082",
@@ -620,6 +620,93 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401925984"
+  },
+  {
+   "espn_event_id": "401921456",
+   "tipoff_utc": "2026-12-10T16:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Purdue",
+    "team": null,
+    "espn_id": "2509"
+   },
+   "away": {
+    "name": "Central Michigan",
+    "team": "Central Michigan",
+    "espn_id": "2117"
+   },
+   "tv": [
+    "B1G+"
+   ],
+   "teams": [
+    "Central Michigan"
+   ],
+   "players": [
+    {
+     "id": "jawelle-daquin",
+     "name": "Jawelle Daquin",
+     "team": "Central Michigan"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401921456"
+  },
+  {
+   "espn_event_id": "401915329",
+   "tipoff_utc": "2026-12-10T16:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Princeton",
+    "team": "Princeton",
+    "espn_id": "163"
+   },
+   "away": {
+    "name": "Rhode Island",
+    "team": null,
+    "espn_id": "227"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Princeton"
+   ],
+   "players": [
+    {
+     "id": "sarah-aldeguer",
+     "name": "Sarah Aldeguer",
+     "team": "Princeton"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401915329"
+  },
+  {
+   "espn_event_id": "401918652",
+   "tipoff_utc": "2026-12-10T17:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Louisiana-Monroe",
+    "team": "Louisiana-Monroe",
+    "espn_id": "2433"
+   },
+   "away": {
+    "name": "Central Baptist",
+    "team": null,
+    "espn_id": "3079"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Louisiana-Monroe"
+   ],
+   "players": [
+    {
+     "id": "lea-nadolny",
+     "name": "Lea Nadolny",
+     "team": "Louisiana-Monroe"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918652"
   }
  ]
 }
