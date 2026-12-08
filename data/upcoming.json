@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:02:37.450Z",
+ "updated": "2026-12-08T19:17:07.465Z",
  "games": [
   {
    "espn_event_id": "401913671",
@@ -680,6 +680,35 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401923118"
+  },
+  {
+   "espn_event_id": "401913839",
+   "tipoff_utc": "2026-12-11T17:15Z",
+   "neutral": false,
+   "home": {
+    "name": "Rice",
+    "team": null,
+    "espn_id": "242"
+   },
+   "away": {
+    "name": "Houston",
+    "team": "Houston",
+    "espn_id": "248"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Houston"
+   ],
+   "players": [
+    {
+     "id": "elodie-lutbert",
+     "name": "Elodie Lutbert",
+     "team": "Houston"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913839"
   }
  ]
 }
