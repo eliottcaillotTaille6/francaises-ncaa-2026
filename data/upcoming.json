@@ -1,213 +1,6 @@
 {
- "updated": "2026-12-08T19:17:07.465Z",
+ "updated": "2026-12-09T07:02:48.459Z",
  "games": [
-  {
-   "espn_event_id": "401913671",
-   "tipoff_utc": "2026-12-08T23:00Z",
-   "neutral": false,
-   "home": {
-    "name": "George Washington",
-    "team": null,
-    "espn_id": "45"
-   },
-   "away": {
-    "name": "Loyola Maryland",
-    "team": "Loyola Maryland",
-    "espn_id": "2352"
-   },
-   "tv": [
-    "ESPN+",
-    "Patriot League TV"
-   ],
-   "teams": [
-    "Loyola Maryland"
-   ],
-   "players": [
-    {
-     "id": "amandine-amorich",
-     "name": "Amandine Amorich",
-     "team": "Loyola Maryland"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913671"
-  },
-  {
-   "espn_event_id": "401906991",
-   "tipoff_utc": "2026-12-08T23:30Z",
-   "neutral": false,
-   "home": {
-    "name": "Kansas State",
-    "team": "Kansas State",
-    "espn_id": "2306"
-   },
-   "away": {
-    "name": "Western Illinois",
-    "team": null,
-    "espn_id": "2710"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "Kansas State"
-   ],
-   "players": [
-    {
-     "id": "tea-cleante",
-     "name": "Téa Cléante",
-     "team": "Kansas State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401906991"
-  },
-  {
-   "espn_event_id": "401916089",
-   "tipoff_utc": "2026-12-08T23:30Z",
-   "neutral": false,
-   "home": {
-    "name": "Arizona State",
-    "team": null,
-    "espn_id": "9"
-   },
-   "away": {
-    "name": "UTRGV",
-    "team": "UTRGV",
-    "espn_id": "292"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "UTRGV"
-   ],
-   "players": [
-    {
-     "id": "lina-fimbo",
-     "name": "Lina Fimbo",
-     "team": "UTRGV"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401916089"
-  },
-  {
-   "espn_event_id": "401912960",
-   "tipoff_utc": "2026-12-09T00:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Tennessee",
-    "team": "Tennessee",
-    "espn_id": "2633"
-   },
-   "away": {
-    "name": "North Carolina Central",
-    "team": null,
-    "espn_id": "2428"
-   },
-   "tv": [
-    "SEC Network"
-   ],
-   "teams": [
-    "Tennessee"
-   ],
-   "players": [
-    {
-     "id": "harissoum-coulibaly",
-     "name": "Harissoum Coulibaly",
-     "team": "Tennessee"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912960"
-  },
-  {
-   "espn_event_id": "401927992",
-   "tipoff_utc": "2026-12-09T00:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Jacksonville State",
-    "team": "Jacksonville State",
-    "espn_id": "55"
-   },
-   "away": {
-    "name": "Point",
-    "team": null,
-    "espn_id": "107607"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "Jacksonville State"
-   ],
-   "players": [
-    {
-     "id": "kayna-chnina",
-     "name": "Kayna Chnina",
-     "team": "Jacksonville State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927992"
-  },
-  {
-   "espn_event_id": "401903562",
-   "tipoff_utc": "2026-12-09T02:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Washington State",
-    "team": "Washington State",
-    "espn_id": "265"
-   },
-   "away": {
-    "name": "Eastern Washington",
-    "team": null,
-    "espn_id": "331"
-   },
-   "tv": [],
-   "teams": [
-    "Washington State"
-   ],
-   "players": [
-    {
-     "id": "charlotte-abraham",
-     "name": "Charlotte Abraham",
-     "team": "Washington State"
-    },
-    {
-     "id": "tahara-magassa",
-     "name": "Tahara Magassa",
-     "team": "Washington State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401903562"
-  },
-  {
-   "espn_event_id": "401917745",
-   "tipoff_utc": "2026-12-09T02:30Z",
-   "neutral": false,
-   "home": {
-    "name": "Sacramento State",
-    "team": null,
-    "espn_id": "16"
-   },
-   "away": {
-    "name": "San Francisco",
-    "team": "San Francisco",
-    "espn_id": "2539"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "San Francisco"
-   ],
-   "players": [
-    {
-     "id": "ines-babaya",
-     "name": "Ines Babaya",
-     "team": "San Francisco"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401917745"
-  },
   {
    "espn_event_id": "401929144",
    "tipoff_utc": "2026-12-09T16:00Z",
@@ -576,6 +369,7 @@
     "espn_id": "2253"
    },
    "tv": [
+    "Fox 9 MN",
     "Summit League Network",
     "Midco Sports Plus"
    ],
@@ -709,6 +503,40 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913839"
+  },
+  {
+   "espn_event_id": "401929112",
+   "tipoff_utc": "2026-12-12T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Robert Morris",
+    "team": "Robert Morris",
+    "espn_id": "2523"
+   },
+   "away": {
+    "name": "Shippensburg",
+    "team": null,
+    "espn_id": "2559"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Robert Morris"
+   ],
+   "players": [
+    {
+     "id": "myriam-traore",
+     "name": "Myriam Traoré",
+     "team": "Robert Morris"
+    },
+    {
+     "id": "sira-diarra",
+     "name": "Sira Diarra",
+     "team": "Robert Morris"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401929112"
   }
  ]
 }
