@@ -122,9 +122,23 @@ function statLine(s) {
 }
 const lineButton = (line) => (line?.status === 'played' && line.stats
   ? `<button type="button" class="copy-line" data-line="${esc(statLine(line.stats))}" title="Copier : ${esc(statLine(line.stats))}">Ligne</button>` : '');
+// Bouton « Moyenne » (profil) : moyennes de la saison en une phrase (« Elle affiche des moyennes de 19,5 points,
+// 2,8 rebonds, 3,3 passes décisives, 45,6 % au tir, 33,3 % à 3 points, 1,9 interception et 0 contre en 32,9 minutes »)
+function avgSentence(a) {
+  const d = (v) => (Math.round(v * 10) / 10).toLocaleString('fr-FR', { maximumFractionDigits: 1 });
+  const pl = (v, one, many) => `${d(v)} ${Math.round(v * 10) / 10 >= 2 ? many : one}`;
+  const parts = [pl(a.pts, 'point', 'points'), pl(a.reb, 'rebond', 'rebonds'), pl(a.ast, 'passe décisive', 'passes décisives')];
+  if (a.fga) parts.push(`${d((a.fgm / a.fga) * 100)} % au tir`);
+  if (a.tpa) parts.push(`${d((a.tpm / a.tpa) * 100)} % à 3 points`);
+  parts.push(pl(a.stl, 'interception', 'interceptions'), pl(a.blk, 'contre', 'contres'));
+  return `Elle affiche des moyennes de ${parts.slice(0, -1).join(', ')} et ${parts.at(-1)} en ${pl(a.min, 'minute', 'minutes')}`;
+}
+const avgButton = (a, label = 'Moyenne') => (a.gp
+  ? `<button type="button" class="copy-line" data-line="${esc(avgSentence(a))}" title="Copier : ${esc(avgSentence(a))}">${esc(label)}</button>` : '');
 document.addEventListener('click', async (e) => {
   const b = e.target.closest?.('.copy-line');
   if (!b) return;
+  b.dataset.label ??= b.textContent;
   try {
     await navigator.clipboard.writeText(b.dataset.line);
     b.textContent = 'Copiée ✓';
@@ -137,7 +151,7 @@ document.addEventListener('click', async (e) => {
     b.textContent = document.execCommand('copy') ? 'Copiée ✓' : 'Copie impossible';
     ta.remove();
   }
-  setTimeout(() => { b.textContent = 'Ligne'; }, 1500);
+  setTimeout(() => { b.textContent = b.dataset.label; }, 1500);
 });
 const linksHTML = (g, team, line) =>
   `<div class="links">${gameLinks(g, team, line).map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener"${l.title ? ` title="${esc(l.title)}"` : ''}>${esc(l.label)}</a>`).join('')}${lineButton(line)}</div>`;
@@ -299,7 +313,7 @@ function pagePlayer(id) {
   return `<p>${backLink()}</p>
     <h1>${esc(p.name)}</h1>
     <dl class="bio">${bio.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
-    ${p.espn_athlete_id ? `<p class="links"><a href="https://www.espn.com/womens-college-basketball/player/_/id/${esc(p.espn_athlete_id)}" target="_blank" rel="noopener">Fiche ESPN</a></p>` : ''}
+    ${p.espn_athlete_id || a.gp ? `<p class="links">${p.espn_athlete_id ? `<a href="https://www.espn.com/womens-college-basketball/player/_/id/${esc(p.espn_athlete_id)}" target="_blank" rel="noopener">Fiche ESPN</a>` : ''}${avgButton(a)}</p>` : ''}
     <h2>Moyennes de la saison</h2>
     <div class="averages">
       ${av('Matchs (tit.)', `${a.gp} (${a.gs})`)}${av('Points', fmt1(a.pts))}${av('Rebonds', fmt1(a.reb))}
