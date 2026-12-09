@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:11:17.738Z",
+ "updated": "2026-12-09T21:59:35.747Z",
  "season": "2026-27",
  "games": [
   {
@@ -32802,7 +32802,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -33207,7 +33208,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -33291,8 +33293,11 @@
     "fac"
    ],
    "youtube": {
-    "url": null,
-    "checked": "2026-12-09"
+    "url": "https://www.youtube.com/watch?v=bjcEXh5WGLw",
+    "title": "WOMEN'S BASKETBALL: Washington State vs. Portland | December 5, 2026",
+    "kind": "full",
+    "duration_s": 7851,
+    "channel": "Pac-12"
    },
    "highlights": {
     "url": "https://www.youtube.com/watch?v=Dy7qMuGLp1A",
@@ -33452,12 +33457,16 @@
     "fac"
    ],
    "youtube": {
-    "url": null,
-    "checked": "2026-12-09"
+    "url": "https://www.youtube.com/watch?v=GuhskzFk3-g",
+    "title": "WOMEN'S BASKETBALL: Colorado State vs. Southern | December 5, 2026",
+    "kind": "full",
+    "duration_s": 7091,
+    "channel": "Pac-12"
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -33534,7 +33543,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -33696,7 +33706,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -34138,7 +34149,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -34351,7 +34363,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -34428,7 +34441,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -34589,7 +34603,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -35644,7 +35659,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -35801,7 +35817,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -36038,7 +36055,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -36158,7 +36176,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401903562",
-     "updated": "2026-12-09T12:11:05.763Z"
+     "updated": "2026-12-09T21:58:43.257Z"
     },
     "tahara-magassa": {
      "player_id": "tahara-magassa",
@@ -36170,7 +36188,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401903562",
-     "updated": "2026-12-09T12:11:05.764Z"
+     "updated": "2026-12-09T21:58:43.257Z"
     }
    },
    "sources": [
@@ -36186,7 +36204,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -36250,7 +36269,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913671",
-     "updated": "2026-12-09T12:11:05.782Z"
+     "updated": "2026-12-09T21:58:48.486Z"
     }
    },
    "sources": [
@@ -36263,7 +36282,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -36327,7 +36347,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401912960",
-     "updated": "2026-12-09T12:11:05.794Z"
+     "updated": "2026-12-09T21:58:50.630Z"
     }
    },
    "sources": [
@@ -36342,8 +36362,12 @@
     "channel": "Walter Gaming"
    },
    "highlights": {
-    "url": null,
-    "checked": "2026-12-09"
+    "url": "https://www.youtube.com/watch?v=Qj7ulGnGp0U",
+    "title": "HIGHLIGHTS: Tennessee vs  NC Central (Lady Vols 131, Eagles 41)",
+    "channel": "Tennessee Athletics",
+    "duration_s": 177,
+    "official": true,
+    "searched": "2026-12-09"
    }
   },
   {
@@ -36407,7 +36431,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927992",
-     "updated": "2026-12-09T12:11:05.821Z"
+     "updated": "2026-12-09T21:58:55.024Z"
     }
    },
    "sources": [
@@ -36420,7 +36444,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-09"
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   },
   {
@@ -36467,7 +36492,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401917745",
-     "updated": "2026-12-09T12:11:05.807Z"
+     "updated": "2026-12-09T21:58:52.145Z"
     }
    },
    "sources": [
@@ -36540,7 +36565,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401916089",
-     "updated": "2026-12-09T12:11:05.812Z"
+     "updated": "2026-12-09T21:58:53.601Z"
     }
    },
    "sources": [
@@ -36620,7 +36645,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401906991",
-     "updated": "2026-12-09T12:11:05.775Z"
+     "updated": "2026-12-09T21:58:45.398Z"
     }
    },
    "sources": [
@@ -36637,6 +36662,84 @@
     "channel": "Big 12 Conference",
     "duration_s": 531,
     "official": true
+   }
+  },
+  {
+   "id": "2026-12-09-iu-indianapolis-at-ball-state",
+   "date_et": "2026-12-09",
+   "tipoff_utc": "2026-12-09T16:00Z",
+   "time_local": "11 AM",
+   "neutral": false,
+   "home": {
+    "name": "Ball State",
+    "team": "Ball State",
+    "score": 78,
+    "espn_id": "2050"
+   },
+   "away": {
+    "name": "IU Indianapolis",
+    "team": null,
+    "score": 56,
+    "espn_id": "85"
+   },
+   "teams": [
+    "Ball State"
+   ],
+   "espn_event_id": "401929144",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401929144",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401929144",
+    "fac": {
+     "Ball State": {
+      "box": "https://ballstatesports.com/sports/womens-basketball/stats/2026-27/iu-indy/boxscore/14620",
+      "pbp": "https://ballstatesports.com/sports/womens-basketball/stats/2026-27/iu-indy/boxscore/14620"
+     }
+    },
+    "official_box": "https://ballstatesports.com/sports/womens-basketball/stats/2026-27/iu-indy/boxscore/14620"
+   },
+   "lines": {
+    "aniss-tagayi": {
+     "player_id": "aniss-tagayi",
+     "team": "Ball State",
+     "jersey": "24",
+     "status": "played",
+     "starter": true,
+     "reason": "",
+     "stats": {
+      "min": 23,
+      "pts": 11,
+      "fgm": 5,
+      "fga": 10,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 2,
+      "dreb": 3,
+      "reb": 5,
+      "ast": 1,
+      "stl": 0,
+      "blk": 1,
+      "to": 0,
+      "pf": 1
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401929144",
+     "updated": "2026-12-09T21:58:47.053Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-09"
+   },
+   "highlights": {
+    "url": null,
+    "checked": "2026-12-09",
+    "searched": "2026-12-09"
    }
   }
  ]
