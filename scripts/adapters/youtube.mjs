@@ -63,7 +63,8 @@ export function matchesGame(title, game, names) {
   if (!/women|feminin|femenino/i.test(plain(title))) return false;
   const d = titleDate(title);
   if (!d || ![game.date_et, addDays(game.date_et, -1), addDays(game.date_et, 1)].includes(d)) return false;
-  const matchup = title.split('|')[0].replace(/\b(full game|match complet|highlights?|resume|résumé)\b.*$/i, '');
+  // « WOMEN'S BASKETBALL: Washington State vs. Eastern Washington | December 8, 2026 | Pac-12 » : préfixe ôté
+  const matchup = title.split('|')[0].replace(/^[^:|]*\bbasketball\s*:\s*/i, '').replace(/\b(full game|match complet|highlights?|resume|résumé)\b.*$/i, '');
   const sides = matchup.split(/\s+(?:vs\.?|contre|at|@|v)\s+/i).map((s) => s.trim()).filter(Boolean);
   if (sides.length !== 2) return false;
   const best = (side) => (cands) => Math.max(...cands.map((c) => teamSimilarity(side, c)));

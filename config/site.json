@@ -10,6 +10,11 @@
         "label": "Walter Gaming",
         "search_url": "https://www.youtube.com/@WALTERGAMINGYT/search?query=",
         "channel_id": "UCuc1YiAjTRklULbPrJ5wBYA"
+      },
+      {
+        "label": "Pac-12",
+        "search_url": "https://www.youtube.com/@pac12/search?query=",
+        "channel_id": "UCtxdtF8iCxZw593FSUIPrxg"
       }
     ]
   },

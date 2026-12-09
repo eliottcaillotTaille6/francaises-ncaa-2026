@@ -302,10 +302,11 @@ for (const team of teamNames) {
 }
 
 // ---------- vidéo YouTube ----------
-// On cherche le match sur la chaîne de référence (config/site.json → youtube.channels).
+// On cherche le match sur les chaînes de référence (config/site.json → youtube.channels), dans l'ordre :
+// Walter Gaming, puis la chaîne Pac-12 qui publie les matchs complets de ses facs (« WOMEN'S BASKETBALL: … »).
 // Trouvé : lien direct vers la vidéo. Sinon le site affiche la recherche YouTube générale,
 // et on retente chaque jour pendant 10 jours (les vidéos sont souvent publiées le lendemain).
-const channel = siteConfig.youtube?.channels?.[0];
+const channels = siteConfig.youtube?.channels ?? [];
 let ytFound = 0;
 // Coupe-circuit : YouTube refuse parfois toutes les connexions des serveurs de GitHub (« fetch failed », depuis le
 // 1er décembre 2026, surtout la nuit). Chaque recherche ratée coûtait 20 à 30 s de nouveaux essais : 172 échecs ont
@@ -315,7 +316,7 @@ const YT_BREAK = 3;
 let ytFails = 0, ytSkipped = 0;
 const ytDown = () => ytFails >= YT_BREAK;
 const ytFailed = (e) => { ytFails++; if (ytFails === YT_BREAK) errors.push(`YouTube injoignable (${e.message}) : recherches de vidéos suspendues pour cette mise à jour`); };
-if (channel) {
+if (channels.length) {
   const alias = siteConfig.team_names ?? {};
   const namesOf = (side) => {
     const n = [side.team ? sources[side.team]?.youtube_name : null, alias[side.name], side.name, side.team];
@@ -327,15 +328,21 @@ if (channel) {
     if (g.youtube?.url) continue;
     if (g.date_et < addDays(today, -10) && !dates.includes(g.date_et)) continue;
     if (ytDown()) { ytSkipped++; continue; }
-    try {
-      const hit = await youtube.findOnChannel(channel, g, { home: namesOf(g.home), away: namesOf(g.away) });
-      g.youtube = hit ? { ...hit, channel: channel.label } : { url: null, checked: today };
-      if (hit) ytFound++;
-      ytFails = 0;
-    } catch (e) {
-      if (!e.status || e.status === 403 || e.status === 429 || e.status >= 500) { ytFailed(e); continue; }   // refus de YouTube : coupe-circuit
-      errors.push(`Recherche YouTube ${channel.label} (${g.id}) : ${e.message}`);
+    let hit = null, failed = false;
+    for (const channel of channels) {
+      if (ytDown()) { failed = true; break; }
+      try {
+        hit = await youtube.findOnChannel(channel, g, { home: namesOf(g.home), away: namesOf(g.away) });
+        ytFails = 0;
+        if (hit) { hit = { ...hit, channel: channel.label }; break; }
+      } catch (e) {
+        failed = true;
+        if (!e.status || e.status === 403 || e.status === 429 || e.status >= 500) ytFailed(e);   // refus de YouTube : coupe-circuit
+        else errors.push(`Recherche YouTube ${channel.label} (${g.id}) : ${e.message}`);
+      }
     }
+    if (hit) { g.youtube = hit; ytFound++; }
+    else if (!failed) g.youtube = { url: null, checked: today };   // « vérifié » seulement si toutes les chaînes ont répondu
   }
 }
 
