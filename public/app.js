@@ -123,7 +123,8 @@ function statLine(s) {
 const lineButton = (line) => (line?.status === 'played' && line.stats
   ? `<button type="button" class="copy-line" data-line="${esc(statLine(line.stats))}" title="Copier : ${esc(statLine(line.stats))}">Ligne</button>` : '');
 // Bouton « Moyenne » (profil) : moyennes de la saison en une phrase (« Elle affiche des moyennes de 19,5 points,
-// 2,8 rebonds, 3,3 passes décisives, 45,6 % au tir, 33,3 % à 3 points, 1,9 interception et 0 contre en 32,9 minutes »)
+// 2,8 rebonds, 3,3 passes décisives, 45,6 % au tir, 33,3 % à 3 points, 1,9 interception et 0 contre en 33 minutes » ;
+// minutes arrondies à l'entier)
 function avgSentence(a) {
   const d = (v) => (Math.round(v * 10) / 10).toLocaleString('fr-FR', { maximumFractionDigits: 1 });
   const pl = (v, one, many) => `${d(v)} ${Math.round(v * 10) / 10 >= 2 ? many : one}`;
@@ -131,7 +132,7 @@ function avgSentence(a) {
   if (a.fga) parts.push(`${d((a.fgm / a.fga) * 100)} % au tir`);
   if (a.tpa) parts.push(`${d((a.tpm / a.tpa) * 100)} % à 3 points`);
   parts.push(pl(a.stl, 'interception', 'interceptions'), pl(a.blk, 'contre', 'contres'));
-  return `Elle affiche des moyennes de ${parts.slice(0, -1).join(', ')} et ${parts.at(-1)} en ${pl(a.min, 'minute', 'minutes')}`;
+  return `Elle affiche des moyennes de ${parts.slice(0, -1).join(', ')} et ${parts.at(-1)} en ${pl(Math.round(a.min), 'minute', 'minutes')}`;
 }
 const avgButton = (a, label = 'Moyenne') => (a.gp
   ? `<button type="button" class="copy-line" data-line="${esc(avgSentence(a))}" title="Copier : ${esc(avgSentence(a))}">${esc(label)}</button>` : '');
