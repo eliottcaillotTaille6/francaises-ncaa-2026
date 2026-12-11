@@ -1,127 +1,6 @@
 {
- "updated": "2026-12-10T23:44:39.472Z",
+ "updated": "2026-12-11T07:15:22.457Z",
  "games": [
-  {
-   "espn_event_id": "401918731",
-   "tipoff_utc": "2026-12-10T22:00Z",
-   "neutral": false,
-   "home": {
-    "name": "St. Thomas",
-    "team": null,
-    "espn_id": "2900"
-   },
-   "away": {
-    "name": "Grand Canyon",
-    "team": "Grand Canyon",
-    "espn_id": "2253"
-   },
-   "tv": [
-    "Fox 9 MN",
-    "Summit League Network",
-    "Midco Sports Plus"
-   ],
-   "teams": [
-    "Grand Canyon"
-   ],
-   "players": [
-    {
-     "id": "ines-zounia",
-     "name": "Ines Zounia",
-     "team": "Grand Canyon"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918731"
-  },
-  {
-   "espn_event_id": "401916169",
-   "tipoff_utc": "2026-12-10T23:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Morgan State",
-    "team": null,
-    "espn_id": "2415"
-   },
-   "away": {
-    "name": "Mount St. Mary's",
-    "team": "Mount St. Mary's",
-    "espn_id": "116"
-   },
-   "tv": [],
-   "teams": [
-    "Mount St. Mary's"
-   ],
-   "players": [
-    {
-     "id": "thelma-barbitch",
-     "name": "Thelma Barbitch",
-     "team": "Mount St. Mary's"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401916169"
-  },
-  {
-   "espn_event_id": "401913022",
-   "tipoff_utc": "2026-12-10T23:30Z",
-   "neutral": false,
-   "home": {
-    "name": "Xavier",
-    "team": "Xavier",
-    "espn_id": "2752"
-   },
-   "away": {
-    "name": "IU Southeast",
-    "team": null,
-    "espn_id": "387"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "Xavier"
-   ],
-   "players": [
-    {
-     "id": "lucile-jerome",
-     "name": "Lucile Jerome",
-     "team": "Xavier"
-    },
-    {
-     "id": "stella-mavuanga",
-     "name": "Stella Mavuanga",
-     "team": "Xavier"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913022"
-  },
-  {
-   "espn_event_id": "401923118",
-   "tipoff_utc": "2026-12-11T02:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Marquette",
-    "team": "Marquette",
-    "espn_id": "269"
-   },
-   "away": {
-    "name": "Villanova",
-    "team": null,
-    "espn_id": "222"
-   },
-   "tv": [
-    "truTV"
-   ],
-   "teams": [
-    "Marquette"
-   ],
-   "players": [
-    {
-     "id": "amina-traore",
-     "name": "Amina Traore",
-     "team": "Marquette"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401923118"
-  },
   {
    "espn_event_id": "401913839",
    "tipoff_utc": "2026-12-11T17:15Z",
@@ -1004,6 +883,40 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401916090"
+  },
+  {
+   "espn_event_id": "401918439",
+   "tipoff_utc": "2026-12-14T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Texas Southern",
+    "team": null,
+    "espn_id": "2640"
+   },
+   "away": {
+    "name": "Tarleton State",
+    "team": "Tarleton State",
+    "espn_id": "2627"
+   },
+   "tv": [
+    "SWAC TV"
+   ],
+   "teams": [
+    "Tarleton State"
+   ],
+   "players": [
+    {
+     "id": "rose-boisnel",
+     "name": "Rose Boisnel",
+     "team": "Tarleton State"
+    },
+    {
+     "id": "astrid-mukulumpe",
+     "name": "Astrid Mukulumpe",
+     "team": "Tarleton State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918439"
   }
  ]
 }
