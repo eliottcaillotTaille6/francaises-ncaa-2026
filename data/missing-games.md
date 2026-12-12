@@ -1,6 +1,6 @@
 # Matchs joués sans stats
 
-Mis à jour le 2026-12-11. Référence : calendrier officiel de chaque fac (ou calendrier ESPN quand le site est illisible). Les matchs d'exhibition sont exclus.
+Mis à jour le 2026-12-12. Référence : calendrier officiel de chaque fac (ou calendrier ESPN quand le site est illisible). Les matchs d'exhibition sont exclus.
 
 - 27 novembre 2026 — **FIU** vs NIU vs Manhattan : date passée mais aucun résultat publié sur le calendrier. [Calendrier](https://fiusports.com/sports/womens-basketball/schedule/2026-27)
 - 29 novembre 2026 — **FIU** vs NIU vs North Dakota : date passée mais aucun résultat publié sur le calendrier. [Calendrier](https://fiusports.com/sports/womens-basketball/schedule/2026-27)

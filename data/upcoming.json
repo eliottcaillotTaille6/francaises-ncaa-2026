@@ -1,40 +1,6 @@
 {
- "updated": "2026-12-12T00:06:49.769Z",
+ "updated": "2026-12-12T07:02:30.517Z",
  "games": [
-  {
-   "espn_event_id": "401929112",
-   "tipoff_utc": "2026-12-12T00:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Robert Morris",
-    "team": "Robert Morris",
-    "espn_id": "2523"
-   },
-   "away": {
-    "name": "Shippensburg",
-    "team": null,
-    "espn_id": "2559"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "Robert Morris"
-   ],
-   "players": [
-    {
-     "id": "myriam-traore",
-     "name": "Myriam Traoré",
-     "team": "Robert Morris"
-    },
-    {
-     "id": "sira-diarra",
-     "name": "Sira Diarra",
-     "team": "Robert Morris"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401929112"
-  },
   {
    "espn_event_id": "401918853",
    "tipoff_utc": "2026-12-12T17:00Z",
@@ -888,6 +854,90 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918439"
+  },
+  {
+   "espn_event_id": "401921622",
+   "tipoff_utc": "2026-12-15T02:00Z",
+   "neutral": false,
+   "home": {
+    "name": "UC Irvine",
+    "team": null,
+    "espn_id": "300"
+   },
+   "away": {
+    "name": "New Mexico State",
+    "team": "New Mexico State",
+    "espn_id": "166"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "New Mexico State"
+   ],
+   "players": [
+    {
+     "id": "fanta-keita",
+     "name": "Fanta Keita",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "aissatou-keita",
+     "name": "Aissatou Keita",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "aimee-michel",
+     "name": "Aimée Michel",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "eva-agba",
+     "name": "Eva Agba",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "imane-loubibet",
+     "name": "Imane Loubibet",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "lilyana-fontcha",
+     "name": "Lilyana Fontcha",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "talia-kavoka",
+     "name": "Talia Kavoka",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "justine-mouyokolo",
+     "name": "Justine Mouyokolo",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "eva-hamlil",
+     "name": "Eva Hamlil",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "julia-saillard",
+     "name": "Julia Saillard",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "sena-sert",
+     "name": "Sena Sert",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "stacy-chovino",
+     "name": "Stacy Chovino",
+     "team": "New Mexico State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401921622"
   }
  ]
 }
