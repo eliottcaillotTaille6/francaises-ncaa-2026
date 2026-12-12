@@ -13,6 +13,7 @@ import * as youtube from './adapters/youtube.mjs';
 import * as highlights from './adapters/highlights.mjs';
 import * as ytapi from './lib/ytapi.mjs';
 import { fetchJSON } from './lib/http.mjs';
+import { addRecords } from './lib/records.mjs';
 import { todayET, addDays, dateRange } from './lib/time.mjs';
 import { slugify, normalizeName } from './lib/normalize.mjs';
 import { findInFacBox, teamSimilarity, pickTeam } from './lib/match.mjs';
@@ -425,6 +426,8 @@ fs.writeFileSync(OUT === 'data/games.json' ? 'data/upcoming.json' : OUT.replace(
 
 // ---------- écriture ----------
 const all = [...games.values()].sort((a, b) => a.date_et.localeCompare(b.date_et) || a.id.localeCompare(b.id));
+// records de points en NCAA (encart « Record NCAA » des cartes), d'après les journaux de matchs ESPN
+if (OUT === 'data/games.json') errors.push(...await addRecords(all, players));
 fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), season: '2026-27', games: all }, null, 1) + '\n');
 
 // ---------- rapports ----------

@@ -205,6 +205,14 @@ function averages(id) {
 }
 
 // ---------- composants ----------
+// Record de points en NCAA (data/records.json, d'après le journal de matchs ESPN de la joueuse)
+const recordBadge = (l) => {
+  const r = l.record;
+  if (!r?.ncaa) return '';
+  const tip = `${r.ncaa === 'equal' ? 'Égale son' : 'Nouveau'} record de points en NCAA (matchs ESPN depuis ${r.since})`
+    + (r.prev ? ` · ancien record : ${r.prev.pts} pts (${r.prev.opp}, ${r.prev.season})` : '');
+  return `<span class="badge record" title="${esc(tip)}">${r.ncaa === 'equal' ? 'Égale record NCAA' : 'Record NCAA'}</span>`;
+};
 const srcBadge = (l) => `<span class="badge src" title="Source des stats">${l.source === 'espn' ? 'ESPN' : l.source === 'fac' ? 'Site fac' : 'NCAA'}</span>`;
 const statusText = (l) => (l.status === 'dnp' ? `N'a pas joué${l.reason ? ` (${esc(l.reason)})` : ''}` : 'Absente de la feuille de match');
 
@@ -244,7 +252,7 @@ function cardHTML(g, l) {
     </div>
     ${gameMeta(g, l.team)}
     ${statlineHTML(s)}
-    <div class="badges">${tags.map((t) => `<span class="badge accent">${esc(t)}</span>`).join('')}${l.starter ? '<span class="badge">Titulaire</span>' : '<span class="badge">Remplaçante</span>'}${srcBadge(l)}</div>
+    <div class="badges">${tags.map((t) => `<span class="badge accent">${esc(t)}</span>`).join('')}${l.starter ? '<span class="badge">Titulaire</span>' : '<span class="badge">Remplaçante</span>'}${recordBadge(l)}${srcBadge(l)}</div>
     ${linksHTML(g, l.team, l)}
   </article>`;
 }

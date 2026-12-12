@@ -1,0 +1,3610 @@
+{
+ "players": {
+  "maeva-gauffrenet": {
+   "espn": "5315590",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 16,
+     "opp": "vs Westminster (UT) Griffins",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401914336",
+     "utc": "2026-12-05T21:00:00.000+00:00",
+     "opp": "vs Utah Tech Trailblazers",
+     "pts": 3
+    },
+    {
+     "id": "401914331",
+     "utc": "2026-12-04T02:00:00.000+00:00",
+     "opp": "vs Southern Utah Thunderbirds",
+     "pts": 8
+    },
+    {
+     "id": "401923133",
+     "utc": "2026-11-29T00:00:00.000+00:00",
+     "opp": "vs Utah Valley Wolverines",
+     "pts": 7
+    },
+    {
+     "id": "401926985",
+     "utc": "2026-11-22T22:00:00.000+00:00",
+     "opp": "@ UC Riverside Highlanders",
+     "pts": 9
+    },
+    {
+     "id": "401917712",
+     "utc": "2026-11-21T03:00:00.000+00:00",
+     "opp": "@ Loyola Marymount Lions",
+     "pts": 2
+    },
+    {
+     "id": "401921616",
+     "utc": "2026-11-19T02:00:00.000+00:00",
+     "opp": "@ UC Irvine Anteaters",
+     "pts": 2
+    },
+    {
+     "id": "401916149",
+     "utc": "2026-11-04T02:00:00.000+00:00",
+     "opp": "@ BYU Cougars",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "aziliz-le-guen": {
+   "espn": "5457827",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401914336",
+     "utc": "2026-12-05T21:00:00.000+00:00",
+     "opp": "vs Utah Tech Trailblazers",
+     "pts": 3
+    },
+    {
+     "id": "401923133",
+     "utc": "2026-11-29T00:00:00.000+00:00",
+     "opp": "vs Utah Valley Wolverines",
+     "pts": 0
+    },
+    {
+     "id": "401921616",
+     "utc": "2026-11-19T02:00:00.000+00:00",
+     "opp": "@ UC Irvine Anteaters",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "elodie-lutbert": {
+   "espn": "5323969",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 18,
+     "opp": "vs Abilene Christian Wildcats",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401913839",
+     "utc": "2026-12-11T17:15:00.000+00:00",
+     "opp": "@ Rice Owls",
+     "pts": 14
+    },
+    {
+     "id": "401923483",
+     "utc": "2026-12-08T01:00:00.000+00:00",
+     "opp": "vs Montana State Bobcats",
+     "pts": 10
+    },
+    {
+     "id": "401923344",
+     "utc": "2026-12-03T17:00:00.000+00:00",
+     "opp": "vs Texas Southern Tigers",
+     "pts": 17
+    },
+    {
+     "id": "401929191",
+     "utc": "2026-11-29T23:30:00.000+00:00",
+     "opp": "vs Tennessee Lady Volunteers",
+     "pts": 15
+    },
+    {
+     "id": "401929189",
+     "utc": "2026-11-27T21:00:00.000+00:00",
+     "opp": "vs Creighton Bluejays",
+     "pts": 20
+    },
+    {
+     "id": "401923482",
+     "utc": "2026-11-24T01:00:00.000+00:00",
+     "opp": "vs Prairie View A&M Lady Panthers",
+     "pts": 38
+    },
+    {
+     "id": "401923003",
+     "utc": "2026-11-21T19:00:00.000+00:00",
+     "opp": "vs Houston Christian Huskies",
+     "pts": 13
+    },
+    {
+     "id": "401920441",
+     "utc": "2026-11-18T01:00:00.000+00:00",
+     "opp": "vs Texas A&M-Corpus Christi Islanders",
+     "pts": 24
+    },
+    {
+     "id": "401923481",
+     "utc": "2026-11-14T02:00:00.000+00:00",
+     "opp": "@ Montana Lady Griz",
+     "pts": 4
+    },
+    {
+     "id": "401923480",
+     "utc": "2026-11-11T01:00:00.000+00:00",
+     "opp": "vs Stephen F. Austin Ladyjacks",
+     "pts": 2
+    },
+    {
+     "id": "401923479",
+     "utc": "2026-11-06T01:00:00.000+00:00",
+     "opp": "vs Sam Houston Bearkats",
+     "pts": 8
+    },
+    {
+     "id": "401923478",
+     "utc": "2026-11-02T18:00:00.000+00:00",
+     "opp": "vs Hampton Lady Pirates",
+     "pts": 14
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "charlotte-abraham": {
+   "espn": "5241568",
+   "past": {
+    "seasons": [
+     2025,
+     2026
+    ],
+    "best": {
+     "pts": 22,
+     "opp": "vs Eastern Washington Eagles",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401903562",
+     "utc": "2026-12-09T02:00:00.000+00:00",
+     "opp": "vs Eastern Washington Eagles",
+     "pts": 21
+    },
+    {
+     "id": "401903561",
+     "utc": "2026-12-05T22:00:00.000+00:00",
+     "opp": "vs Portland Pilots",
+     "pts": 12
+    },
+    {
+     "id": "401903560",
+     "utc": "2026-12-02T02:00:00.000+00:00",
+     "opp": "@ Nevada Wolf Pack",
+     "pts": 8
+    },
+    {
+     "id": "401903559",
+     "utc": "2026-11-27T21:00:00.000+00:00",
+     "opp": "vs Missouri State Lady Bears",
+     "pts": 8
+    },
+    {
+     "id": "401903558",
+     "utc": "2026-11-26T21:00:00.000+00:00",
+     "opp": "vs Kansas Jayhawks",
+     "pts": 3
+    },
+    {
+     "id": "401903557",
+     "utc": "2026-11-18T03:30:00.000+00:00",
+     "opp": "vs Washington Huskies",
+     "pts": 0
+    },
+    {
+     "id": "401903556",
+     "utc": "2026-11-14T02:00:00.000+00:00",
+     "opp": "vs Southern Utah Thunderbirds",
+     "pts": 11
+    },
+    {
+     "id": "401903555",
+     "utc": "2026-11-09T19:00:00.000+00:00",
+     "opp": "vs Idaho Vandals",
+     "pts": 2
+    },
+    {
+     "id": "401903554",
+     "utc": "2026-11-07T03:00:00.000+00:00",
+     "opp": "@ Oregon Ducks",
+     "pts": 7
+    },
+    {
+     "id": "401903553",
+     "utc": "2026-11-03T03:00:00.000+00:00",
+     "opp": "@ California Golden Bears",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "tahara-magassa": {
+   "espn": "5313391",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401903554",
+     "utc": "2026-11-07T03:00:00.000+00:00",
+     "opp": "@ Oregon Ducks",
+     "pts": 0
+    },
+    {
+     "id": "401903553",
+     "utc": "2026-11-03T03:00:00.000+00:00",
+     "opp": "@ California Golden Bears",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "linda-amaning": {
+   "espn": "5242242",
+   "past": {
+    "seasons": [
+     2025,
+     2026
+    ],
+    "best": {
+     "pts": 20,
+     "opp": "@ Niagara Purple Eagles",
+     "season": "2024-25"
+    }
+   },
+   "current": [
+    {
+     "id": "401918523",
+     "utc": "2026-12-06T20:00:00.000+00:00",
+     "opp": "@ Missouri State Lady Bears",
+     "pts": 4
+    },
+    {
+     "id": "401906988",
+     "utc": "2026-12-02T00:30:00.000+00:00",
+     "opp": "@ Kansas State Wildcats",
+     "pts": 0
+    },
+    {
+     "id": "401918522",
+     "utc": "2026-11-29T22:40:00.000+00:00",
+     "opp": "@ Arkansas State Red Wolves",
+     "pts": 2
+    },
+    {
+     "id": "401918521",
+     "utc": "2026-11-24T00:30:00.000+00:00",
+     "opp": "vs Ozarks (AR) Eagles",
+     "pts": 8
+    },
+    {
+     "id": "401918520",
+     "utc": "2026-11-20T17:00:00.000+00:00",
+     "opp": "vs Grambling Lady Tigers",
+     "pts": 2
+    },
+    {
+     "id": "401918519",
+     "utc": "2026-11-14T19:00:00.000+00:00",
+     "opp": "vs North Florida Ospreys",
+     "pts": 6
+    },
+    {
+     "id": "401918518",
+     "utc": "2026-11-10T00:30:00.000+00:00",
+     "opp": "@ UL Monroe Warhawks",
+     "pts": 6
+    },
+    {
+     "id": "401918463",
+     "utc": "2026-11-06T01:00:00.000+00:00",
+     "opp": "@ Baylor Bears",
+     "pts": 3
+    },
+    {
+     "id": "401918517",
+     "utc": "2026-11-02T23:00:00.000+00:00",
+     "opp": "vs Hendrix Warriors",
+     "pts": 10
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "astrid-mukulumpe": {
+   "espn": "5243543",
+   "past": {
+    "seasons": [
+     2025,
+     2026
+    ],
+    "best": {
+     "pts": 2,
+     "opp": "vs Bethune-Cookman Wildcats",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401918438",
+     "utc": "2026-12-05T01:00:00.000+00:00",
+     "opp": "vs Schreiner Mountaineers",
+     "pts": 8
+    },
+    {
+     "id": "401918437",
+     "utc": "2026-12-01T01:00:00.000+00:00",
+     "opp": "vs East Texas A&M Lions",
+     "pts": 0
+    },
+    {
+     "id": "401918436",
+     "utc": "2026-11-27T21:00:00.000+00:00",
+     "opp": "vs UT Dallas Comets",
+     "pts": 10
+    },
+    {
+     "id": "401918434",
+     "utc": "2026-11-20T00:00:00.000+00:00",
+     "opp": "@ Louisiana Ragin' Cajuns",
+     "pts": 0
+    },
+    {
+     "id": "401918433",
+     "utc": "2026-11-14T18:00:00.000+00:00",
+     "opp": "@ Texas Longhorns",
+     "pts": 0
+    },
+    {
+     "id": "401918432",
+     "utc": "2026-11-12T01:00:00.000+00:00",
+     "opp": "vs Sul Ross State Lobos",
+     "pts": 0
+    },
+    {
+     "id": "401917940",
+     "utc": "2026-11-08T20:00:00.000+00:00",
+     "opp": "@ TCU Horned Frogs",
+     "pts": 2
+    },
+    {
+     "id": "401918431",
+     "utc": "2026-11-04T17:00:00.000+00:00",
+     "opp": "vs Arkansas-Pine Bluff Golden Lions",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "tea-cleante": {
+   "espn": "5311698",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 23,
+     "opp": "@ Saint Joseph's Hawks",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401906991",
+     "utc": "2026-12-08T23:30:00.000+00:00",
+     "opp": "vs Western Illinois Leathernecks",
+     "pts": 23
+    },
+    {
+     "id": "401906990",
+     "utc": "2026-12-06T19:00:00.000+00:00",
+     "opp": "vs Stephen F. Austin Ladyjacks",
+     "pts": 3
+    },
+    {
+     "id": "401906989",
+     "utc": "2026-12-04T00:30:00.000+00:00",
+     "opp": "vs Northern Iowa Panthers",
+     "pts": 9
+    },
+    {
+     "id": "401906988",
+     "utc": "2026-12-02T00:30:00.000+00:00",
+     "opp": "vs Central Arkansas Sugar Bears",
+     "pts": 0
+    },
+    {
+     "id": "401906987",
+     "utc": "2026-11-29T00:00:00.000+00:00",
+     "opp": "vs Villanova Wildcats",
+     "pts": 0
+    },
+    {
+     "id": "401906986",
+     "utc": "2026-11-28T00:00:00.000+00:00",
+     "opp": "vs NC State Wolfpack",
+     "pts": 0
+    },
+    {
+     "id": "401906985",
+     "utc": "2026-11-23T00:30:00.000+00:00",
+     "opp": "vs Missouri Tigers",
+     "pts": 2
+    },
+    {
+     "id": "401906984",
+     "utc": "2026-11-18T00:30:00.000+00:00",
+     "opp": "vs SMU Mustangs",
+     "pts": 0
+    },
+    {
+     "id": "401906983",
+     "utc": "2026-11-14T19:00:00.000+00:00",
+     "opp": "vs Minnesota Golden Gophers",
+     "pts": 0
+    },
+    {
+     "id": "401906982",
+     "utc": "2026-11-10T17:00:00.000+00:00",
+     "opp": "vs Montana Lady Griz",
+     "pts": 3
+    },
+    {
+     "id": "401906981",
+     "utc": "2026-11-08T18:00:00.000+00:00",
+     "opp": "vs UT Rio Grande Valley Vaqueros",
+     "pts": 3
+    },
+    {
+     "id": "401906980",
+     "utc": "2026-11-06T00:30:00.000+00:00",
+     "opp": "vs Southern Indiana Screaming Eagles",
+     "pts": 0
+    },
+    {
+     "id": "401906979",
+     "utc": "2026-11-03T00:30:00.000+00:00",
+     "opp": "vs Wichita State Shockers",
+     "pts": 9
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "ines-zounia": {
+   "espn": "5315014",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 17,
+     "opp": "vs Nevada Wolf Pack",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401920262",
+     "utc": "2026-12-04T00:00:00.000+00:00",
+     "opp": "vs Georgia State Panthers",
+     "pts": 2
+    },
+    {
+     "id": "401917731",
+     "utc": "2026-12-01T00:00:00.000+00:00",
+     "opp": "@ San Francisco Dons",
+     "pts": 4
+    },
+    {
+     "id": "401921390",
+     "utc": "2026-11-25T21:00:00.000+00:00",
+     "opp": "vs Winthrop Eagles",
+     "pts": 3
+    },
+    {
+     "id": "401921391",
+     "utc": "2026-11-23T21:00:00.000+00:00",
+     "opp": "vs High Point Panthers",
+     "pts": 2
+    },
+    {
+     "id": "401915965",
+     "utc": "2026-11-21T23:00:00.000+00:00",
+     "opp": "@ SMU Mustangs",
+     "pts": 0
+    },
+    {
+     "id": "401917707",
+     "utc": "2026-11-18T03:00:00.000+00:00",
+     "opp": "@ Santa Clara Broncos",
+     "pts": 3
+    },
+    {
+     "id": "401920260",
+     "utc": "2026-11-14T01:00:00.000+00:00",
+     "opp": "vs Gonzaga Bulldogs",
+     "pts": 10
+    },
+    {
+     "id": "401918902",
+     "utc": "2026-11-10T03:00:00.000+00:00",
+     "opp": "vs Oregon Ducks",
+     "pts": 3
+    },
+    {
+     "id": "401918553",
+     "utc": "2026-11-05T01:00:00.000+00:00",
+     "opp": "vs Jackson State Lady Tigers",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "naomy-zonzon-huyghe": {
+   "espn": "5312800",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 13,
+     "opp": "vs Colgate Raiders",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401921497",
+     "utc": "2026-12-04T02:00:00.000+00:00",
+     "opp": "vs Cal State Bakersfield Roadrunners",
+     "pts": 6
+    },
+    {
+     "id": "401927002",
+     "utc": "2026-11-28T20:00:00.000+00:00",
+     "opp": "@ Portland State Vikings",
+     "pts": 5
+    },
+    {
+     "id": "401917724",
+     "utc": "2026-11-25T22:00:00.000+00:00",
+     "opp": "@ Portland Pilots",
+     "pts": 3
+    },
+    {
+     "id": "401927014",
+     "utc": "2026-11-21T02:00:00.000+00:00",
+     "opp": "vs Utah Tech Trailblazers",
+     "pts": 2
+    },
+    {
+     "id": "401928373",
+     "utc": "2026-11-18T02:00:00.000+00:00",
+     "opp": "vs Cal Lutheran Kingsmen",
+     "pts": 8
+    },
+    {
+     "id": "401906066",
+     "utc": "2026-11-14T20:00:00.000+00:00",
+     "opp": "vs California Golden Bears",
+     "pts": 2
+    },
+    {
+     "id": "401917692",
+     "utc": "2026-11-10T02:00:00.000+00:00",
+     "opp": "vs Seattle U Redhawks",
+     "pts": 16
+    },
+    {
+     "id": "401923188",
+     "utc": "2026-11-06T01:00:00.000+00:00",
+     "opp": "@ Pepperdine Waves",
+     "pts": 6
+    },
+    {
+     "id": "401928371",
+     "utc": "2026-11-04T02:00:00.000+00:00",
+     "opp": "vs UC Santa Cruz Banana Slugs",
+     "pts": 15
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "melissa-guillet": {
+   "espn": "5329887",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 7,
+     "opp": "vs Florida Gators",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401918860",
+     "utc": "2026-12-06T23:00:00.000+00:00",
+     "opp": "vs Sam Houston Bearkats",
+     "pts": 15
+    },
+    {
+     "id": "401916009",
+     "utc": "2026-12-04T02:00:00.000+00:00",
+     "opp": "vs Virginia Cavaliers",
+     "pts": 10
+    },
+    {
+     "id": "401918005",
+     "utc": "2026-11-28T16:00:00.000+00:00",
+     "opp": "vs TCU Horned Frogs",
+     "pts": 8
+    },
+    {
+     "id": "401918859",
+     "utc": "2026-11-27T16:00:00.000+00:00",
+     "opp": "vs Indiana Hoosiers",
+     "pts": 13
+    },
+    {
+     "id": "401918858",
+     "utc": "2026-11-22T20:00:00.000+00:00",
+     "opp": "@ Southern Miss Lady Eagles",
+     "pts": 12
+    },
+    {
+     "id": "401918611",
+     "utc": "2026-11-17T17:00:00.000+00:00",
+     "opp": "vs Alabama State Lady Hornets",
+     "pts": 17
+    },
+    {
+     "id": "401918857",
+     "utc": "2026-11-14T17:00:00.000+00:00",
+     "opp": "@ Buffalo Bulls",
+     "pts": 10
+    },
+    {
+     "id": "401918856",
+     "utc": "2026-11-12T00:30:00.000+00:00",
+     "opp": "vs Troy Trojans",
+     "pts": 6
+    },
+    {
+     "id": "401918855",
+     "utc": "2026-11-08T20:00:00.000+00:00",
+     "opp": "@ UT Martin Skyhawks",
+     "pts": 8
+    },
+    {
+     "id": "401918854",
+     "utc": "2026-11-04T00:30:00.000+00:00",
+     "opp": "vs North Alabama Lions",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "alicia-tournebize": {
+   "espn": "5329673",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 9,
+     "opp": "@ Oklahoma Sooners",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401918853",
+     "utc": "2026-12-12T17:00:00.000+00:00",
+     "opp": "vs Wofford Terriers",
+     "pts": 12
+    },
+    {
+     "id": "401907095",
+     "utc": "2026-12-06T21:00:00.000+00:00",
+     "opp": "vs Oklahoma State Cowgirls",
+     "pts": 6
+    },
+    {
+     "id": "401915911",
+     "utc": "2026-12-04T00:00:00.000+00:00",
+     "opp": "@ Duke Blue Devils",
+     "pts": 1
+    },
+    {
+     "id": "401930980",
+     "utc": "2026-11-29T19:30:00.000+00:00",
+     "opp": "vs Alabama A&M Bulldogs",
+     "pts": 10
+    },
+    {
+     "id": "401918852",
+     "utc": "2026-11-28T19:30:00.000+00:00",
+     "opp": "vs Tennessee State Lady Tigers",
+     "pts": 13
+    },
+    {
+     "id": "401911740",
+     "utc": "2026-11-25T01:00:00.000+00:00",
+     "opp": "vs UConn Huskies",
+     "pts": 0
+    },
+    {
+     "id": "401913038",
+     "utc": "2026-11-21T18:30:00.000+00:00",
+     "opp": "@ Providence Friars",
+     "pts": 2
+    },
+    {
+     "id": "401918851",
+     "utc": "2026-11-18T00:00:00.000+00:00",
+     "opp": "vs Florida Gulf Coast Eagles",
+     "pts": 14
+    },
+    {
+     "id": "401918850",
+     "utc": "2026-11-15T18:00:00.000+00:00",
+     "opp": "vs USC Trojans",
+     "pts": 0
+    },
+    {
+     "id": "401915886",
+     "utc": "2026-11-13T00:00:00.000+00:00",
+     "opp": "@ Clemson Tigers",
+     "pts": 8
+    },
+    {
+     "id": "401918849",
+     "utc": "2026-11-02T17:00:00.000+00:00",
+     "opp": "vs Maryland Terrapins",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "jawelle-daquin": {
+   "espn": "5462036",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401921456",
+     "utc": "2026-12-10T16:00:00.000+00:00",
+     "opp": "@ Purdue Boilermakers",
+     "pts": 1
+    },
+    {
+     "id": "401920020",
+     "utc": "2026-12-06T18:00:00.000+00:00",
+     "opp": "vs Valparaiso Beacons",
+     "pts": 2
+    },
+    {
+     "id": "401919063",
+     "utc": "2026-11-28T18:15:00.000+00:00",
+     "opp": "vs UCF Knights",
+     "pts": 2
+    },
+    {
+     "id": "401926029",
+     "utc": "2026-11-27T18:15:00.000+00:00",
+     "opp": "vs Tulsa Golden Hurricane",
+     "pts": 4
+    },
+    {
+     "id": "401918727",
+     "utc": "2026-11-24T17:00:00.000+00:00",
+     "opp": "@ St. Thomas Tommies",
+     "pts": 6
+    },
+    {
+     "id": "401918911",
+     "utc": "2026-11-22T20:00:00.000+00:00",
+     "opp": "@ Minnesota Golden Gophers",
+     "pts": 2
+    },
+    {
+     "id": "401927069",
+     "utc": "2026-11-17T01:00:00.000+00:00",
+     "opp": "vs Michigan Wolverines",
+     "pts": 0
+    },
+    {
+     "id": "401920252",
+     "utc": "2026-11-08T18:00:00.000+00:00",
+     "opp": "vs Butler Bulldogs",
+     "pts": 0
+    },
+    {
+     "id": "401927082",
+     "utc": "2026-11-05T23:30:00.000+00:00",
+     "opp": "@ Ohio State Buckeyes",
+     "pts": 0
+    },
+    {
+     "id": "401929167",
+     "utc": "2026-11-02T16:00:00.000+00:00",
+     "opp": "vs Old Dominion Monarchs",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "emma-broliron": {
+   "espn": "5456283",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401927079",
+     "utc": "2026-12-09T23:30:00.000+00:00",
+     "opp": "vs Milwaukee Panthers",
+     "pts": 13
+    },
+    {
+     "id": "401921853",
+     "utc": "2026-12-06T21:00:00.000+00:00",
+     "opp": "vs Penn State Lady Lions",
+     "pts": 2
+    },
+    {
+     "id": "401927078",
+     "utc": "2026-12-03T23:30:00.000+00:00",
+     "opp": "vs Maine Black Bears",
+     "pts": 7
+    },
+    {
+     "id": "401927077",
+     "utc": "2026-11-29T19:00:00.000+00:00",
+     "opp": "vs Eastern Michigan Eagles",
+     "pts": 6
+    },
+    {
+     "id": "401916024",
+     "utc": "2026-11-23T17:00:00.000+00:00",
+     "opp": "vs Alcorn State Lady Braves",
+     "pts": 2
+    },
+    {
+     "id": "401913858",
+     "utc": "2026-11-15T19:00:00.000+00:00",
+     "opp": "@ Harvard Crimson",
+     "pts": 5
+    },
+    {
+     "id": "401927076",
+     "utc": "2026-11-11T23:30:00.000+00:00",
+     "opp": "vs Oakland Golden Grizzlies",
+     "pts": 9
+    },
+    {
+     "id": "401927075",
+     "utc": "2026-11-07T19:00:00.000+00:00",
+     "opp": "@ Toledo Rockets",
+     "pts": 8
+    },
+    {
+     "id": "401920013",
+     "utc": "2026-11-03T23:30:00.000+00:00",
+     "opp": "vs Valparaiso Beacons",
+     "pts": 5
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "kathy-emma-otto": {
+   "espn": "5456286",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401927079",
+     "utc": "2026-12-09T23:30:00.000+00:00",
+     "opp": "vs Milwaukee Panthers",
+     "pts": 10
+    },
+    {
+     "id": "401921853",
+     "utc": "2026-12-06T21:00:00.000+00:00",
+     "opp": "vs Penn State Lady Lions",
+     "pts": 9
+    },
+    {
+     "id": "401927078",
+     "utc": "2026-12-03T23:30:00.000+00:00",
+     "opp": "vs Maine Black Bears",
+     "pts": 0
+    },
+    {
+     "id": "401921218",
+     "utc": "2026-11-24T19:30:00.000+00:00",
+     "opp": "vs Virginia Tech Hokies",
+     "pts": 6
+    },
+    {
+     "id": "401919438",
+     "utc": "2026-11-19T23:30:00.000+00:00",
+     "opp": "vs Sacred Heart Pioneers",
+     "pts": 9
+    },
+    {
+     "id": "401913858",
+     "utc": "2026-11-15T19:00:00.000+00:00",
+     "opp": "@ Harvard Crimson",
+     "pts": 6
+    },
+    {
+     "id": "401927076",
+     "utc": "2026-11-11T23:30:00.000+00:00",
+     "opp": "vs Oakland Golden Grizzlies",
+     "pts": 11
+    },
+    {
+     "id": "401927075",
+     "utc": "2026-11-07T19:00:00.000+00:00",
+     "opp": "@ Toledo Rockets",
+     "pts": 4
+    },
+    {
+     "id": "401920013",
+     "utc": "2026-11-03T23:30:00.000+00:00",
+     "opp": "vs Valparaiso Beacons",
+     "pts": 13
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "lucile-jerome": {
+   "espn": "5457752",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401913022",
+     "utc": "2026-12-10T23:30:00.000+00:00",
+     "opp": "vs IU Southeast Grenadiers",
+     "pts": 7
+    },
+    {
+     "id": "401923121",
+     "utc": "2026-12-06T18:00:00.000+00:00",
+     "opp": "vs St. John's Red Storm",
+     "pts": 17
+    },
+    {
+     "id": "401923014",
+     "utc": "2026-12-04T16:00:00.000+00:00",
+     "opp": "vs Marquette Golden Eagles",
+     "pts": 29
+    },
+    {
+     "id": "401921212",
+     "utc": "2026-11-28T17:30:00.000+00:00",
+     "opp": "vs Air Force Falcons",
+     "pts": 19
+    },
+    {
+     "id": "401913021",
+     "utc": "2026-11-27T01:00:00.000+00:00",
+     "opp": "vs Santa Clara Broncos",
+     "pts": 34
+    },
+    {
+     "id": "401913020",
+     "utc": "2026-11-24T00:00:00.000+00:00",
+     "opp": "@ Dayton Flyers",
+     "pts": 17
+    },
+    {
+     "id": "401913019",
+     "utc": "2026-11-21T18:00:00.000+00:00",
+     "opp": "@ Ohio Bobcats",
+     "pts": 10
+    },
+    {
+     "id": "401913018",
+     "utc": "2026-11-16T23:30:00.000+00:00",
+     "opp": "vs Cleveland State Vikings",
+     "pts": 11
+    },
+    {
+     "id": "401913017",
+     "utc": "2026-11-09T23:30:00.000+00:00",
+     "opp": "vs Akron Zips",
+     "pts": 8
+    },
+    {
+     "id": "401913016",
+     "utc": "2026-11-06T01:00:00.000+00:00",
+     "opp": "@ Northwestern Wildcats",
+     "pts": 22
+    },
+    {
+     "id": "401913015",
+     "utc": "2026-11-03T00:00:00.000+00:00",
+     "opp": "@ Purdue Fort Wayne Mastodons",
+     "pts": 28
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "stella-mavuanga": {
+   "espn": "5457753",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401913022",
+     "utc": "2026-12-10T23:30:00.000+00:00",
+     "opp": "vs IU Southeast Grenadiers",
+     "pts": 15
+    },
+    {
+     "id": "401923121",
+     "utc": "2026-12-06T18:00:00.000+00:00",
+     "opp": "vs St. John's Red Storm",
+     "pts": 0
+    },
+    {
+     "id": "401923014",
+     "utc": "2026-12-04T16:00:00.000+00:00",
+     "opp": "vs Marquette Golden Eagles",
+     "pts": 6
+    },
+    {
+     "id": "401921212",
+     "utc": "2026-11-28T17:30:00.000+00:00",
+     "opp": "vs Air Force Falcons",
+     "pts": 7
+    },
+    {
+     "id": "401913021",
+     "utc": "2026-11-27T01:00:00.000+00:00",
+     "opp": "vs Santa Clara Broncos",
+     "pts": 5
+    },
+    {
+     "id": "401913020",
+     "utc": "2026-11-24T00:00:00.000+00:00",
+     "opp": "@ Dayton Flyers",
+     "pts": 6
+    },
+    {
+     "id": "401913019",
+     "utc": "2026-11-21T18:00:00.000+00:00",
+     "opp": "@ Ohio Bobcats",
+     "pts": 4
+    },
+    {
+     "id": "401913018",
+     "utc": "2026-11-16T23:30:00.000+00:00",
+     "opp": "vs Cleveland State Vikings",
+     "pts": 2
+    },
+    {
+     "id": "401913017",
+     "utc": "2026-11-09T23:30:00.000+00:00",
+     "opp": "vs Akron Zips",
+     "pts": 2
+    },
+    {
+     "id": "401913016",
+     "utc": "2026-11-06T01:00:00.000+00:00",
+     "opp": "@ Northwestern Wildcats",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "dayana-mendes": {
+   "espn": "5241566",
+   "past": {
+    "seasons": [
+     2025,
+     2026
+    ],
+    "best": {
+     "pts": 16,
+     "opp": "vs Saint Mary's Gaels",
+     "season": "2024-25"
+    }
+   },
+   "current": [
+    {
+     "id": "401913731",
+     "utc": "2026-12-06T19:00:00.000+00:00",
+     "opp": "vs Stony Brook Seawolves",
+     "pts": 3
+    },
+    {
+     "id": "401906896",
+     "utc": "2026-12-02T22:00:00.000+00:00",
+     "opp": "@ Florida Gators",
+     "pts": 3
+    },
+    {
+     "id": "401913730",
+     "utc": "2026-11-29T19:00:00.000+00:00",
+     "opp": "vs Arkansas-Pine Bluff Golden Lions",
+     "pts": 6
+    },
+    {
+     "id": "401929205",
+     "utc": "2026-11-25T21:00:00.000+00:00",
+     "opp": "vs Utah Utes",
+     "pts": 0
+    },
+    {
+     "id": "401913729",
+     "utc": "2026-11-23T21:00:00.000+00:00",
+     "opp": "vs Michigan Wolverines",
+     "pts": 2
+    },
+    {
+     "id": "401913728",
+     "utc": "2026-11-20T00:00:00.000+00:00",
+     "opp": "vs Florida International Panthers",
+     "pts": 0
+    },
+    {
+     "id": "401913727",
+     "utc": "2026-11-16T16:00:00.000+00:00",
+     "opp": "vs Le Moyne Dolphins",
+     "pts": 16
+    },
+    {
+     "id": "401913726",
+     "utc": "2026-11-13T00:00:00.000+00:00",
+     "opp": "vs Saint Peter's Peacocks",
+     "pts": 4
+    },
+    {
+     "id": "401913725",
+     "utc": "2026-11-08T19:00:00.000+00:00",
+     "opp": "vs Stetson Hatters",
+     "pts": 6
+    },
+    {
+     "id": "401913724",
+     "utc": "2026-11-06T00:00:00.000+00:00",
+     "opp": "vs Jacksonville Dolphins",
+     "pts": 9
+    },
+    {
+     "id": "401913723",
+     "utc": "2026-11-03T00:00:00.000+00:00",
+     "opp": "vs Florida Atlantic Owls",
+     "pts": 7
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "jess-mine-zodia": {
+   "espn": "5456861",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401913731",
+     "utc": "2026-12-06T19:00:00.000+00:00",
+     "opp": "vs Stony Brook Seawolves",
+     "pts": 4
+    },
+    {
+     "id": "401906896",
+     "utc": "2026-12-02T22:00:00.000+00:00",
+     "opp": "@ Florida Gators",
+     "pts": 12
+    },
+    {
+     "id": "401913730",
+     "utc": "2026-11-29T19:00:00.000+00:00",
+     "opp": "vs Arkansas-Pine Bluff Golden Lions",
+     "pts": 10
+    },
+    {
+     "id": "401929205",
+     "utc": "2026-11-25T21:00:00.000+00:00",
+     "opp": "vs Utah Utes",
+     "pts": 24
+    },
+    {
+     "id": "401913729",
+     "utc": "2026-11-23T21:00:00.000+00:00",
+     "opp": "vs Michigan Wolverines",
+     "pts": 10
+    },
+    {
+     "id": "401913728",
+     "utc": "2026-11-20T00:00:00.000+00:00",
+     "opp": "vs Florida International Panthers",
+     "pts": 5
+    },
+    {
+     "id": "401913727",
+     "utc": "2026-11-16T16:00:00.000+00:00",
+     "opp": "vs Le Moyne Dolphins",
+     "pts": 5
+    },
+    {
+     "id": "401913726",
+     "utc": "2026-11-13T00:00:00.000+00:00",
+     "opp": "vs Saint Peter's Peacocks",
+     "pts": 10
+    },
+    {
+     "id": "401913725",
+     "utc": "2026-11-08T19:00:00.000+00:00",
+     "opp": "vs Stetson Hatters",
+     "pts": 9
+    },
+    {
+     "id": "401913724",
+     "utc": "2026-11-06T00:00:00.000+00:00",
+     "opp": "vs Jacksonville Dolphins",
+     "pts": 13
+    },
+    {
+     "id": "401913723",
+     "utc": "2026-11-03T00:00:00.000+00:00",
+     "opp": "vs Florida Atlantic Owls",
+     "pts": 9
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "jade-ondineme": {
+   "espn": "5311542",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 4,
+     "opp": "vs Penn State Lady Lions",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401919705",
+     "utc": "2026-12-06T18:00:00.000+00:00",
+     "opp": "vs Indiana State Sycamores",
+     "pts": 0
+    },
+    {
+     "id": "401903574",
+     "utc": "2026-11-27T23:50:00.000+00:00",
+     "opp": "vs Kansas Jayhawks",
+     "pts": 0
+    },
+    {
+     "id": "401903571",
+     "utc": "2026-11-27T02:00:00.000+00:00",
+     "opp": "vs Cincinnati Bearcats",
+     "pts": 0
+    },
+    {
+     "id": "401929150",
+     "utc": "2026-11-21T00:00:00.000+00:00",
+     "opp": "@ Southern Indiana Screaming Eagles",
+     "pts": 0
+    },
+    {
+     "id": "401929096",
+     "utc": "2026-11-15T18:00:00.000+00:00",
+     "opp": "vs Oakland Golden Grizzlies",
+     "pts": 0
+    },
+    {
+     "id": "401929149",
+     "utc": "2026-11-11T15:30:00.000+00:00",
+     "opp": "vs Mount Vernon Nazarene Cougars",
+     "pts": 7
+    },
+    {
+     "id": "401926093",
+     "utc": "2026-11-08T18:00:00.000+00:00",
+     "opp": "vs Bellarmine Knights",
+     "pts": 10
+    },
+    {
+     "id": "401929148",
+     "utc": "2026-11-05T17:00:00.000+00:00",
+     "opp": "@ Southeast Missouri State Redhawks",
+     "pts": 0
+    },
+    {
+     "id": "401918675",
+     "utc": "2026-11-03T00:00:00.000+00:00",
+     "opp": "vs James Madison Dukes",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "adja-kane": {
+   "espn": "5457633",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401915968",
+     "utc": "2026-12-10T00:30:00.000+00:00",
+     "opp": "@ Tulsa Golden Hurricane",
+     "pts": 6
+    },
+    {
+     "id": "401918257",
+     "utc": "2026-12-06T19:00:00.000+00:00",
+     "opp": "@ Syracuse Orange",
+     "pts": 12
+    },
+    {
+     "id": "401912983",
+     "utc": "2026-12-03T02:15:00.000+00:00",
+     "opp": "vs Georgia Lady Bulldogs",
+     "pts": 3
+    },
+    {
+     "id": "401918255",
+     "utc": "2026-11-29T23:00:00.000+00:00",
+     "opp": "vs Virginia Cavaliers",
+     "pts": 18
+    },
+    {
+     "id": "401915967",
+     "utc": "2026-11-25T21:00:00.000+00:00",
+     "opp": "vs Memphis Tigers",
+     "pts": 4
+    },
+    {
+     "id": "401915966",
+     "utc": "2026-11-24T00:00:00.000+00:00",
+     "opp": "vs Saint Mary's Gaels",
+     "pts": 4
+    },
+    {
+     "id": "401915965",
+     "utc": "2026-11-21T23:00:00.000+00:00",
+     "opp": "vs Grand Canyon Lopes",
+     "pts": 10
+    },
+    {
+     "id": "401906984",
+     "utc": "2026-11-18T00:30:00.000+00:00",
+     "opp": "@ Kansas State Wildcats",
+     "pts": 0
+    },
+    {
+     "id": "401915964",
+     "utc": "2026-11-16T00:00:00.000+00:00",
+     "opp": "vs Nicholls Colonels",
+     "pts": 13
+    },
+    {
+     "id": "401915963",
+     "utc": "2026-11-12T00:00:00.000+00:00",
+     "opp": "vs Long Island University Sharks",
+     "pts": 6
+    },
+    {
+     "id": "401915962",
+     "utc": "2026-11-09T00:00:00.000+00:00",
+     "opp": "vs East Texas A&M Lions",
+     "pts": 8
+    },
+    {
+     "id": "401915961",
+     "utc": "2026-11-05T17:00:00.000+00:00",
+     "opp": "vs Hampton Lady Pirates",
+     "pts": 4
+    },
+    {
+     "id": "401915960",
+     "utc": "2026-11-04T00:30:00.000+00:00",
+     "opp": "vs Le Moyne Dolphins",
+     "pts": 4
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "marine-dursus": {
+   "espn": "5455213",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401911737",
+     "utc": "2026-11-05T23:30:00.000+00:00",
+     "opp": "@ Michigan Wolverines",
+     "pts": 0
+    },
+    {
+     "id": "401911736",
+     "utc": "2026-11-02T22:00:00.000+00:00",
+     "opp": "vs Cornell Big Red",
+     "pts": 11
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "tahys-da-silva": {
+   "espn": "5457363",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401918945",
+     "utc": "2026-12-02T00:00:00.000+00:00",
+     "opp": "vs Texas Southern Tigers",
+     "pts": 2
+    },
+    {
+     "id": "401921215",
+     "utc": "2026-11-28T20:00:00.000+00:00",
+     "opp": "vs Santa Clara Broncos",
+     "pts": 2
+    },
+    {
+     "id": "401916120",
+     "utc": "2026-11-26T22:30:00.000+00:00",
+     "opp": "vs Air Force Falcons",
+     "pts": 8
+    },
+    {
+     "id": "401913867",
+     "utc": "2026-11-22T18:00:00.000+00:00",
+     "opp": "vs South Florida Bulls",
+     "pts": 5
+    },
+    {
+     "id": "401918944",
+     "utc": "2026-11-21T19:30:00.000+00:00",
+     "opp": "vs Purdue Boilermakers",
+     "pts": 3
+    },
+    {
+     "id": "401906092",
+     "utc": "2026-11-19T23:00:00.000+00:00",
+     "opp": "vs North Carolina Tar Heels",
+     "pts": 0
+    },
+    {
+     "id": "401918943",
+     "utc": "2026-11-15T20:00:00.000+00:00",
+     "opp": "vs SE Louisiana Lady Lions",
+     "pts": 3
+    },
+    {
+     "id": "401918942",
+     "utc": "2026-11-14T00:00:00.000+00:00",
+     "opp": "vs Auburn Tigers",
+     "pts": 3
+    },
+    {
+     "id": "401918941",
+     "utc": "2026-11-10T00:00:00.000+00:00",
+     "opp": "vs Lamar Cardinals",
+     "pts": 4
+    },
+    {
+     "id": "401918940",
+     "utc": "2026-11-05T23:00:00.000+00:00",
+     "opp": "vs Charlotte 49ers",
+     "pts": 6
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "sophie-sene": {
+   "espn": "4898526",
+   "past": {
+    "seasons": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "best": {
+     "pts": 19,
+     "opp": "vs San José State Spartans",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401927493",
+     "utc": "2026-12-12T21:15:00.000+00:00",
+     "opp": "vs Troy Trojans",
+     "pts": 12
+    },
+    {
+     "id": "401925984",
+     "utc": "2026-12-10T01:30:00.000+00:00",
+     "opp": "vs South Carolina State Lady Bulldogs",
+     "pts": 2
+    },
+    {
+     "id": "401928264",
+     "utc": "2026-12-05T20:00:00.000+00:00",
+     "opp": "vs Southern Jaguars",
+     "pts": 2
+    },
+    {
+     "id": "401916119",
+     "utc": "2026-11-26T20:00:00.000+00:00",
+     "opp": "vs Grambling Lady Tigers",
+     "pts": 2
+    },
+    {
+     "id": "401927019",
+     "utc": "2026-11-22T20:00:00.000+00:00",
+     "opp": "vs Weber State Wildcats",
+     "pts": 3
+    },
+    {
+     "id": "401913860",
+     "utc": "2026-11-21T01:30:00.000+00:00",
+     "opp": "vs Harvard Crimson",
+     "pts": 1
+    },
+    {
+     "id": "401920498",
+     "utc": "2026-11-14T01:30:00.000+00:00",
+     "opp": "vs Wyoming Cowgirls",
+     "pts": 10
+    },
+    {
+     "id": "401923327",
+     "utc": "2026-11-11T01:00:00.000+00:00",
+     "opp": "@ Denver Pioneers",
+     "pts": 4
+    },
+    {
+     "id": "401918932",
+     "utc": "2026-11-07T00:00:00.000+00:00",
+     "opp": "@ Utah Utes",
+     "pts": 6
+    },
+    {
+     "id": "401927946",
+     "utc": "2026-11-03T00:30:00.000+00:00",
+     "opp": "vs Lindenwood Lions",
+     "pts": 4
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "celaine-ricco": {
+   "espn": "5457642",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401918257",
+     "utc": "2026-12-06T19:00:00.000+00:00",
+     "opp": "vs SMU Mustangs",
+     "pts": 0
+    },
+    {
+     "id": "401921394",
+     "utc": "2026-11-27T15:00:00.000+00:00",
+     "opp": "vs Auburn Tigers",
+     "pts": 0
+    },
+    {
+     "id": "401918892",
+     "utc": "2026-11-26T17:30:00.000+00:00",
+     "opp": "vs Wisconsin Badgers",
+     "pts": 0
+    },
+    {
+     "id": "401921393",
+     "utc": "2026-11-25T15:00:00.000+00:00",
+     "opp": "vs Southern Jaguars",
+     "pts": 2
+    },
+    {
+     "id": "401913859",
+     "utc": "2026-11-18T22:00:00.000+00:00",
+     "opp": "@ Harvard Crimson",
+     "pts": 0
+    },
+    {
+     "id": "401915595",
+     "utc": "2026-11-16T00:00:00.000+00:00",
+     "opp": "vs Canisius Golden Griffins",
+     "pts": 2
+    },
+    {
+     "id": "401918034",
+     "utc": "2026-11-11T23:00:00.000+00:00",
+     "opp": "vs Siena Saints",
+     "pts": 5
+    },
+    {
+     "id": "401914490",
+     "utc": "2026-11-08T17:00:00.000+00:00",
+     "opp": "vs Cornell Big Red",
+     "pts": 2
+    },
+    {
+     "id": "401918038",
+     "utc": "2026-11-03T23:00:00.000+00:00",
+     "opp": "vs Sacred Heart Pioneers",
+     "pts": 6
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "myriam-traore": {
+   "espn": "5242228",
+   "past": {
+    "seasons": [
+     2025,
+     2026
+    ],
+    "best": {
+     "pts": 22,
+     "opp": "@ Detroit Mercy Titans",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401919082",
+     "utc": "2026-12-03T23:00:00.000+00:00",
+     "opp": "vs Green Bay Phoenix",
+     "pts": 5
+    },
+    {
+     "id": "401929111",
+     "utc": "2026-11-29T18:00:00.000+00:00",
+     "opp": "@ Ball State Cardinals",
+     "pts": 10
+    },
+    {
+     "id": "401915872",
+     "utc": "2026-11-26T16:00:00.000+00:00",
+     "opp": "vs Clemson Tigers",
+     "pts": 7
+    },
+    {
+     "id": "401915874",
+     "utc": "2026-11-25T18:15:00.000+00:00",
+     "opp": "vs Stetson Hatters",
+     "pts": 2
+    },
+    {
+     "id": "401929110",
+     "utc": "2026-11-20T16:00:00.000+00:00",
+     "opp": "@ Akron Zips",
+     "pts": 9
+    },
+    {
+     "id": "401915766",
+     "utc": "2026-11-16T23:00:00.000+00:00",
+     "opp": "@ Duquesne Dukes",
+     "pts": 16
+    },
+    {
+     "id": "401929109",
+     "utc": "2026-11-11T23:00:00.000+00:00",
+     "opp": "vs Eastern Michigan Eagles",
+     "pts": 16
+    },
+    {
+     "id": "401929108",
+     "utc": "2026-11-08T19:00:00.000+00:00",
+     "opp": "vs Delaware State Hornets",
+     "pts": 12
+    },
+    {
+     "id": "401929107",
+     "utc": "2026-11-05T21:00:00.000+00:00",
+     "opp": "vs UIC Flames",
+     "pts": 15
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "sira-diarra": {
+   "espn": "5461572",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401929112",
+     "utc": "2026-12-12T00:00:00.000+00:00",
+     "opp": "vs Shippensburg Raiders",
+     "pts": 5
+    },
+    {
+     "id": "401919089",
+     "utc": "2026-12-05T21:00:00.000+00:00",
+     "opp": "vs Milwaukee Panthers",
+     "pts": 0
+    },
+    {
+     "id": "401919082",
+     "utc": "2026-12-03T23:00:00.000+00:00",
+     "opp": "vs Green Bay Phoenix",
+     "pts": 0
+    },
+    {
+     "id": "401929111",
+     "utc": "2026-11-29T18:00:00.000+00:00",
+     "opp": "@ Ball State Cardinals",
+     "pts": 0
+    },
+    {
+     "id": "401915872",
+     "utc": "2026-11-26T16:00:00.000+00:00",
+     "opp": "vs Clemson Tigers",
+     "pts": 2
+    },
+    {
+     "id": "401915874",
+     "utc": "2026-11-25T18:15:00.000+00:00",
+     "opp": "vs Stetson Hatters",
+     "pts": 10
+    },
+    {
+     "id": "401929110",
+     "utc": "2026-11-20T16:00:00.000+00:00",
+     "opp": "@ Akron Zips",
+     "pts": 1
+    },
+    {
+     "id": "401915766",
+     "utc": "2026-11-16T23:00:00.000+00:00",
+     "opp": "@ Duquesne Dukes",
+     "pts": 0
+    },
+    {
+     "id": "401929109",
+     "utc": "2026-11-11T23:00:00.000+00:00",
+     "opp": "vs Eastern Michigan Eagles",
+     "pts": 0
+    },
+    {
+     "id": "401929108",
+     "utc": "2026-11-08T19:00:00.000+00:00",
+     "opp": "vs Delaware State Hornets",
+     "pts": 4
+    },
+    {
+     "id": "401929107",
+     "utc": "2026-11-05T21:00:00.000+00:00",
+     "opp": "vs UIC Flames",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "aniss-tagayi": {
+   "espn": "5320183",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 18,
+     "opp": "vs Akron Zips",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401929144",
+     "utc": "2026-12-09T16:00:00.000+00:00",
+     "opp": "vs IU Indianapolis Jaguars",
+     "pts": 11
+    },
+    {
+     "id": "401916191",
+     "utc": "2026-12-04T23:30:00.000+00:00",
+     "opp": "@ Cincinnati Bearcats",
+     "pts": 11
+    },
+    {
+     "id": "401918921",
+     "utc": "2026-12-01T23:30:00.000+00:00",
+     "opp": "@ Maryland Terrapins",
+     "pts": 11
+    },
+    {
+     "id": "401929111",
+     "utc": "2026-11-29T18:00:00.000+00:00",
+     "opp": "vs Robert Morris Colonials",
+     "pts": 8
+    },
+    {
+     "id": "401926055",
+     "utc": "2026-11-24T23:30:00.000+00:00",
+     "opp": "@ Temple Owls",
+     "pts": 10
+    },
+    {
+     "id": "401929143",
+     "utc": "2026-11-21T19:00:00.000+00:00",
+     "opp": "@ UIC Flames",
+     "pts": 4
+    },
+    {
+     "id": "401927063",
+     "utc": "2026-11-18T23:30:00.000+00:00",
+     "opp": "vs Illinois Fighting Illini",
+     "pts": 3
+    },
+    {
+     "id": "401906078",
+     "utc": "2026-11-13T01:00:00.000+00:00",
+     "opp": "vs Louisville Cardinals",
+     "pts": 4
+    },
+    {
+     "id": "401920336",
+     "utc": "2026-11-07T18:00:00.000+00:00",
+     "opp": "vs High Point Panthers",
+     "pts": 2
+    },
+    {
+     "id": "401918703",
+     "utc": "2026-11-02T23:30:00.000+00:00",
+     "opp": "vs Arkansas State Red Wolves",
+     "pts": 5
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "mary-kate-tshibuabua": {
+   "espn": "5240391",
+   "past": {
+    "seasons": [
+     2025,
+     2026
+    ],
+    "best": {
+     "pts": 11,
+     "opp": "vs Saint Louis Billikens",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401921082",
+     "utc": "2026-12-07T23:00:00.000+00:00",
+     "opp": "@ Navy Midshipmen",
+     "pts": 8
+    },
+    {
+     "id": "401912511",
+     "utc": "2026-12-05T21:00:00.000+00:00",
+     "opp": "@ Liberty Flames",
+     "pts": 4
+    },
+    {
+     "id": "401928871",
+     "utc": "2026-12-02T23:30:00.000+00:00",
+     "opp": "@ La Salle Explorers",
+     "pts": 2
+    },
+    {
+     "id": "401913041",
+     "utc": "2026-11-28T17:00:00.000+00:00",
+     "opp": "vs Providence Friars",
+     "pts": 0
+    },
+    {
+     "id": "401921081",
+     "utc": "2026-11-27T15:00:00.000+00:00",
+     "opp": "vs Vermont Catamounts",
+     "pts": 4
+    },
+    {
+     "id": "401921080",
+     "utc": "2026-11-24T19:00:00.000+00:00",
+     "opp": "@ Longwood Lancers",
+     "pts": 6
+    },
+    {
+     "id": "401918678",
+     "utc": "2026-11-21T17:00:00.000+00:00",
+     "opp": "vs James Madison Dukes",
+     "pts": 2
+    },
+    {
+     "id": "401915327",
+     "utc": "2026-11-19T00:00:00.000+00:00",
+     "opp": "@ Princeton Tigers",
+     "pts": 1
+    },
+    {
+     "id": "401921079",
+     "utc": "2026-11-14T20:00:00.000+00:00",
+     "opp": "vs North Carolina Central Eagles",
+     "pts": 9
+    },
+    {
+     "id": "401919492",
+     "utc": "2026-11-11T23:00:00.000+00:00",
+     "opp": "@ Army Black Knights",
+     "pts": 4
+    },
+    {
+     "id": "401918915",
+     "utc": "2026-11-08T18:00:00.000+00:00",
+     "opp": "@ Maryland Terrapins",
+     "pts": 7
+    },
+    {
+     "id": "401921078",
+     "utc": "2026-11-06T00:00:00.000+00:00",
+     "opp": "vs Akron Zips",
+     "pts": 10
+    },
+    {
+     "id": "401921077",
+     "utc": "2026-11-03T00:00:00.000+00:00",
+     "opp": "vs Temple Owls",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "aissatou-keita": {
+   "espn": "5459388",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401917732",
+     "utc": "2026-12-03T01:00:00.000+00:00",
+     "opp": "vs Saint Mary's Gaels",
+     "pts": 4
+    },
+    {
+     "id": "401920469",
+     "utc": "2026-11-29T18:30:00.000+00:00",
+     "opp": "vs UC Davis Aggies",
+     "pts": 6
+    },
+    {
+     "id": "401920270",
+     "utc": "2026-11-28T02:00:00.000+00:00",
+     "opp": "@ Nevada Wolf Pack",
+     "pts": 4
+    },
+    {
+     "id": "401920277",
+     "utc": "2026-11-21T20:00:00.000+00:00",
+     "opp": "@ New Mexico Lobos",
+     "pts": 2
+    },
+    {
+     "id": "401913058",
+     "utc": "2026-11-20T01:00:00.000+00:00",
+     "opp": "@ Arizona Wildcats",
+     "pts": 4
+    },
+    {
+     "id": "401918818",
+     "utc": "2026-11-17T01:00:00.000+00:00",
+     "opp": "vs Kansas City Roos",
+     "pts": 4
+    },
+    {
+     "id": "401928022",
+     "utc": "2026-11-11T02:00:00.000+00:00",
+     "opp": "@ UTEP Miners",
+     "pts": 0
+    },
+    {
+     "id": "401927007",
+     "utc": "2026-11-06T18:00:00.000+00:00",
+     "opp": "vs Southern Utah Thunderbirds",
+     "pts": 2
+    },
+    {
+     "id": "401917680",
+     "utc": "2026-11-03T01:00:00.000+00:00",
+     "opp": "vs San Diego Toreros",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "aimee-michel": {
+   "espn": "5312794",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 13,
+     "opp": "vs Emmanuel (MA) Lions",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401928023",
+     "utc": "2026-12-05T20:00:00.000+00:00",
+     "opp": "vs UTEP Miners",
+     "pts": 21
+    },
+    {
+     "id": "401917732",
+     "utc": "2026-12-03T01:00:00.000+00:00",
+     "opp": "vs Saint Mary's Gaels",
+     "pts": 8
+    },
+    {
+     "id": "401920469",
+     "utc": "2026-11-29T18:30:00.000+00:00",
+     "opp": "vs UC Davis Aggies",
+     "pts": 6
+    },
+    {
+     "id": "401920270",
+     "utc": "2026-11-28T02:00:00.000+00:00",
+     "opp": "@ Nevada Wolf Pack",
+     "pts": 11
+    },
+    {
+     "id": "401920277",
+     "utc": "2026-11-21T20:00:00.000+00:00",
+     "opp": "@ New Mexico Lobos",
+     "pts": 10
+    },
+    {
+     "id": "401913058",
+     "utc": "2026-11-20T01:00:00.000+00:00",
+     "opp": "@ Arizona Wildcats",
+     "pts": 8
+    },
+    {
+     "id": "401918818",
+     "utc": "2026-11-17T01:00:00.000+00:00",
+     "opp": "vs Kansas City Roos",
+     "pts": 14
+    },
+    {
+     "id": "401928022",
+     "utc": "2026-11-11T02:00:00.000+00:00",
+     "opp": "@ UTEP Miners",
+     "pts": 17
+    },
+    {
+     "id": "401927007",
+     "utc": "2026-11-06T18:00:00.000+00:00",
+     "opp": "vs Southern Utah Thunderbirds",
+     "pts": 10
+    },
+    {
+     "id": "401917680",
+     "utc": "2026-11-03T01:00:00.000+00:00",
+     "opp": "vs San Diego Toreros",
+     "pts": 11
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "eva-agba": {
+   "espn": "5263241",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 3,
+     "opp": "vs Emmanuel (MA) Lions",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401928023",
+     "utc": "2026-12-05T20:00:00.000+00:00",
+     "opp": "vs UTEP Miners",
+     "pts": 7
+    },
+    {
+     "id": "401917732",
+     "utc": "2026-12-03T01:00:00.000+00:00",
+     "opp": "vs Saint Mary's Gaels",
+     "pts": 1
+    },
+    {
+     "id": "401920469",
+     "utc": "2026-11-29T18:30:00.000+00:00",
+     "opp": "vs UC Davis Aggies",
+     "pts": 2
+    },
+    {
+     "id": "401920270",
+     "utc": "2026-11-28T02:00:00.000+00:00",
+     "opp": "@ Nevada Wolf Pack",
+     "pts": 2
+    },
+    {
+     "id": "401920277",
+     "utc": "2026-11-21T20:00:00.000+00:00",
+     "opp": "@ New Mexico Lobos",
+     "pts": 3
+    },
+    {
+     "id": "401913058",
+     "utc": "2026-11-20T01:00:00.000+00:00",
+     "opp": "@ Arizona Wildcats",
+     "pts": 6
+    },
+    {
+     "id": "401918818",
+     "utc": "2026-11-17T01:00:00.000+00:00",
+     "opp": "vs Kansas City Roos",
+     "pts": 12
+    },
+    {
+     "id": "401928022",
+     "utc": "2026-11-11T02:00:00.000+00:00",
+     "opp": "@ UTEP Miners",
+     "pts": 9
+    },
+    {
+     "id": "401927007",
+     "utc": "2026-11-06T18:00:00.000+00:00",
+     "opp": "vs Southern Utah Thunderbirds",
+     "pts": 0
+    },
+    {
+     "id": "401917680",
+     "utc": "2026-11-03T01:00:00.000+00:00",
+     "opp": "vs San Diego Toreros",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "imane-loubibet": {
+   "espn": "5459391",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401928023",
+     "utc": "2026-12-05T20:00:00.000+00:00",
+     "opp": "vs UTEP Miners",
+     "pts": 0
+    },
+    {
+     "id": "401917732",
+     "utc": "2026-12-03T01:00:00.000+00:00",
+     "opp": "vs Saint Mary's Gaels",
+     "pts": 0
+    },
+    {
+     "id": "401920270",
+     "utc": "2026-11-28T02:00:00.000+00:00",
+     "opp": "@ Nevada Wolf Pack",
+     "pts": 0
+    },
+    {
+     "id": "401920277",
+     "utc": "2026-11-21T20:00:00.000+00:00",
+     "opp": "@ New Mexico Lobos",
+     "pts": 0
+    },
+    {
+     "id": "401913058",
+     "utc": "2026-11-20T01:00:00.000+00:00",
+     "opp": "@ Arizona Wildcats",
+     "pts": 0
+    },
+    {
+     "id": "401918818",
+     "utc": "2026-11-17T01:00:00.000+00:00",
+     "opp": "vs Kansas City Roos",
+     "pts": 2
+    },
+    {
+     "id": "401928022",
+     "utc": "2026-11-11T02:00:00.000+00:00",
+     "opp": "@ UTEP Miners",
+     "pts": 2
+    },
+    {
+     "id": "401927007",
+     "utc": "2026-11-06T18:00:00.000+00:00",
+     "opp": "vs Southern Utah Thunderbirds",
+     "pts": 0
+    },
+    {
+     "id": "401917680",
+     "utc": "2026-11-03T01:00:00.000+00:00",
+     "opp": "vs San Diego Toreros",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "lilyana-fontcha": {
+   "espn": "5312793",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 2,
+     "opp": "vs Fordham Rams",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401928023",
+     "utc": "2026-12-05T20:00:00.000+00:00",
+     "opp": "vs UTEP Miners",
+     "pts": 10
+    },
+    {
+     "id": "401917732",
+     "utc": "2026-12-03T01:00:00.000+00:00",
+     "opp": "vs Saint Mary's Gaels",
+     "pts": 4
+    },
+    {
+     "id": "401920277",
+     "utc": "2026-11-21T20:00:00.000+00:00",
+     "opp": "@ New Mexico Lobos",
+     "pts": 4
+    },
+    {
+     "id": "401913058",
+     "utc": "2026-11-20T01:00:00.000+00:00",
+     "opp": "@ Arizona Wildcats",
+     "pts": 21
+    },
+    {
+     "id": "401918818",
+     "utc": "2026-11-17T01:00:00.000+00:00",
+     "opp": "vs Kansas City Roos",
+     "pts": 2
+    },
+    {
+     "id": "401928022",
+     "utc": "2026-11-11T02:00:00.000+00:00",
+     "opp": "@ UTEP Miners",
+     "pts": 6
+    },
+    {
+     "id": "401927007",
+     "utc": "2026-11-06T18:00:00.000+00:00",
+     "opp": "vs Southern Utah Thunderbirds",
+     "pts": 6
+    },
+    {
+     "id": "401917680",
+     "utc": "2026-11-03T01:00:00.000+00:00",
+     "opp": "vs San Diego Toreros",
+     "pts": 10
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "talia-kavoka": {
+   "espn": "5311559",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 0,
+     "opp": "vs Arkansas Razorbacks",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401917680",
+     "utc": "2026-11-03T01:00:00.000+00:00",
+     "opp": "vs San Diego Toreros",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "eva-hamlil": {
+   "espn": "5459392",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401928023",
+     "utc": "2026-12-05T20:00:00.000+00:00",
+     "opp": "vs UTEP Miners",
+     "pts": 5
+    },
+    {
+     "id": "401917732",
+     "utc": "2026-12-03T01:00:00.000+00:00",
+     "opp": "vs Saint Mary's Gaels",
+     "pts": 4
+    },
+    {
+     "id": "401920469",
+     "utc": "2026-11-29T18:30:00.000+00:00",
+     "opp": "vs UC Davis Aggies",
+     "pts": 6
+    },
+    {
+     "id": "401920270",
+     "utc": "2026-11-28T02:00:00.000+00:00",
+     "opp": "@ Nevada Wolf Pack",
+     "pts": 7
+    },
+    {
+     "id": "401920277",
+     "utc": "2026-11-21T20:00:00.000+00:00",
+     "opp": "@ New Mexico Lobos",
+     "pts": 2
+    },
+    {
+     "id": "401913058",
+     "utc": "2026-11-20T01:00:00.000+00:00",
+     "opp": "@ Arizona Wildcats",
+     "pts": 7
+    },
+    {
+     "id": "401918818",
+     "utc": "2026-11-17T01:00:00.000+00:00",
+     "opp": "vs Kansas City Roos",
+     "pts": 2
+    },
+    {
+     "id": "401928022",
+     "utc": "2026-11-11T02:00:00.000+00:00",
+     "opp": "@ UTEP Miners",
+     "pts": 5
+    },
+    {
+     "id": "401927007",
+     "utc": "2026-11-06T18:00:00.000+00:00",
+     "opp": "vs Southern Utah Thunderbirds",
+     "pts": 5
+    },
+    {
+     "id": "401917680",
+     "utc": "2026-11-03T01:00:00.000+00:00",
+     "opp": "vs San Diego Toreros",
+     "pts": 1
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "sena-sert": {
+   "espn": "5459393",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401928023",
+     "utc": "2026-12-05T20:00:00.000+00:00",
+     "opp": "vs UTEP Miners",
+     "pts": 0
+    },
+    {
+     "id": "401917732",
+     "utc": "2026-12-03T01:00:00.000+00:00",
+     "opp": "vs Saint Mary's Gaels",
+     "pts": 2
+    },
+    {
+     "id": "401920270",
+     "utc": "2026-11-28T02:00:00.000+00:00",
+     "opp": "@ Nevada Wolf Pack",
+     "pts": 3
+    },
+    {
+     "id": "401920277",
+     "utc": "2026-11-21T20:00:00.000+00:00",
+     "opp": "@ New Mexico Lobos",
+     "pts": 0
+    },
+    {
+     "id": "401918818",
+     "utc": "2026-11-17T01:00:00.000+00:00",
+     "opp": "vs Kansas City Roos",
+     "pts": 3
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "amandine-amorich": {
+   "espn": "5178562",
+   "past": {
+    "seasons": [
+     2024,
+     2025,
+     2026
+    ],
+    "best": {
+     "pts": 20,
+     "opp": "@ Navy Midshipmen",
+     "season": "2024-25"
+    }
+   },
+   "current": [
+    {
+     "id": "401913671",
+     "utc": "2026-12-08T23:00:00.000+00:00",
+     "opp": "@ George Washington Revolutionaries",
+     "pts": 3
+    },
+    {
+     "id": "401926018",
+     "utc": "2026-12-04T00:00:00.000+00:00",
+     "opp": "@ Delaware Blue Hens",
+     "pts": 5
+    },
+    {
+     "id": "401914494",
+     "utc": "2026-11-28T18:00:00.000+00:00",
+     "opp": "vs Cornell Big Red",
+     "pts": 7
+    },
+    {
+     "id": "401926017",
+     "utc": "2026-11-25T18:00:00.000+00:00",
+     "opp": "vs Washington Adventist Shock",
+     "pts": 5
+    },
+    {
+     "id": "401926016",
+     "utc": "2026-11-22T18:00:00.000+00:00",
+     "opp": "vs Drexel Dragons",
+     "pts": 4
+    },
+    {
+     "id": "401934276",
+     "utc": "2026-11-15T18:00:00.000+00:00",
+     "opp": "vs Morgan State Lady Bears",
+     "pts": 19
+    },
+    {
+     "id": "401920563",
+     "utc": "2026-11-13T16:00:00.000+00:00",
+     "opp": "vs Towson Tigers",
+     "pts": 10
+    },
+    {
+     "id": "401917185",
+     "utc": "2026-11-11T00:00:00.000+00:00",
+     "opp": "vs Yale Bulldogs",
+     "pts": 4
+    },
+    {
+     "id": "401921148",
+     "utc": "2026-11-07T17:00:00.000+00:00",
+     "opp": "@ La Salle Explorers",
+     "pts": 7
+    },
+    {
+     "id": "401926015",
+     "utc": "2026-11-03T00:00:00.000+00:00",
+     "opp": "vs Notre Dame (MD) Gators",
+     "pts": 11
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "morane-dossou": {
+   "espn": "5312983",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 15,
+     "opp": "@ Saint Mary's Gaels",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401923335",
+     "utc": "2026-12-12T20:00:00.000+00:00",
+     "opp": "vs Stetson Hatters",
+     "pts": 10
+    },
+    {
+     "id": "401923334",
+     "utc": "2026-11-28T20:30:00.000+00:00",
+     "opp": "vs Fresno State Bulldogs",
+     "pts": 4
+    },
+    {
+     "id": "401913904",
+     "utc": "2026-11-27T18:00:00.000+00:00",
+     "opp": "vs West Florida Argonauts",
+     "pts": 6
+    },
+    {
+     "id": "401923333",
+     "utc": "2026-11-22T20:00:00.000+00:00",
+     "opp": "@ Tennessee State Lady Tigers",
+     "pts": 5
+    },
+    {
+     "id": "401918003",
+     "utc": "2026-11-19T00:30:00.000+00:00",
+     "opp": "@ TCU Horned Frogs",
+     "pts": 4
+    },
+    {
+     "id": "401923332",
+     "utc": "2026-11-14T21:30:00.000+00:00",
+     "opp": "vs LSU Shreveport Pilots",
+     "pts": 14
+    },
+    {
+     "id": "401920497",
+     "utc": "2026-11-11T01:30:00.000+00:00",
+     "opp": "@ Wyoming Cowgirls",
+     "pts": 6
+    },
+    {
+     "id": "401920085",
+     "utc": "2026-11-06T00:30:00.000+00:00",
+     "opp": "vs Lamar Cardinals",
+     "pts": 16
+    },
+    {
+     "id": "401921597",
+     "utc": "2026-11-04T00:30:00.000+00:00",
+     "opp": "vs Sacramento State Hornets",
+     "pts": 3
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "thelma-barbitch": {
+   "espn": "5177893",
+   "past": {
+    "seasons": [
+     2025,
+     2026
+    ],
+    "best": {
+     "pts": 23,
+     "opp": "vs Georgia Southern Eagles",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401916036",
+     "utc": "2026-11-05T23:00:00.000+00:00",
+     "opp": "@ UMBC Retrievers",
+     "pts": 3
+    },
+    {
+     "id": "401916162",
+     "utc": "2026-11-03T00:00:00.000+00:00",
+     "opp": "vs Navy Midshipmen",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "salome-boyomo-keedi": {
+   "espn": "5457367",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401919064",
+     "utc": "2026-12-07T23:30:00.000+00:00",
+     "opp": "vs Morgan State Lady Bears",
+     "pts": 9
+    },
+    {
+     "id": "401916061",
+     "utc": "2026-12-02T23:30:00.000+00:00",
+     "opp": "vs Tulane Green Wave",
+     "pts": 0
+    },
+    {
+     "id": "401913710",
+     "utc": "2026-11-21T17:00:00.000+00:00",
+     "opp": "vs Florida State Seminoles",
+     "pts": 1
+    },
+    {
+     "id": "401919060",
+     "utc": "2026-11-19T23:30:00.000+00:00",
+     "opp": "vs Stetson Hatters",
+     "pts": 3
+    },
+    {
+     "id": "401919059",
+     "utc": "2026-11-17T16:00:00.000+00:00",
+     "opp": "vs North Florida Ospreys",
+     "pts": 2
+    },
+    {
+     "id": "401919058",
+     "utc": "2026-11-13T22:30:00.000+00:00",
+     "opp": "vs Le Moyne Dolphins",
+     "pts": 0
+    },
+    {
+     "id": "401919056",
+     "utc": "2026-11-03T23:30:00.000+00:00",
+     "opp": "vs Florida A&M Rattlers",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "angela-le-faou": {
+   "espn": "5312408",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 5,
+     "opp": "vs Saint Francis Red Wolves",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401911761",
+     "utc": "2026-12-06T20:00:00.000+00:00",
+     "opp": "@ Iowa State Cyclones",
+     "pts": 0
+    },
+    {
+     "id": "401928872",
+     "utc": "2026-12-03T01:00:00.000+00:00",
+     "opp": "vs Richmond Spiders",
+     "pts": 2
+    },
+    {
+     "id": "401911760",
+     "utc": "2026-11-29T19:00:00.000+00:00",
+     "opp": "vs Valparaiso Beacons",
+     "pts": 2
+    },
+    {
+     "id": "401911759",
+     "utc": "2026-11-25T01:00:00.000+00:00",
+     "opp": "vs DePaul Blue Demons",
+     "pts": 5
+    },
+    {
+     "id": "401911758",
+     "utc": "2026-11-21T19:00:00.000+00:00",
+     "opp": "@ Western Illinois Leathernecks",
+     "pts": 0
+    },
+    {
+     "id": "401911757",
+     "utc": "2026-11-17T17:00:00.000+00:00",
+     "opp": "@ Illinois State Redbirds",
+     "pts": 9
+    },
+    {
+     "id": "401911756",
+     "utc": "2026-11-14T19:00:00.000+00:00",
+     "opp": "vs Milwaukee Panthers",
+     "pts": 3
+    },
+    {
+     "id": "401911755",
+     "utc": "2026-11-12T01:00:00.000+00:00",
+     "opp": "vs Arkansas State Red Wolves",
+     "pts": 15
+    },
+    {
+     "id": "401911754",
+     "utc": "2026-11-08T00:00:00.000+00:00",
+     "opp": "@ Green Bay Phoenix",
+     "pts": 6
+    },
+    {
+     "id": "401911753",
+     "utc": "2026-11-04T01:00:00.000+00:00",
+     "opp": "vs Wright State Raiders",
+     "pts": 7
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "fiona-diomande": {
+   "espn": "5240961",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 2,
+     "opp": "vs Lincoln (MO) Blue Tigers",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401927042",
+     "utc": "2026-12-09T23:00:00.000+00:00",
+     "opp": "vs Southern Wesleyan Warriors",
+     "pts": 7
+    },
+    {
+     "id": "401918514",
+     "utc": "2026-12-02T16:00:00.000+00:00",
+     "opp": "@ Eastern Kentucky Colonels",
+     "pts": 0
+    },
+    {
+     "id": "401927040",
+     "utc": "2026-11-28T21:30:00.000+00:00",
+     "opp": "vs Columbia International Rams",
+     "pts": 8
+    },
+    {
+     "id": "401927037",
+     "utc": "2026-11-19T23:00:00.000+00:00",
+     "opp": "vs Erskine Flying Fleet",
+     "pts": 1
+    },
+    {
+     "id": "401927036",
+     "utc": "2026-11-16T16:00:00.000+00:00",
+     "opp": "vs UNC Wilmington Seahawks",
+     "pts": 0
+    },
+    {
+     "id": "401906103",
+     "utc": "2026-11-05T23:00:00.000+00:00",
+     "opp": "@ Wake Forest Demon Deacons",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "jana-mbombo-njoya": {
+   "espn": "5312783",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 2,
+     "opp": "@ Richmond Spiders",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401930981",
+     "utc": "2026-12-06T17:00:00.000+00:00",
+     "opp": "vs Drexel Dragons",
+     "pts": 0
+    },
+    {
+     "id": "401921150",
+     "utc": "2026-11-18T21:30:00.000+00:00",
+     "opp": "vs Rowan Profs",
+     "pts": 3
+    },
+    {
+     "id": "401916018",
+     "utc": "2026-11-15T19:00:00.000+00:00",
+     "opp": "@ Virginia Tech Hokies",
+     "pts": 2
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "harissoum-coulibaly": {
+   "espn": "5311713",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 19,
+     "opp": "vs Georgia State Panthers",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401911745",
+     "utc": "2026-12-12T19:30:00.000+00:00",
+     "opp": "@ UConn Huskies",
+     "pts": 1
+    },
+    {
+     "id": "401912960",
+     "utc": "2026-12-09T00:00:00.000+00:00",
+     "opp": "vs North Carolina Central Eagles",
+     "pts": 5
+    },
+    {
+     "id": "401912959",
+     "utc": "2026-12-06T19:00:00.000+00:00",
+     "opp": "vs Georgia State Panthers",
+     "pts": 5
+    },
+    {
+     "id": "401912958",
+     "utc": "2026-12-04T02:00:00.000+00:00",
+     "opp": "@ Virginia Tech Hokies",
+     "pts": 0
+    },
+    {
+     "id": "401929191",
+     "utc": "2026-11-29T23:30:00.000+00:00",
+     "opp": "vs Houston Cougars",
+     "pts": 2
+    },
+    {
+     "id": "401927024",
+     "utc": "2026-11-27T23:30:00.000+00:00",
+     "opp": "@ Florida Gulf Coast Eagles",
+     "pts": 4
+    },
+    {
+     "id": "401912957",
+     "utc": "2026-11-22T22:30:00.000+00:00",
+     "opp": "vs UCLA Bruins",
+     "pts": 0
+    },
+    {
+     "id": "401911508",
+     "utc": "2026-11-20T00:00:00.000+00:00",
+     "opp": "vs Radford Highlanders",
+     "pts": 8
+    },
+    {
+     "id": "401912956",
+     "utc": "2026-11-18T00:30:00.000+00:00",
+     "opp": "@ Belmont Bruins",
+     "pts": 0
+    },
+    {
+     "id": "401912955",
+     "utc": "2026-11-12T23:30:00.000+00:00",
+     "opp": "vs Middle Tennessee Blue Raiders",
+     "pts": 13
+    },
+    {
+     "id": "401912954",
+     "utc": "2026-11-10T23:30:00.000+00:00",
+     "opp": "vs New Haven Chargers",
+     "pts": 3
+    },
+    {
+     "id": "401912953",
+     "utc": "2026-11-06T00:00:00.000+00:00",
+     "opp": "@ Coppin State Eagles",
+     "pts": 6
+    },
+    {
+     "id": "401912952",
+     "utc": "2026-11-02T23:30:00.000+00:00",
+     "opp": "vs Duquesne Dukes",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "celestine-segretain": {
+   "espn": "5176493",
+   "past": {
+    "seasons": [
+     2024
+    ],
+    "best": {
+     "pts": 3,
+     "opp": "vs Weber State Wildcats",
+     "season": "2023-24"
+    }
+   },
+   "current": [
+    {
+     "id": "401927020",
+     "utc": "2026-12-12T19:00:00.000+00:00",
+     "opp": "@ Utah State Aggies",
+     "pts": 0
+    },
+    {
+     "id": "401914333",
+     "utc": "2026-12-04T01:00:00.000+00:00",
+     "opp": "vs Utah Tech Trailblazers",
+     "pts": 1
+    },
+    {
+     "id": "401927018",
+     "utc": "2026-11-16T18:00:00.000+00:00",
+     "opp": "vs Northern New Mexico Eagles",
+     "pts": 19
+    },
+    {
+     "id": "401927017",
+     "utc": "2026-11-04T01:00:00.000+00:00",
+     "opp": "vs Westminster (UT) Griffins",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "nora-ahamadi": {
+   "espn": "5312938",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401913880",
+     "utc": "2026-12-06T19:00:00.000+00:00",
+     "opp": "vs Wichita State Shockers",
+     "pts": 0
+    },
+    {
+     "id": "401916073",
+     "utc": "2026-12-01T00:30:00.000+00:00",
+     "opp": "vs Lipscomb Bisons",
+     "pts": 0
+    },
+    {
+     "id": "401928009",
+     "utc": "2026-11-21T00:00:00.000+00:00",
+     "opp": "@ Auburn Tigers",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "salimata-traore": {
+   "espn": "5315716",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 2,
+     "opp": "vs Livingstone Blue Bears",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401929117",
+     "utc": "2026-12-10T00:00:00.000+00:00",
+     "opp": "vs Virginia Lynchburg Dragons",
+     "pts": 1
+    },
+    {
+     "id": "401916020",
+     "utc": "2026-11-29T19:00:00.000+00:00",
+     "opp": "@ Virginia Tech Hokies",
+     "pts": 0
+    },
+    {
+     "id": "401929116",
+     "utc": "2026-11-25T16:00:00.000+00:00",
+     "opp": "vs Montreat Cavaliers",
+     "pts": 0
+    },
+    {
+     "id": "401925623",
+     "utc": "2026-11-20T00:00:00.000+00:00",
+     "opp": "vs North Carolina Central Eagles",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "daffa-cissoko": {
+   "espn": "5311589",
+   "past": {
+    "seasons": [
+     2026
+    ],
+    "best": {
+     "pts": 2,
+     "opp": "vs Little Rock Trojans",
+     "season": "2025-26"
+    }
+   },
+   "current": [
+    {
+     "id": "401928017",
+     "utc": "2026-12-10T00:00:00.000+00:00",
+     "opp": "vs SIU Edwardsville Cougars",
+     "pts": 0
+    },
+    {
+     "id": "401922832",
+     "utc": "2026-11-20T00:00:00.000+00:00",
+     "opp": "vs Northwestern State Lady Demons",
+     "pts": 0
+    },
+    {
+     "id": "401923340",
+     "utc": "2026-11-18T02:00:00.000+00:00",
+     "opp": "vs Texas Southern Tigers",
+     "pts": 2
+    },
+    {
+     "id": "401918773",
+     "utc": "2026-11-13T16:30:00.000+00:00",
+     "opp": "vs Oral Roberts Golden Eagles",
+     "pts": 0
+    },
+    {
+     "id": "401929062",
+     "utc": "2026-11-11T00:00:00.000+00:00",
+     "opp": "vs San José State Spartans",
+     "pts": 0
+    },
+    {
+     "id": "401927414",
+     "utc": "2026-11-08T20:00:00.000+00:00",
+     "opp": "vs Morgan State Lady Bears",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "ines-babaya": {
+   "espn": "5462159",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401917731",
+     "utc": "2026-12-01T00:00:00.000+00:00",
+     "opp": "vs Grand Canyon Lopes",
+     "pts": 0
+    },
+    {
+     "id": "401917722",
+     "utc": "2026-11-25T19:00:00.000+00:00",
+     "opp": "vs Cal State East Bay Pioneers",
+     "pts": 6
+    },
+    {
+     "id": "401917717",
+     "utc": "2026-11-22T22:00:00.000+00:00",
+     "opp": "vs Cal State Bakersfield Roadrunners",
+     "pts": 1
+    },
+    {
+     "id": "401917710",
+     "utc": "2026-11-20T02:00:00.000+00:00",
+     "opp": "vs Long Beach State Beach",
+     "pts": 4
+    },
+    {
+     "id": "401917706",
+     "utc": "2026-11-15T21:00:00.000+00:00",
+     "opp": "@ UC San Diego Tritons",
+     "pts": 0
+    },
+    {
+     "id": "401906064",
+     "utc": "2026-11-08T19:00:00.000+00:00",
+     "opp": "vs California Golden Bears",
+     "pts": 0
+    },
+    {
+     "id": "401917685",
+     "utc": "2026-11-05T20:00:00.000+00:00",
+     "opp": "vs Hawai'i Rainbow Wahine",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "madussou-bamba": {
+   "espn": "5459300",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401918692",
+     "utc": "2026-12-12T18:00:00.000+00:00",
+     "opp": "@ Georgia Southern Eagles",
+     "pts": 1
+    },
+    {
+     "id": "401930120",
+     "utc": "2026-11-29T18:30:00.000+00:00",
+     "opp": "vs Manhattan Jaspers",
+     "pts": 2
+    },
+    {
+     "id": "401927987",
+     "utc": "2026-11-27T16:00:00.000+00:00",
+     "opp": "vs North Dakota Fighting Hawks",
+     "pts": 0
+    },
+    {
+     "id": "401913728",
+     "utc": "2026-11-20T00:00:00.000+00:00",
+     "opp": "@ Miami Hurricanes",
+     "pts": 0
+    },
+    {
+     "id": "401913865",
+     "utc": "2026-11-15T20:00:00.000+00:00",
+     "opp": "@ South Florida Bulls",
+     "pts": 3
+    },
+    {
+     "id": "401927087",
+     "utc": "2026-11-11T00:00:00.000+00:00",
+     "opp": "vs Stetson Hatters",
+     "pts": 3
+    },
+    {
+     "id": "401926100",
+     "utc": "2026-11-04T00:00:00.000+00:00",
+     "opp": "vs Jacksonville Dolphins",
+     "pts": 6
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "amina-traore": {
+   "espn": "5457724",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401923118",
+     "utc": "2026-12-11T02:00:00.000+00:00",
+     "opp": "vs Villanova Wildcats",
+     "pts": 7
+    },
+    {
+     "id": "401923015",
+     "utc": "2026-12-06T20:00:00.000+00:00",
+     "opp": "vs Butler Bulldogs",
+     "pts": 13
+    },
+    {
+     "id": "401923014",
+     "utc": "2026-12-04T16:00:00.000+00:00",
+     "opp": "@ Xavier Musketeers",
+     "pts": 11
+    },
+    {
+     "id": "401919079",
+     "utc": "2026-11-29T21:00:00.000+00:00",
+     "opp": "vs Belmont Bruins",
+     "pts": 4
+    },
+    {
+     "id": "401919078",
+     "utc": "2026-11-27T16:00:00.000+00:00",
+     "opp": "vs Illinois Fighting Illini",
+     "pts": 13
+    },
+    {
+     "id": "401919077",
+     "utc": "2026-11-24T00:00:00.000+00:00",
+     "opp": "@ Milwaukee Panthers",
+     "pts": 22
+    },
+    {
+     "id": "401913790",
+     "utc": "2026-11-21T20:00:00.000+00:00",
+     "opp": "vs NJIT Highlanders",
+     "pts": 6
+    },
+    {
+     "id": "401918889",
+     "utc": "2026-11-18T00:30:00.000+00:00",
+     "opp": "@ Wisconsin Badgers",
+     "pts": 8
+    },
+    {
+     "id": "401919076",
+     "utc": "2026-11-14T00:30:00.000+00:00",
+     "opp": "@ Missouri State Lady Bears",
+     "pts": 8
+    },
+    {
+     "id": "401919075",
+     "utc": "2026-11-10T17:00:00.000+00:00",
+     "opp": "vs Presbyterian Blue Hose",
+     "pts": 8
+    },
+    {
+     "id": "401918909",
+     "utc": "2026-11-07T20:00:00.000+00:00",
+     "opp": "vs Minnesota Golden Gophers",
+     "pts": 6
+    },
+    {
+     "id": "401919074",
+     "utc": "2026-11-04T00:30:00.000+00:00",
+     "opp": "vs Mississippi Valley State Devilettes",
+     "pts": 4
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "lina-fimbo": {
+   "espn": "5462344",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401916089",
+     "utc": "2026-12-08T23:30:00.000+00:00",
+     "opp": "@ Arizona State Sun Devils",
+     "pts": 7
+    },
+    {
+     "id": "401920214",
+     "utc": "2026-12-05T20:00:00.000+00:00",
+     "opp": "@ LSU New Orleans Privateers",
+     "pts": 5
+    },
+    {
+     "id": "401922660",
+     "utc": "2026-12-03T23:00:00.000+00:00",
+     "opp": "@ Nicholls Colonels",
+     "pts": 13
+    },
+    {
+     "id": "401922845",
+     "utc": "2026-12-01T00:30:00.000+00:00",
+     "opp": "@ Sam Houston Bearkats",
+     "pts": 10
+    },
+    {
+     "id": "401922844",
+     "utc": "2026-11-27T18:00:00.000+00:00",
+     "opp": "vs UIC Flames",
+     "pts": 0
+    },
+    {
+     "id": "401913835",
+     "utc": "2026-11-25T18:00:00.000+00:00",
+     "opp": "@ Rice Owls",
+     "pts": 6
+    },
+    {
+     "id": "401918797",
+     "utc": "2026-11-20T00:30:00.000+00:00",
+     "opp": "vs North Dakota State Bison",
+     "pts": 4
+    },
+    {
+     "id": "401918541",
+     "utc": "2026-11-12T00:30:00.000+00:00",
+     "opp": "vs Abilene Christian Wildcats",
+     "pts": 0
+    },
+    {
+     "id": "401906981",
+     "utc": "2026-11-08T18:00:00.000+00:00",
+     "opp": "@ Kansas State Wildcats",
+     "pts": 5
+    },
+    {
+     "id": "401918738",
+     "utc": "2026-11-06T17:00:00.000+00:00",
+     "opp": "@ South Dakota Coyotes",
+     "pts": 6
+    },
+    {
+     "id": "401922843",
+     "utc": "2026-11-02T23:00:00.000+00:00",
+     "opp": "vs Arlington Baptist Patriots",
+     "pts": 11
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "kayna-chnina": {
+   "espn": "5459330",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401927992",
+     "utc": "2026-12-09T00:00:00.000+00:00",
+     "opp": "vs Point Skyhawks",
+     "pts": 5
+    },
+    {
+     "id": "401921617",
+     "utc": "2026-11-27T22:00:00.000+00:00",
+     "opp": "@ UC Irvine Anteaters",
+     "pts": 0
+    },
+    {
+     "id": "401927989",
+     "utc": "2026-11-02T23:00:00.000+00:00",
+     "opp": "vs Oglethorpe Stormy Petrels",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "lea-nadolny": {
+   "espn": "5457866",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401918652",
+     "utc": "2026-12-10T17:00:00.000+00:00",
+     "opp": "vs Central Baptist Mustangs",
+     "pts": 9
+    },
+    {
+     "id": "401918651",
+     "utc": "2026-12-06T20:00:00.000+00:00",
+     "opp": "@ Ole Miss Rebels",
+     "pts": 6
+    },
+    {
+     "id": "401918650",
+     "utc": "2026-12-04T00:30:00.000+00:00",
+     "opp": "vs Mississippi Valley State Devilettes",
+     "pts": 6
+    },
+    {
+     "id": "401929103",
+     "utc": "2026-11-28T23:00:00.000+00:00",
+     "opp": "vs Purdue Fort Wayne Mastodons",
+     "pts": 14
+    },
+    {
+     "id": "401928282",
+     "utc": "2026-11-27T23:00:00.000+00:00",
+     "opp": "vs Fresno State Bulldogs",
+     "pts": 1
+    },
+    {
+     "id": "401912995",
+     "utc": "2026-11-25T00:00:00.000+00:00",
+     "opp": "@ Alabama Crimson Tide",
+     "pts": 1
+    },
+    {
+     "id": "401918649",
+     "utc": "2026-11-19T23:30:00.000+00:00",
+     "opp": "vs Sam Houston Bearkats",
+     "pts": 6
+    },
+    {
+     "id": "401918648",
+     "utc": "2026-11-16T23:00:00.000+00:00",
+     "opp": "vs Arkansas-Pine Bluff Golden Lions",
+     "pts": 6
+    },
+    {
+     "id": "401918518",
+     "utc": "2026-11-10T00:30:00.000+00:00",
+     "opp": "vs Central Arkansas Sugar Bears",
+     "pts": 3
+    },
+    {
+     "id": "401918647",
+     "utc": "2026-11-06T00:30:00.000+00:00",
+     "opp": "vs Centenary (LA) Ladies",
+     "pts": 7
+    },
+    {
+     "id": "401918646",
+     "utc": "2026-11-03T00:00:00.000+00:00",
+     "opp": "@ Ohio Bobcats",
+     "pts": 1
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "sarah-aldeguer": {
+   "espn": "5461438",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401915328",
+     "utc": "2026-12-08T00:00:00.000+00:00",
+     "opp": "@ Houston Christian Huskies",
+     "pts": 2
+    },
+    {
+     "id": "401913838",
+     "utc": "2026-12-05T21:00:00.000+00:00",
+     "opp": "@ Rice Owls",
+     "pts": 0
+    },
+    {
+     "id": "401913718",
+     "utc": "2026-11-22T18:00:00.000+00:00",
+     "opp": "vs Georgia Tech Yellow Jackets",
+     "pts": 4
+    },
+    {
+     "id": "401915326",
+     "utc": "2026-11-15T23:00:00.000+00:00",
+     "opp": "@ UCLA Bruins",
+     "pts": 0
+    }
+   ],
+   "read": "2026-12-12"
+  },
+  "stacy-chovino": {
+   "espn": "5459395",
+   "past": {
+    "seasons": [],
+    "best": null
+   },
+   "current": [
+    {
+     "id": "401928023",
+     "utc": "2026-12-05T20:00:00.000+00:00",
+     "opp": "vs UTEP Miners",
+     "pts": 6
+    },
+    {
+     "id": "401917732",
+     "utc": "2026-12-03T01:00:00.000+00:00",
+     "opp": "vs Saint Mary's Gaels",
+     "pts": 0
+    },
+    {
+     "id": "401920469",
+     "utc": "2026-11-29T18:30:00.000+00:00",
+     "opp": "vs UC Davis Aggies",
+     "pts": 10
+    },
+    {
+     "id": "401920270",
+     "utc": "2026-11-28T02:00:00.000+00:00",
+     "opp": "@ Nevada Wolf Pack",
+     "pts": 5
+    },
+    {
+     "id": "401920277",
+     "utc": "2026-11-21T20:00:00.000+00:00",
+     "opp": "@ New Mexico Lobos",
+     "pts": 8
+    },
+    {
+     "id": "401913058",
+     "utc": "2026-11-20T01:00:00.000+00:00",
+     "opp": "@ Arizona Wildcats",
+     "pts": 7
+    },
+    {
+     "id": "401918818",
+     "utc": "2026-11-17T01:00:00.000+00:00",
+     "opp": "vs Kansas City Roos",
+     "pts": 11
+    },
+    {
+     "id": "401928022",
+     "utc": "2026-11-11T02:00:00.000+00:00",
+     "opp": "@ UTEP Miners",
+     "pts": 4
+    },
+    {
+     "id": "401927007",
+     "utc": "2026-11-06T18:00:00.000+00:00",
+     "opp": "vs Southern Utah Thunderbirds",
+     "pts": 25
+    },
+    {
+     "id": "401917680",
+     "utc": "2026-11-03T01:00:00.000+00:00",
+     "opp": "vs San Diego Toreros",
+     "pts": 6
+    }
+   ],
+   "read": "2026-12-12"
+  }
+ }
+}

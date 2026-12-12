@@ -1705,7 +1705,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401917680",
-     "updated": "2026-11-03T16:12:46.838Z"
+     "updated": "2026-11-03T16:12:46.838Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 2,
+       "opp": "vs Fordham Rams",
+       "season": "2025-26"
+      },
+      "since": "2025-26"
+     }
     },
     "talia-kavoka": {
      "player_id": "talia-kavoka",
@@ -2942,7 +2951,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401928371",
-     "updated": "2026-11-04T15:01:51.855Z"
+     "updated": "2026-11-04T15:01:51.855Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 13,
+       "opp": "vs Colgate Raiders",
+       "season": "2025-26"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -4200,7 +4218,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913724",
-     "updated": "2026-11-06T14:47:33.637Z"
+     "updated": "2026-11-06T14:47:33.637Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 9,
+       "opp": "vs Florida Atlantic Owls",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [
@@ -4280,7 +4307,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401920085",
-     "updated": "2026-11-06T14:47:33.743Z"
+     "updated": "2026-11-06T14:47:33.743Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 15,
+       "opp": "@ Saint Mary's Gaels",
+       "season": "2025-26"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -5751,7 +5787,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927007",
-     "updated": "2026-11-07T13:44:13.449Z"
+     "updated": "2026-11-07T13:44:13.449Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 6,
+       "opp": "vs San Diego Toreros",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [
@@ -6575,7 +6620,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401926093",
-     "updated": "2026-11-09T17:05:40.341Z"
+     "updated": "2026-11-09T17:05:40.341Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 4,
+       "opp": "vs Penn State Lady Lions",
+       "season": "2025-26"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -8537,7 +8591,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401917692",
-     "updated": "2026-11-10T15:23:59.935Z"
+     "updated": "2026-11-10T15:23:59.935Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 15,
+       "opp": "vs UC Santa Cruz Banana Slugs",
+       "season": "2026-27"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -8954,7 +9017,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401928022",
-     "updated": "2026-11-11T14:53:47.543Z"
+     "updated": "2026-11-11T14:53:47.543Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 13,
+       "opp": "vs Emmanuel (MA) Lions",
+       "season": "2025-26"
+      },
+      "since": "2025-26"
+     }
     },
     "eva-agba": {
      "player_id": "eva-agba",
@@ -9894,7 +9966,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401911755",
-     "updated": "2026-11-13T07:02:37.925Z"
+     "updated": "2026-11-13T07:02:37.925Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 7,
+       "opp": "vs Wright State Raiders",
+       "season": "2026-27"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -12734,7 +12815,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918857",
-     "updated": "2026-11-15T14:29:56.793Z"
+     "updated": "2026-11-15T14:29:56.793Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 8,
+       "opp": "@ UT Martin Skyhawks",
+       "season": "2026-27"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -13700,7 +13790,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401915964",
-     "updated": "2026-11-16T16:43:30.644Z"
+     "updated": "2026-11-16T16:43:30.644Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 8,
+       "opp": "vs East Texas A&M Lions",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [
@@ -14625,7 +14724,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918818",
-     "updated": "2026-11-17T16:39:51.097Z"
+     "updated": "2026-11-17T16:39:51.097Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 9,
+       "opp": "@ UTEP Miners",
+       "season": "2026-27"
+      },
+      "since": "2025-26"
+     }
     },
     "imane-loubibet": {
      "player_id": "imane-loubibet",
@@ -14900,7 +15008,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913727",
-     "updated": "2026-11-17T16:39:51.081Z"
+     "updated": "2026-11-17T16:39:51.081Z",
+     "record": {
+      "ncaa": "equal",
+      "prev": {
+       "pts": 16,
+       "opp": "vs Saint Mary's Gaels",
+       "season": "2024-25"
+      },
+      "since": "2024-25"
+     }
     },
     "jess-mine-zodia": {
      "player_id": "jess-mine-zodia",
@@ -15093,7 +15210,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927018",
-     "updated": "2026-11-17T16:39:51.122Z"
+     "updated": "2026-11-17T16:39:51.122Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 3,
+       "opp": "vs Weber State Wildcats",
+       "season": "2023-24"
+      },
+      "since": "2023-24"
+     }
     }
    },
    "sources": [
@@ -15410,7 +15536,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918611",
-     "updated": "2026-11-18T16:08:13.905Z"
+     "updated": "2026-11-18T16:08:13.905Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 10,
+       "opp": "@ Buffalo Bulls",
+       "season": "2026-27"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -15560,7 +15695,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918851",
-     "updated": "2026-11-18T16:08:13.908Z"
+     "updated": "2026-11-18T16:08:13.908Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 9,
+       "opp": "@ Oklahoma Sooners",
+       "season": "2025-26"
+      },
+      "since": "2025-26"
+     }
     },
     "justine-loubens": {
      "player_id": "justine-loubens",
@@ -16238,7 +16382,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401920441",
-     "updated": "2026-11-18T16:08:13.860Z"
+     "updated": "2026-11-18T16:08:13.860Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 18,
+       "opp": "vs Abilene Christian Wildcats",
+       "season": "2025-26"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -17441,7 +17594,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913058",
-     "updated": "2026-11-20T15:54:47.418Z"
+     "updated": "2026-11-20T15:54:47.418Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 10,
+       "opp": "vs San Diego Toreros",
+       "season": "2026-27"
+      },
+      "since": "2025-26"
+     }
     },
     "talia-kavoka": {
      "player_id": "talia-kavoka",
@@ -21642,7 +21804,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401919077",
-     "updated": "2026-11-24T18:35:36.442Z"
+     "updated": "2026-11-24T18:35:36.442Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 8,
+       "opp": "@ Wisconsin Badgers",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [
@@ -21961,7 +22132,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401923482",
-     "updated": "2026-11-24T18:35:35.604Z"
+     "updated": "2026-11-24T18:35:35.604Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 24,
+       "opp": "vs Texas A&M-Corpus Christi Islanders",
+       "season": "2026-27"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -23550,7 +23730,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401915874",
-     "updated": "2026-11-26T17:30:25.901Z"
+     "updated": "2026-11-26T17:30:25.901Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 4,
+       "opp": "vs Delaware State Hornets",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [
@@ -23736,7 +23925,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401929205",
-     "updated": "2026-11-26T17:30:25.869Z"
+     "updated": "2026-11-26T17:30:25.869Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 13,
+       "opp": "vs Jacksonville Dolphins",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [
@@ -24538,7 +24736,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913021",
-     "updated": "2026-11-27T17:09:31.656Z"
+     "updated": "2026-11-27T17:09:31.656Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 28,
+       "opp": "@ Purdue Fort Wayne Mastodons",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     },
     "stella-mavuanga": {
      "player_id": "stella-mavuanga",
@@ -26238,7 +26445,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918436",
-     "updated": "2026-11-28T22:06:23.901Z"
+     "updated": "2026-11-28T22:06:23.901Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 2,
+       "opp": "vs Bethune-Cookman Wildcats",
+       "season": "2025-26"
+      },
+      "since": "2024-25"
+     }
     }
    },
    "sources": [
@@ -26955,7 +27171,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401929103",
-     "updated": "2026-11-29T23:01:03.529Z"
+     "updated": "2026-11-29T23:01:03.529Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 7,
+       "opp": "vs Centenary (LA) Ladies",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [
@@ -29048,7 +29273,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918255",
-     "updated": "2026-11-30T19:55:31.363Z"
+     "updated": "2026-11-30T19:55:31.363Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 13,
+       "opp": "vs Nicholls Colonels",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [
@@ -32341,7 +32575,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401922660",
-     "updated": "2026-12-04T22:49:47.529Z"
+     "updated": "2026-12-04T22:49:47.529Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 11,
+       "opp": "vs Arlington Baptist Patriots",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [
@@ -33808,7 +34051,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401928023",
-     "updated": "2026-12-06T16:07:04.702Z"
+     "updated": "2026-12-06T16:07:04.702Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 17,
+       "opp": "@ UTEP Miners",
+       "season": "2026-27"
+      },
+      "since": "2025-26"
+     }
     },
     "eva-agba": {
      "player_id": "eva-agba",
@@ -36636,7 +36888,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401906991",
-     "updated": "2026-12-09T21:58:45.398Z"
+     "updated": "2026-12-09T21:58:45.398Z",
+     "record": {
+      "ncaa": "equal",
+      "prev": {
+       "pts": 23,
+       "opp": "@ Saint Joseph's Hawks",
+       "season": "2025-26"
+      },
+      "since": "2025-26"
+     }
     }
    },
    "sources": [
@@ -36853,7 +37114,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927079",
-     "updated": "2026-12-10T23:44:04.534Z"
+     "updated": "2026-12-10T23:44:04.534Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 9,
+       "opp": "vs Oakland Golden Grizzlies",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     },
     "kathy-emma-otto": {
      "player_id": "kathy-emma-otto",
@@ -37665,7 +37935,16 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913022",
-     "updated": "2026-12-12T00:06:29.512Z"
+     "updated": "2026-12-12T00:06:29.512Z",
+     "record": {
+      "ncaa": "new",
+      "prev": {
+       "pts": 7,
+       "opp": "vs Air Force Falcons",
+       "season": "2026-27"
+      },
+      "since": "2026-27"
+     }
     }
    },
    "sources": [

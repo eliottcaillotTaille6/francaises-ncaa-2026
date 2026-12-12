@@ -97,6 +97,7 @@ h2 { font-size: 1.2rem; margin-top: 28px; }
   padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); color: var(--text-2);
 }
 .badge.accent { background: var(--t6-green); color: var(--t6-black); border-color: var(--t6-green); }
+.badge.record { border-color: var(--t6-green); color: var(--t6-green); font-weight: 700; }
 .badge.src { border-color: #2f5c55; color: var(--t6-green); font-weight: 600; }
 
 .links { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: .88rem; }
