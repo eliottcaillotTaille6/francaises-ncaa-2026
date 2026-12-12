@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:40:46.627Z",
+ "updated": "2026-12-12T22:54:56.839Z",
  "games": [
   {
    "espn_event_id": "401927493",
@@ -33,14 +33,14 @@
    "tipoff_utc": "2026-12-12T23:00Z",
    "neutral": true,
    "home": {
-    "name": "Kansas State",
-    "team": "Kansas State",
-    "espn_id": "2306"
-   },
-   "away": {
     "name": "Creighton",
     "team": null,
     "espn_id": "156"
+   },
+   "away": {
+    "name": "Kansas State",
+    "team": "Kansas State",
+    "espn_id": "2306"
    },
    "tv": [
     "Hudl.com"
