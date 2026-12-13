@@ -14,6 +14,12 @@ const noon = (ymd) => new Date(`${ymd}T12:00:00Z`);
 
 const dateFR = (ymd, opts = { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) =>
   noon(ymd).toLocaleDateString('fr-FR', { ...opts, timeZone: 'UTC' });
+const age = (dob) => {   // âge exact (anniversaire compris), date de Paris
+  if (!dob) return null;
+  const [y, m, d] = dob.split('-').map(Number);
+  const [ty, tm, td] = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' }).split('-').map(Number);
+  return ty - y - (tm < m || (tm === m && td < d) ? 1 : 0);
+};
 const dateShortFR = (ymd) => noon(ymd).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', timeZone: 'UTC' });
 const timeParis = (utc) =>
   new Date(utc).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).replace(':', ' h ');
@@ -316,6 +322,7 @@ function pagePlayer(id) {
   const bio = [
     ['Fac', `${p.team}${src.conference ? ` (${src.conference})` : ''}`],
     ['Poste', p.position], ['Taille', p.height ? `${p.height} (${toCm(p.height)})` : ''], ['Année', p.class],
+    ['Naissance', p.dob ? `${dateFR(p.dob, { day: 'numeric', month: 'long', year: 'numeric' })} (${age(p.dob)} ans)` : ''],
     ['Ville d\'origine', p.hometown], ['Parcours', p.background], ['Note', p.note],
   ].filter(([, v]) => v);
   const av = (k, v) => `<div class="avg"><div class="v">${v}</div><div class="k">${k}</div></div>`;

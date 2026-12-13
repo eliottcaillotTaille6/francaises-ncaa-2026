@@ -35,6 +35,7 @@ const players = rows.filter((r) => !excluded.has(slugify(r['Joueuse']))).map((r)
     active: prev.active ?? true,
     espn_athlete_id: prev.espn_athlete_id ?? '',
     espn_team_id: prev.espn_team_id ?? '',
+    ...(prev.dob ? { dob: prev.dob, dob_source: prev.dob_source } : {}),   // date de naissance (fiche FIBA), gardée
   };
 });
 

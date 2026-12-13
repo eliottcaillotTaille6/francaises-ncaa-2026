@@ -45,7 +45,9 @@
     "source": "https://uhcougars.com/news/2026/4/18/womens-basketball-womens-basketball-lands-all-wac-defensive-and-freshman-team-honoree-elodie-lutbert",
     "active": true,
     "espn_athlete_id": "5323969",
-    "espn_team_id": "248"
+    "espn_team_id": "248",
+    "dob": "2005-08-23",
+    "dob_source": "fiche FIBA 342703 (Elodie Lutbert, équipe de France jeunes)"
   },
   {
     "id": "rose-boisnel",
@@ -77,7 +79,9 @@
     "source": "https://wsucougars.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5241568",
-    "espn_team_id": "265"
+    "espn_team_id": "265",
+    "dob": "2005-05-04",
+    "dob_source": "fiche FIBA 297454 (Charlotte Abraham, équipe de France jeunes)"
   },
   {
     "id": "tahara-magassa",
@@ -141,7 +145,9 @@
     "source": "https://www.kstatesports.com/sports/womens-basketball/roster/ta-clante/13172",
     "active": true,
     "espn_athlete_id": "5311698",
-    "espn_team_id": "2306"
+    "espn_team_id": "2306",
+    "dob": "2006-04-15",
+    "dob_source": "fiche FIBA 297774 (Téa Cleante, équipe de France jeunes)"
   },
   {
     "id": "ines-zounia",
@@ -157,7 +163,9 @@
     "source": "https://gculopes.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5315014",
-    "espn_team_id": "2253"
+    "espn_team_id": "2253",
+    "dob": "2007-02-24",
+    "dob_source": "fiche FIBA 391157 (Ines Zounia, équipe de France jeunes)"
   },
   {
     "id": "naomy-zonzon-huyghe",
@@ -189,7 +197,9 @@
     "source": "https://hailstate.com/sports/womens-basketball/roster/melissa-guillet/13036",
     "active": true,
     "espn_athlete_id": "5329887",
-    "espn_team_id": "344"
+    "espn_team_id": "344",
+    "dob": "2006-03-01",
+    "dob_source": "fiche FIBA 301481 (Melissa Guillet, équipe de France jeunes)"
   },
   {
     "id": "alicia-tournebize",
@@ -205,7 +215,9 @@
     "source": "https://gamecocksonline.com/sports/wbball/roster/",
     "active": true,
     "espn_athlete_id": "5329673",
-    "espn_team_id": "2579"
+    "espn_team_id": "2579",
+    "dob": "2007-07-21",
+    "dob_source": "fiche FIBA 345042 (Alicia Tournebize, équipe de France jeunes)"
   },
   {
     "id": "justine-loubens",
@@ -221,7 +233,9 @@
     "source": "https://gamecocksonline.com/sports/wbball/roster/",
     "active": true,
     "espn_athlete_id": "",
-    "espn_team_id": "2579"
+    "espn_team_id": "2579",
+    "dob": "2007-06-27",
+    "dob_source": "fiche FIBA 320409 (Justine Loubens, équipe de France jeunes)"
   },
   {
     "id": "jawelle-daquin",
@@ -237,7 +251,9 @@
     "source": "https://cmuchippewas.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5462036",
-    "espn_team_id": "2117"
+    "espn_team_id": "2117",
+    "dob": "2008-12-20",
+    "dob_source": "fiche FIBA 368459 (Jawelle Daquin, équipe de France jeunes)"
   },
   {
     "id": "emma-broliron",
@@ -253,7 +269,9 @@
     "source": "https://msuspartans.com/sports/womens-basketball/roster?view=3&sort=class",
     "active": true,
     "espn_athlete_id": "5456283",
-    "espn_team_id": "127"
+    "espn_team_id": "127",
+    "dob": "2008-12-04",
+    "dob_source": "fiche FIBA 345018 (Emma Broliron, équipe de France jeunes)"
   },
   {
     "id": "kathy-emma-otto",
@@ -269,7 +287,9 @@
     "source": "https://msuspartans.com/sports/womens-basketball/roster?view=3&sort=class",
     "active": true,
     "espn_athlete_id": "5456286",
-    "espn_team_id": "127"
+    "espn_team_id": "127",
+    "dob": "2008-04-01",
+    "dob_source": "fiche FIBA 345036 (Kathy-Emma Otto, équipe de France jeunes)"
   },
   {
     "id": "lucile-jerome",
@@ -285,7 +305,9 @@
     "source": "https://goxavier.com/sports/womens-basketball/roster/lucile-jerome/12832",
     "active": true,
     "espn_athlete_id": "5457752",
-    "espn_team_id": "2752"
+    "espn_team_id": "2752",
+    "dob": "2003-11-27",
+    "dob_source": "fiche FIBA 343031 (Lucile Jerome, équipe de France jeunes)"
   },
   {
     "id": "stella-mavuanga",
@@ -333,7 +355,9 @@
     "source": "https://miamihurricanes.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5456861",
-    "espn_team_id": "2390"
+    "espn_team_id": "2390",
+    "dob": "2004-12-22",
+    "dob_source": "fiche FIBA 271127 (Jess-Mine Zodia, équipe de France jeunes)"
   },
   {
     "id": "jade-ondineme",
@@ -365,7 +389,9 @@
     "source": "https://smumustangs.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5457633",
-    "espn_team_id": "2567"
+    "espn_team_id": "2567",
+    "dob": "2005-03-30",
+    "dob_source": "fiche FIBA 297467 (Adja Kane, équipe de France jeunes)"
   },
   {
     "id": "marine-dursus",
@@ -381,7 +407,9 @@
     "source": "https://uconnhuskies.com/sports/womens-basketball/roster/2026-27",
     "active": true,
     "espn_athlete_id": "5455213",
-    "espn_team_id": "41"
+    "espn_team_id": "41",
+    "dob": "2005-08-26",
+    "dob_source": "fiche FIBA 297568 (Marine Dursus, équipe de France jeunes)"
   },
   {
     "id": "tahys-da-silva",
@@ -429,7 +457,9 @@
     "source": "https://cuse.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5457642",
-    "espn_team_id": "183"
+    "espn_team_id": "183",
+    "dob": "2006-06-01",
+    "dob_source": "fiche FIBA 368261 (Celaine Ricco, équipe de France jeunes)"
   },
   {
     "id": "myriam-traore",
@@ -445,7 +475,9 @@
     "source": "https://rmucolonials.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5242228",
-    "espn_team_id": "2523"
+    "espn_team_id": "2523",
+    "dob": "2006-03-23",
+    "dob_source": "fiche FIBA 320369 (Myriam Traore, équipe de France jeunes)"
   },
   {
     "id": "sira-diarra",
@@ -477,7 +509,9 @@
     "source": "https://ballstatesports.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5320183",
-    "espn_team_id": "2050"
+    "espn_team_id": "2050",
+    "dob": "2006-07-26",
+    "dob_source": "fiche FIBA 368263 (Aniss Tagayi, équipe de France jeunes)"
   },
   {
     "id": "mary-kate-tshibuabua",
@@ -525,7 +559,9 @@
     "source": "https://nmstatesports.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5459388",
-    "espn_team_id": "166"
+    "espn_team_id": "166",
+    "dob": "2006-10-31",
+    "dob_source": "fiche FIBA 320413 (Aissatou Keita-Cissoko, équipe de France jeunes)"
   },
   {
     "id": "aimee-michel",
@@ -589,7 +625,9 @@
     "source": "https://nmstatesports.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5312793",
-    "espn_team_id": "166"
+    "espn_team_id": "166",
+    "dob": "2007-06-20",
+    "dob_source": "fiche FIBA 320431 (Lilyana Fontcha, équipe de France jeunes)"
   },
   {
     "id": "talia-kavoka",
@@ -605,7 +643,9 @@
     "source": "https://nmstatesports.com/sports/womens-basketball/roster",
     "active": true,
     "espn_athlete_id": "5311559",
-    "espn_team_id": "166"
+    "espn_team_id": "166",
+    "dob": "2007-11-23",
+    "dob_source": "fiche FIBA 345021 (Talia Kavoka, équipe de France jeunes)"
   },
   {
     "id": "justine-mouyokolo",
@@ -941,7 +981,9 @@
     "source": "https://gomarquette.com/sports/womens-basketball/roster/amina-traore/8912",
     "active": true,
     "espn_athlete_id": "5457724",
-    "espn_team_id": "269"
+    "espn_team_id": "269",
+    "dob": "2004-02-06",
+    "dob_source": "fiche FIBA 271118 (Amina Traore, équipe de France jeunes)"
   },
   {
     "id": "lina-fimbo",
@@ -957,7 +999,9 @@
     "source": "https://goutrgv.com/sports/womens-basketball/roster/lina-fimbo/13273",
     "active": true,
     "espn_athlete_id": "5462344",
-    "espn_team_id": "292"
+    "espn_team_id": "292",
+    "dob": "2005-04-03",
+    "dob_source": "fiche FIBA 300769 (Lina Fimbo, équipe de France jeunes)"
   },
   {
     "id": "kayna-chnina",
@@ -1021,7 +1065,9 @@
     "source": "https://www.eurobasket.com/France/news/1035185/NM-State-adds-Chovino-to-their-roster-ex-Rouen?Women=1",
     "active": true,
     "espn_athlete_id": "5459395",
-    "espn_team_id": "166"
+    "espn_team_id": "166",
+    "dob": "2005-05-20",
+    "dob_source": "fiche FIBA 297566 (Stacy Chovino, équipe de France jeunes)"
   },
   {
     "id": "marie-diame",
@@ -1053,6 +1099,8 @@
     "source": "https://loyolaramblers.com/sports/womens-basketball/roster/clara-djoko/3290",
     "active": false,
     "espn_athlete_id": "",
-    "espn_team_id": "2350"
+    "espn_team_id": "2350",
+    "dob": "2003-07-28",
+    "dob_source": "fiche FIBA 254408 (Clara Djoko, équipe de France jeunes)"
   }
 ]
