@@ -1,130 +1,6 @@
 {
- "updated": "2026-12-13T22:32:53.968Z",
+ "updated": "2026-12-14T07:09:11.873Z",
  "games": [
-  {
-   "espn_event_id": "401918439",
-   "tipoff_utc": "2026-12-13T21:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Texas Southern",
-    "team": null,
-    "espn_id": "2640"
-   },
-   "away": {
-    "name": "Tarleton State",
-    "team": "Tarleton State",
-    "espn_id": "2627"
-   },
-   "tv": [
-    "SWAC TV"
-   ],
-   "teams": [
-    "Tarleton State"
-   ],
-   "players": [
-    {
-     "id": "rose-boisnel",
-     "name": "Rose Boisnel",
-     "team": "Tarleton State"
-    },
-    {
-     "id": "astrid-mukulumpe",
-     "name": "Astrid Mukulumpe",
-     "team": "Tarleton State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918439"
-  },
-  {
-   "espn_event_id": "401920494",
-   "tipoff_utc": "2026-12-13T21:00Z",
-   "neutral": true,
-   "home": {
-    "name": "UNLV",
-    "team": null,
-    "espn_id": "2439"
-   },
-   "away": {
-    "name": "UC Santa Barbara",
-    "team": "UC Santa Barbara",
-    "espn_id": "2540"
-   },
-   "tv": [
-    "BallerTV"
-   ],
-   "teams": [
-    "UC Santa Barbara"
-   ],
-   "players": [
-    {
-     "id": "naomy-zonzon-huyghe",
-     "name": "Naomy Zonzon-Huyghe",
-     "team": "UC Santa Barbara"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401920494"
-  },
-  {
-   "espn_event_id": "401903564",
-   "tipoff_utc": "2026-12-13T21:30Z",
-   "neutral": false,
-   "home": {
-    "name": "San Diego",
-    "team": null,
-    "espn_id": "301"
-   },
-   "away": {
-    "name": "Washington State",
-    "team": "Washington State",
-    "espn_id": "265"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "Washington State"
-   ],
-   "players": [
-    {
-     "id": "charlotte-abraham",
-     "name": "Charlotte Abraham",
-     "team": "Washington State"
-    },
-    {
-     "id": "tahara-magassa",
-     "name": "Tahara Magassa",
-     "team": "Washington State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401903564"
-  },
-  {
-   "espn_event_id": "401916090",
-   "tipoff_utc": "2026-12-13T23:30Z",
-   "neutral": true,
-   "home": {
-    "name": "Arizona State",
-    "team": null,
-    "espn_id": "9"
-   },
-   "away": {
-    "name": "Colorado State",
-    "team": "Colorado State",
-    "espn_id": "36"
-   },
-   "tv": [],
-   "teams": [
-    "Colorado State"
-   ],
-   "players": [
-    {
-     "id": "sophie-sene",
-     "name": "Sophie Sene",
-     "team": "Colorado State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401916090"
-  },
   {
    "espn_event_id": "401921622",
    "tipoff_utc": "2026-12-15T02:30Z",
@@ -542,6 +418,398 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918946"
+  },
+  {
+   "espn_event_id": "401919919",
+   "tipoff_utc": "2026-12-16T23:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Le Moyne",
+    "team": null,
+    "espn_id": "2330"
+   },
+   "away": {
+    "name": "Syracuse",
+    "team": "Syracuse",
+    "espn_id": "183"
+   },
+   "tv": [
+    "NEC Front Row"
+   ],
+   "teams": [
+    "Syracuse"
+   ],
+   "players": [
+    {
+     "id": "celaine-ricco",
+     "name": "Célaine Ricco",
+     "team": "Syracuse"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401919919"
+  },
+  {
+   "espn_event_id": "401927043",
+   "tipoff_utc": "2026-12-16T23:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Presbyterian",
+    "team": "Presbyterian",
+    "espn_id": "2506"
+   },
+   "away": {
+    "name": "Elon",
+    "team": null,
+    "espn_id": "2210"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Presbyterian"
+   ],
+   "players": [
+    {
+     "id": "fiona-diomande",
+     "name": "Fiona Diomande",
+     "team": "Presbyterian"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927043"
+  },
+  {
+   "espn_event_id": "401921308",
+   "tipoff_utc": "2026-12-16T23:00Z",
+   "neutral": false,
+   "home": {
+    "name": "St. John's",
+    "team": null,
+    "espn_id": "2599"
+   },
+   "away": {
+    "name": "Dartmouth",
+    "team": "Dartmouth",
+    "espn_id": "159"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Dartmouth"
+   ],
+   "players": [
+    {
+     "id": "maya-shifrin",
+     "name": "Maya Shifrin",
+     "team": "Dartmouth"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401921308"
+  },
+  {
+   "espn_event_id": "401912074",
+   "tipoff_utc": "2026-12-16T23:15Z",
+   "neutral": false,
+   "home": {
+    "name": "Troy",
+    "team": null,
+    "espn_id": "2653"
+   },
+   "away": {
+    "name": "Louisiana-Monroe",
+    "team": "Louisiana-Monroe",
+    "espn_id": "2433"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Louisiana-Monroe"
+   ],
+   "players": [
+    {
+     "id": "lea-nadolny",
+     "name": "Lea Nadolny",
+     "team": "Louisiana-Monroe"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401912074"
+  },
+  {
+   "espn_event_id": "401927085",
+   "tipoff_utc": "2026-12-16T23:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Ohio State",
+    "team": null,
+    "espn_id": "194"
+   },
+   "away": {
+    "name": "Miami (Ohio)",
+    "team": "Miami (Ohio)",
+    "espn_id": "193"
+   },
+   "tv": [
+    "B1G+"
+   ],
+   "teams": [
+    "Miami (Ohio)"
+   ],
+   "players": [
+    {
+     "id": "jade-ondineme",
+     "name": "Jade Ondineme",
+     "team": "Miami (Ohio)"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927085"
+  },
+  {
+   "espn_event_id": "401913808",
+   "tipoff_utc": "2026-12-17T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "South Carolina",
+    "team": "South Carolina",
+    "espn_id": "2579"
+   },
+   "away": {
+    "name": "UAlbany",
+    "team": null,
+    "espn_id": "399"
+   },
+   "tv": [
+    "SECN+"
+   ],
+   "teams": [
+    "South Carolina"
+   ],
+   "players": [
+    {
+     "id": "alicia-tournebize",
+     "name": "Alicia Tournebize",
+     "team": "South Carolina"
+    },
+    {
+     "id": "justine-loubens",
+     "name": "Justine Loubens",
+     "team": "South Carolina"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913808"
+  },
+  {
+   "espn_event_id": "401923017",
+   "tipoff_utc": "2026-12-17T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "UConn",
+    "team": "UConn",
+    "espn_id": "41"
+   },
+   "away": {
+    "name": "Creighton",
+    "team": null,
+    "espn_id": "156"
+   },
+   "tv": [
+    "NBCSN"
+   ],
+   "teams": [
+    "UConn"
+   ],
+   "players": [
+    {
+     "id": "marine-dursus",
+     "name": "Marine Dursus",
+     "team": "UConn"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401923017"
+  },
+  {
+   "espn_event_id": "401921083",
+   "tipoff_utc": "2026-12-17T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Florida Gulf Coast",
+    "team": null,
+    "espn_id": "526"
+   },
+   "away": {
+    "name": "George Mason",
+    "team": "George Mason",
+    "espn_id": "2244"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "George Mason"
+   ],
+   "players": [
+    {
+     "id": "mary-kate-tshibuabua",
+     "name": "Mary-Kate Tshibuabua",
+     "team": "George Mason"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401921083"
+  },
+  {
+   "espn_event_id": "401929118",
+   "tipoff_utc": "2026-12-17T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "UNC Greensboro",
+    "team": "UNC Greensboro",
+    "espn_id": "2430"
+   },
+   "away": {
+    "name": "Carolina University",
+    "team": null,
+    "espn_id": "126756"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "UNC Greensboro"
+   ],
+   "players": [
+    {
+     "id": "salimata-traore",
+     "name": "Salimata Traore",
+     "team": "UNC Greensboro"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401929118"
+  },
+  {
+   "espn_event_id": "401918862",
+   "tipoff_utc": "2026-12-17T00:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Mississippi State",
+    "team": "Mississippi State",
+    "espn_id": "344"
+   },
+   "away": {
+    "name": "Samford",
+    "team": null,
+    "espn_id": "2535"
+   },
+   "tv": [
+    "SECN+"
+   ],
+   "teams": [
+    "Mississippi State"
+   ],
+   "players": [
+    {
+     "id": "melissa-guillet",
+     "name": "Melissa Guillet",
+     "team": "Mississippi State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918862"
+  },
+  {
+   "espn_event_id": "401923336",
+   "tipoff_utc": "2026-12-17T00:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Missouri State",
+    "team": null,
+    "espn_id": "2623"
+   },
+   "away": {
+    "name": "UT Arlington",
+    "team": "UT Arlington",
+    "espn_id": "250"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "UT Arlington"
+   ],
+   "players": [
+    {
+     "id": "morane-dossou",
+     "name": "Morane Dossou",
+     "team": "UT Arlington"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401923336"
+  },
+  {
+   "espn_event_id": "401903565",
+   "tipoff_utc": "2026-12-17T02:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Washington State",
+    "team": "Washington State",
+    "espn_id": "265"
+   },
+   "away": {
+    "name": "UNLV",
+    "team": null,
+    "espn_id": "2439"
+   },
+   "tv": [
+    "YouTube"
+   ],
+   "teams": [
+    "Washington State"
+   ],
+   "players": [
+    {
+     "id": "charlotte-abraham",
+     "name": "Charlotte Abraham",
+     "team": "Washington State"
+    },
+    {
+     "id": "tahara-magassa",
+     "name": "Tahara Magassa",
+     "team": "Washington State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401903565"
+  },
+  {
+   "espn_event_id": "401913732",
+   "tipoff_utc": "2026-12-17T02:30Z",
+   "neutral": true,
+   "home": {
+    "name": "Miami",
+    "team": "Miami",
+    "espn_id": "2390"
+   },
+   "away": {
+    "name": "USC",
+    "team": null,
+    "espn_id": "30"
+   },
+   "tv": [
+    "ION"
+   ],
+   "teams": [
+    "Miami"
+   ],
+   "players": [
+    {
+     "id": "dayana-mendes",
+     "name": "Dayana Mendes",
+     "team": "Miami"
+    },
+    {
+     "id": "jess-mine-zodia",
+     "name": "Jess-Mine Zodia",
+     "team": "Miami"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913732"
   }
  ]
 }
