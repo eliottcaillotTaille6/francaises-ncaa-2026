@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:09:14.227Z",
+ "updated": "2026-12-15T03:07:25.513Z",
  "season": "2026-27",
  "games": [
   {
@@ -37490,8 +37490,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -37627,8 +37626,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -37705,8 +37703,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -38321,8 +38318,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -38411,8 +38407,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -38636,9 +38631,11 @@
     "checked": "2026-12-14"
    },
    "highlights": {
-    "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "url": "https://www.youtube.com/watch?v=owA4wWxeKcw",
+    "title": "FIU vs Georgia  Southern Highlights | 2026-27 Sun Belt Conference Women's Basketball",
+    "channel": "Sun Belt Conference",
+    "duration_s": 358,
+    "official": true
    }
   },
   {
@@ -38883,8 +38880,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -39062,8 +39058,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -39143,8 +39138,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -39313,7 +39307,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401916090",
-     "updated": "2026-12-14T11:08:48.796Z"
+     "updated": "2026-12-15T03:06:53.310Z"
     }
    },
    "sources": [
@@ -39393,7 +39387,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913052",
-     "updated": "2026-12-14T11:08:48.741Z",
+     "updated": "2026-12-15T03:06:45.589Z",
      "record": {
       "ncaa": "new",
       "prev": {
@@ -39431,7 +39425,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913052",
-     "updated": "2026-12-14T11:08:48.741Z"
+     "updated": "2026-12-15T03:06:45.589Z"
     }
    },
    "sources": [
@@ -39494,7 +39488,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401919072",
-     "updated": "2026-12-14T11:08:48.807Z"
+     "updated": "2026-12-15T03:06:55.065Z"
     }
    },
    "sources": [
@@ -39567,7 +39561,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401912974",
-     "updated": "2026-12-14T11:08:48.674Z"
+     "updated": "2026-12-15T03:06:37.068Z"
     }
    },
    "sources": [
@@ -39650,7 +39644,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918260",
-     "updated": "2026-12-14T11:08:48.747Z"
+     "updated": "2026-12-15T03:06:47.713Z"
     },
     "jess-mine-zodia": {
      "player_id": "jess-mine-zodia",
@@ -39679,7 +39673,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918260",
-     "updated": "2026-12-14T11:08:48.747Z"
+     "updated": "2026-12-15T03:06:47.713Z"
     }
    },
    "sources": [
@@ -39745,7 +39739,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401929017",
-     "updated": "2026-12-14T11:08:48.765Z"
+     "updated": "2026-12-15T03:06:49.871Z"
     }
    },
    "sources": [
@@ -39818,7 +39812,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401919665",
-     "updated": "2026-12-14T11:08:48.840Z"
+     "updated": "2026-12-15T03:07:01.793Z"
     }
    },
    "sources": [
@@ -39881,7 +39875,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401916170",
-     "updated": "2026-12-14T11:08:48.818Z"
+     "updated": "2026-12-15T03:06:57.554Z"
     }
    },
    "sources": [
@@ -39954,7 +39948,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401915330",
-     "updated": "2026-12-14T11:08:48.892Z"
+     "updated": "2026-12-15T03:07:08.156Z"
     }
    },
    "sources": [
@@ -39967,8 +39961,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -40015,7 +40008,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918439",
-     "updated": "2026-12-14T11:08:48.685Z"
+     "updated": "2026-12-15T03:06:38.850Z"
     },
     "astrid-mukulumpe": {
      "player_id": "astrid-mukulumpe",
@@ -40044,7 +40037,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918439",
-     "updated": "2026-12-14T11:08:48.685Z"
+     "updated": "2026-12-15T03:06:38.850Z"
     }
    },
    "sources": [
@@ -40057,8 +40050,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -40127,7 +40119,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918861",
-     "updated": "2026-12-14T11:08:48.721Z"
+     "updated": "2026-12-15T03:06:43.648Z"
     },
     "tahys-da-silva": {
      "player_id": "tahys-da-silva",
@@ -40156,7 +40148,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918861",
-     "updated": "2026-12-14T11:08:48.782Z"
+     "updated": "2026-12-15T03:06:51.551Z"
     }
    },
    "sources": [
@@ -40236,7 +40228,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401911762",
-     "updated": "2026-12-14T11:08:48.828Z"
+     "updated": "2026-12-15T03:06:59.727Z"
     }
    },
    "sources": [
@@ -40249,8 +40241,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-14",
-    "searched": "2026-12-14"
+    "checked": "2026-12-14"
    }
   },
   {
@@ -40297,7 +40288,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401920494",
-     "updated": "2026-12-14T11:08:48.701Z"
+     "updated": "2026-12-15T03:06:41.914Z"
     }
    },
    "sources": [
@@ -40370,7 +40361,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918847",
-     "updated": "2026-12-14T11:08:48.866Z",
+     "updated": "2026-12-15T03:07:06.051Z",
      "record": {
       "ncaa": "new",
       "prev": {
@@ -40460,7 +40451,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401919080",
-     "updated": "2026-12-14T11:08:48.857Z"
+     "updated": "2026-12-15T03:07:03.958Z"
     }
    },
    "sources": [
@@ -40540,7 +40531,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401903564",
-     "updated": "2026-12-14T11:08:48.692Z"
+     "updated": "2026-12-15T03:06:40.171Z"
     },
     "tahara-magassa": {
      "player_id": "tahara-magassa",
@@ -40552,7 +40543,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401903564",
-     "updated": "2026-12-14T11:08:48.692Z"
+     "updated": "2026-12-15T03:06:40.172Z"
     }
    },
    "sources": [

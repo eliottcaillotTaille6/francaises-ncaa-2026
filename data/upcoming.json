@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:09:14.216Z",
+ "updated": "2026-12-15T03:07:25.501Z",
  "games": [
   {
    "espn_event_id": "401921622",
@@ -782,14 +782,14 @@
    "tipoff_utc": "2026-12-17T02:30Z",
    "neutral": true,
    "home": {
-    "name": "Miami",
-    "team": "Miami",
-    "espn_id": "2390"
-   },
-   "away": {
     "name": "USC",
     "team": null,
     "espn_id": "30"
+   },
+   "away": {
+    "name": "Miami",
+    "team": "Miami",
+    "espn_id": "2390"
    },
    "tv": [
     "ION"
@@ -810,6 +810,235 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913732"
+  },
+  {
+   "espn_event_id": "401940406",
+   "tipoff_utc": "2026-12-17T23:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Central Arkansas",
+    "team": "Central Arkansas",
+    "espn_id": "2110"
+   },
+   "away": {
+    "name": "Lyon",
+    "team": null,
+    "espn_id": "2358"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Central Arkansas"
+   ],
+   "players": [
+    {
+     "id": "linda-amaning",
+     "name": "Linda Amaning",
+     "team": "Central Arkansas"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401940406"
+  },
+  {
+   "espn_event_id": "401929063",
+   "tipoff_utc": "2026-12-17T23:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Oklahoma",
+    "team": "Oklahoma",
+    "espn_id": "201"
+   },
+   "away": {
+    "name": "Southern",
+    "team": null,
+    "espn_id": "2582"
+   },
+   "tv": [
+    "SECN+"
+   ],
+   "teams": [
+    "Oklahoma"
+   ],
+   "players": [
+    {
+     "id": "daffa-cissoko",
+     "name": "Daffa Cissoko",
+     "team": "Oklahoma"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401929063"
+  },
+  {
+   "espn_event_id": "401913840",
+   "tipoff_utc": "2026-12-18T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Middle Tennessee",
+    "team": "Middle Tennessee",
+    "espn_id": "2393"
+   },
+   "away": {
+    "name": "Rice",
+    "team": null,
+    "espn_id": "242"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Middle Tennessee"
+   ],
+   "players": [
+    {
+     "id": "nora-ahamadi",
+     "name": "Nora Ahamadi",
+     "team": "Middle Tennessee"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913840"
+  },
+  {
+   "espn_event_id": "401920093",
+   "tipoff_utc": "2026-12-18T00:30Z",
+   "neutral": false,
+   "home": {
+    "name": "UTRGV",
+    "team": "UTRGV",
+    "espn_id": "292"
+   },
+   "away": {
+    "name": "Lamar",
+    "team": null,
+    "espn_id": "2320"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "UTRGV"
+   ],
+   "players": [
+    {
+     "id": "lina-fimbo",
+     "name": "Lina Fimbo",
+     "team": "UTRGV"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401920093"
+  },
+  {
+   "espn_event_id": "401927993",
+   "tipoff_utc": "2026-12-18T00:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Missouri",
+    "team": null,
+    "espn_id": "142"
+   },
+   "away": {
+    "name": "Jacksonville State",
+    "team": "Jacksonville State",
+    "espn_id": "55"
+   },
+   "tv": [
+    "SECN+"
+   ],
+   "teams": [
+    "Jacksonville State"
+   ],
+   "players": [
+    {
+     "id": "kayna-chnina",
+     "name": "Kayna Chnina",
+     "team": "Jacksonville State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401927993"
+  },
+  {
+   "espn_event_id": "401928024",
+   "tipoff_utc": "2026-12-18T02:00Z",
+   "neutral": false,
+   "home": {
+    "name": "UC Riverside",
+    "team": null,
+    "espn_id": "27"
+   },
+   "away": {
+    "name": "New Mexico State",
+    "team": "New Mexico State",
+    "espn_id": "166"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "New Mexico State"
+   ],
+   "players": [
+    {
+     "id": "fanta-keita",
+     "name": "Fanta Keita",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "aissatou-keita",
+     "name": "Aissatou Keita",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "aimee-michel",
+     "name": "Aimée Michel",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "eva-agba",
+     "name": "Eva Agba",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "imane-loubibet",
+     "name": "Imane Loubibet",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "lilyana-fontcha",
+     "name": "Lilyana Fontcha",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "talia-kavoka",
+     "name": "Talia Kavoka",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "justine-mouyokolo",
+     "name": "Justine Mouyokolo",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "eva-hamlil",
+     "name": "Eva Hamlil",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "julia-saillard",
+     "name": "Julia Saillard",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "sena-sert",
+     "name": "Sena Sert",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "stacy-chovino",
+     "name": "Stacy Chovino",
+     "team": "New Mexico State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401928024"
   }
  ]
 }
