@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:02:41.270Z",
+ "updated": "2026-12-16T17:46:29.370Z",
  "games": [
   {
    "espn_event_id": "401919630",
@@ -955,6 +955,40 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401917760"
+  },
+  {
+   "espn_event_id": "401925629",
+   "tipoff_utc": "2026-12-19T16:00Z",
+   "neutral": false,
+   "home": {
+    "name": "FIU",
+    "team": "FIU",
+    "espn_id": "2229"
+   },
+   "away": {
+    "name": "North Carolina Central",
+    "team": null,
+    "espn_id": "2428"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "FIU"
+   ],
+   "players": [
+    {
+     "id": "madussou-bamba",
+     "name": "Madussou Bamba",
+     "team": "FIU"
+    },
+    {
+     "id": "mariss-miekountima",
+     "name": "Mariss Miekountima",
+     "team": "FIU"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401925629"
   }
  ]
 }
