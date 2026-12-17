@@ -76,7 +76,9 @@ function clipLink(g, l) {
     pbp: g.links.espn_pbp,
     name: state.byId.get(l.player_id)?.name ?? '',
     number: l.jersey ?? '',
-    team: g.home.team === l.team ? '1' : '2', // play-by-play ESPN : équipe 1 = à domicile
+    // play-by-play ESPN : équipe 1 = à domicile ; sur terrain neutre, ESPN peut mettre l'autre équipe à domicile
+    // (Miami – USC) : pas d'équipe, le nom et le numéro suffisent
+    ...(g.neutral ? {} : { team: g.home.team === l.team ? '1' : '2' }),
     t: Date.now().toString(36), // adresse unique : Chrome ne ressert jamais une ancienne page de l'outil
   });
   return video.full
