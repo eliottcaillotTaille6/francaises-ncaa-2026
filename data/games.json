@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:46:29.379Z",
+ "updated": "2026-12-17T01:59:26.623Z",
  "season": "2026-27",
  "games": [
   {
@@ -38318,8 +38318,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -38408,8 +38407,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -38882,8 +38880,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -39061,8 +39058,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -39142,8 +39138,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -39966,8 +39961,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -40056,8 +40050,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -40248,8 +40241,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -40878,8 +40870,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -40943,7 +40934,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401912961",
-     "updated": "2026-12-16T17:46:03.654Z"
+     "updated": "2026-12-17T01:58:54.811Z"
     }
    },
    "sources": [
@@ -41027,7 +41018,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918524",
-     "updated": "2026-12-16T17:45:58.757Z"
+     "updated": "2026-12-17T01:58:36.193Z"
     }
    },
    "sources": [
@@ -41040,8 +41031,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -41105,7 +41095,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913023",
-     "updated": "2026-12-16T17:46:00.757Z"
+     "updated": "2026-12-17T01:58:38.406Z"
     },
     "stella-mavuanga": {
      "player_id": "stella-mavuanga",
@@ -41134,7 +41124,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913023",
-     "updated": "2026-12-16T17:46:00.757Z"
+     "updated": "2026-12-17T01:58:38.406Z"
     }
    },
    "sources": [
@@ -41197,7 +41187,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401919065",
-     "updated": "2026-12-16T17:46:03.061Z"
+     "updated": "2026-12-17T01:58:49.223Z"
     }
    },
    "sources": [
@@ -41253,7 +41243,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913882",
-     "updated": "2026-12-16T17:46:07.124Z"
+     "updated": "2026-12-17T01:58:57.966Z"
     }
    },
    "sources": [
@@ -41309,7 +41299,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401907172",
-     "updated": "2026-12-16T17:46:02.073Z"
+     "updated": "2026-12-17T01:58:47.771Z"
     },
     "sira-diarra": {
      "player_id": "sira-diarra",
@@ -41338,7 +41328,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401907172",
-     "updated": "2026-12-16T17:46:02.073Z"
+     "updated": "2026-12-17T01:58:47.771Z"
     }
    },
    "sources": [
@@ -41401,7 +41391,7 @@
      "stats": null,
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918440",
-     "updated": "2026-12-16T17:45:58.633Z"
+     "updated": "2026-12-17T01:58:35.437Z"
     },
     "astrid-mukulumpe": {
      "player_id": "astrid-mukulumpe",
@@ -41430,7 +41420,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918440",
-     "updated": "2026-12-16T17:45:58.634Z"
+     "updated": "2026-12-17T01:58:35.437Z"
     }
    },
    "sources": [
@@ -41443,8 +41433,7 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2026-12-16",
-    "searched": "2026-12-16"
+    "checked": "2026-12-16"
    }
   },
   {
@@ -41508,7 +41497,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401916160",
-     "updated": "2026-12-16T17:46:05.665Z"
+     "updated": "2026-12-17T01:58:54.824Z"
     }
    },
    "sources": [
@@ -41528,6 +41517,835 @@
     "channel": "Big 12 Conference",
     "duration_s": 530,
     "official": true
+   }
+  },
+  {
+   "id": "2026-12-16-carolina-university-at-unc-greensboro",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-17T00:00Z",
+   "time_local": "7:00 PM",
+   "neutral": false,
+   "home": {
+    "name": "UNC Greensboro",
+    "team": "UNC Greensboro",
+    "score": 94,
+    "espn_id": "2430"
+   },
+   "away": {
+    "name": "Carolina University",
+    "team": null,
+    "score": 39,
+    "espn_id": "126756"
+   },
+   "teams": [
+    "UNC Greensboro"
+   ],
+   "espn_event_id": "401929118",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401929118",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401929118"
+   },
+   "lines": {
+    "salimata-traore": {
+     "player_id": "salimata-traore",
+     "team": "UNC Greensboro",
+     "jersey": "7",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 10,
+      "pts": 5,
+      "fgm": 2,
+      "fga": 3,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 2,
+      "dreb": 4,
+      "reb": 6,
+      "ast": 2,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 2
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401929118",
+     "updated": "2026-12-17T01:58:55.667Z"
+    }
+   },
+   "sources": [
+    "espn"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   },
+   "highlights": {
+    "url": null,
+    "checked": "2026-12-16",
+    "searched": "2026-12-16"
+   }
+  },
+  {
+   "id": "2026-12-16-creighton-at-uconn",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-17T00:00Z",
+   "time_local": "7:00 PM",
+   "neutral": false,
+   "home": {
+    "name": "UConn",
+    "team": "UConn",
+    "score": 85,
+    "espn_id": "41"
+   },
+   "away": {
+    "name": "Creighton",
+    "team": null,
+    "score": 52,
+    "espn_id": "156"
+   },
+   "teams": [
+    "UConn"
+   ],
+   "espn_event_id": "401923017",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401923017",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401923017",
+    "fac": {
+     "UConn": {
+      "box": "https://uconnhuskies.com/sports/womens-basketball/stats/2026-27/creighton/boxscore/25901",
+      "pbp": "https://uconnhuskies.com/sports/womens-basketball/stats/2026-27/creighton/boxscore/25901"
+     }
+    },
+    "official_box": "https://uconnhuskies.com/sports/womens-basketball/stats/2026-27/creighton/boxscore/25901"
+   },
+   "lines": {
+    "marine-dursus": {
+     "player_id": "marine-dursus",
+     "team": "UConn",
+     "jersey": "5",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 6,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 4,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 0
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401923017",
+     "updated": "2026-12-17T01:58:42.892Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=nmIvPZgfOIE",
+    "title": "#11 UConn vs Creighton Highlights | NCAA Women's Basketball 2026",
+    "channel": "Bác Ngọt Idol",
+    "duration_s": 923,
+    "official": false,
+    "searched": "2026-12-16"
+   }
+  },
+  {
+   "id": "2026-12-16-dartmouth-at-st-johns",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-16T23:00Z",
+   "time_local": "6:00 PM",
+   "neutral": false,
+   "home": {
+    "name": "St. John's",
+    "team": null,
+    "score": 73,
+    "espn_id": "2599"
+   },
+   "away": {
+    "name": "Dartmouth",
+    "team": "Dartmouth",
+    "score": 46,
+    "espn_id": "159"
+   },
+   "teams": [
+    "Dartmouth"
+   ],
+   "espn_event_id": "401921308",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401921308",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401921308",
+    "fac": {
+     "Dartmouth": {
+      "box": "https://dartmouthsports.com/sports/womens-basketball/stats/2026-27/st-johns-university/boxscore/31807",
+      "pbp": "https://dartmouthsports.com/sports/womens-basketball/stats/2026-27/st-johns-university/boxscore/31807"
+     }
+    },
+    "official_box": "https://dartmouthsports.com/sports/womens-basketball/stats/2026-27/st-johns-university/boxscore/31807"
+   },
+   "lines": {
+    "maya-shifrin": {
+     "player_id": "maya-shifrin",
+     "team": "Dartmouth",
+     "jersey": "1",
+     "status": "dnp",
+     "starter": false,
+     "reason": "",
+     "stats": null,
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401921308",
+     "updated": "2026-12-17T01:58:57.946Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   }
+  },
+  {
+   "id": "2026-12-16-elon-at-presbyterian",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-16T23:00Z",
+   "time_local": "6:00 PM",
+   "neutral": false,
+   "home": {
+    "name": "Presbyterian",
+    "team": "Presbyterian",
+    "score": 53,
+    "espn_id": "2506"
+   },
+   "away": {
+    "name": "Elon",
+    "team": null,
+    "score": 84,
+    "espn_id": "2210"
+   },
+   "teams": [
+    "Presbyterian"
+   ],
+   "espn_event_id": "401927043",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927043",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401927043",
+    "fac": {
+     "Presbyterian": {
+      "box": "https://gobluehose.com/sports/womens-basketball/stats/2026-27/elon/boxscore/14445",
+      "pbp": "https://gobluehose.com/sports/womens-basketball/stats/2026-27/elon/boxscore/14445#play-by-play"
+     }
+    },
+    "official_box": "https://gobluehose.com/sports/womens-basketball/stats/2026-27/elon/boxscore/14445"
+   },
+   "lines": {
+    "fiona-diomande": {
+     "player_id": "fiona-diomande",
+     "team": "Presbyterian",
+     "jersey": "34",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 8,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 2,
+      "tpm": 1,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927043",
+     "updated": "2026-12-17T01:58:53.281Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   },
+   "highlights": {
+    "url": null,
+    "checked": "2026-12-16",
+    "searched": "2026-12-16"
+   }
+  },
+  {
+   "id": "2026-12-16-george-mason-at-florida-gulf-coast",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-17T00:00Z",
+   "time_local": "7 p.m.",
+   "neutral": false,
+   "home": {
+    "name": "Florida Gulf Coast",
+    "team": null,
+    "score": 76,
+    "espn_id": "526"
+   },
+   "away": {
+    "name": "George Mason",
+    "team": "George Mason",
+    "score": 87,
+    "espn_id": "2244"
+   },
+   "teams": [
+    "George Mason"
+   ],
+   "espn_event_id": "401921083",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401921083",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401921083"
+   },
+   "lines": {
+    "mary-kate-tshibuabua": {
+     "player_id": "mary-kate-tshibuabua",
+     "team": "George Mason",
+     "jersey": "19",
+     "status": "played",
+     "starter": true,
+     "reason": "",
+     "stats": {
+      "min": 20,
+      "pts": 7,
+      "fgm": 3,
+      "fga": 4,
+      "tpm": 1,
+      "tpa": 1,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 4,
+      "reb": 4,
+      "ast": 3,
+      "stl": 2,
+      "blk": 1,
+      "to": 1,
+      "pf": 1
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401921083",
+     "updated": "2026-12-17T01:58:49.217Z"
+    }
+   },
+   "sources": [
+    "espn"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   },
+   "highlights": {
+    "url": null,
+    "checked": "2026-12-16",
+    "searched": "2026-12-16"
+   }
+  },
+  {
+   "id": "2026-12-16-louisiana-monroe-at-troy",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-16T23:15Z",
+   "time_local": "5:15 p.m.",
+   "neutral": false,
+   "home": {
+    "name": "Troy",
+    "team": null,
+    "score": 64,
+    "espn_id": "2653"
+   },
+   "away": {
+    "name": "Louisiana-Monroe",
+    "team": "Louisiana-Monroe",
+    "score": 77,
+    "espn_id": "2433"
+   },
+   "teams": [
+    "Louisiana-Monroe"
+   ],
+   "espn_event_id": "401912074",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401912074",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401912074",
+    "fac": {
+     "Louisiana-Monroe": {
+      "box": "https://ulmwarhawks.com/sports/womens-basketball/stats/2026-27/troy/boxscore/16701",
+      "pbp": "https://ulmwarhawks.com/sports/womens-basketball/stats/2026-27/troy/boxscore/16701#play-by-play"
+     }
+    },
+    "official_box": "https://ulmwarhawks.com/sports/womens-basketball/stats/2026-27/troy/boxscore/16701"
+   },
+   "lines": {
+    "lea-nadolny": {
+     "player_id": "lea-nadolny",
+     "team": "Louisiana-Monroe",
+     "jersey": "1",
+     "status": "played",
+     "starter": true,
+     "reason": "",
+     "stats": {
+      "min": 28,
+      "pts": 11,
+      "fgm": 4,
+      "fga": 7,
+      "tpm": 2,
+      "tpa": 4,
+      "ftm": 1,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 2,
+      "reb": 3,
+      "ast": 1,
+      "stl": 6,
+      "blk": 0,
+      "to": 1,
+      "pf": 1
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401912074",
+     "updated": "2026-12-17T01:59:00.539Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   },
+   "highlights": {
+    "url": null,
+    "checked": "2026-12-16",
+    "searched": "2026-12-16"
+   }
+  },
+  {
+   "id": "2026-12-16-miami-ohio-at-ohio-state",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-16T23:30Z",
+   "time_local": "6:30 p.m.",
+   "neutral": false,
+   "home": {
+    "name": "Ohio State",
+    "team": null,
+    "score": 79,
+    "espn_id": "194"
+   },
+   "away": {
+    "name": "Miami (Ohio)",
+    "team": "Miami (Ohio)",
+    "score": 68,
+    "espn_id": "193"
+   },
+   "teams": [
+    "Miami (Ohio)"
+   ],
+   "espn_event_id": "401927085",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927085",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401927085",
+    "fac": {
+     "Miami (Ohio)": {
+      "box": "https://miamiredhawks.com/sports/womens-basketball/stats/2026-27/ohio-state/boxscore/21016",
+      "pbp": "https://miamiredhawks.com/sports/womens-basketball/stats/2026-27/ohio-state/boxscore/21016"
+     }
+    },
+    "official_box": "https://miamiredhawks.com/sports/womens-basketball/stats/2026-27/ohio-state/boxscore/21016"
+   },
+   "lines": {
+    "jade-ondineme": {
+     "player_id": "jade-ondineme",
+     "team": "Miami (Ohio)",
+     "jersey": "45",
+     "status": "dnp",
+     "starter": false,
+     "reason": "",
+     "stats": null,
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401927085",
+     "updated": "2026-12-17T01:58:41.173Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   }
+  },
+  {
+   "id": "2026-12-16-north-florida-at-texas-tech",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-16T17:30Z",
+   "time_local": "11:30 a.m.",
+   "neutral": false,
+   "home": {
+    "name": "Texas Tech",
+    "team": "Texas Tech",
+    "score": 87,
+    "espn_id": "2641"
+   },
+   "away": {
+    "name": "North Florida",
+    "team": null,
+    "score": 62,
+    "espn_id": "2454"
+   },
+   "teams": [
+    "Texas Tech"
+   ],
+   "espn_event_id": "401918946",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918946",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401918946",
+    "fac": {
+     "Texas Tech": {
+      "box": "https://texastech.com/sports/womens-basketball/stats/2026-27/university-of-north-florida/boxscore/21927",
+      "pbp": "https://texastech.com/sports/womens-basketball/stats/2026-27/university-of-north-florida/boxscore/21927"
+     }
+    },
+    "official_box": "https://texastech.com/sports/womens-basketball/stats/2026-27/university-of-north-florida/boxscore/21927"
+   },
+   "lines": {
+    "tahys-da-silva": {
+     "player_id": "tahys-da-silva",
+     "team": "Texas Tech",
+     "jersey": "25",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 24,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 5,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 2,
+      "stl": 2,
+      "blk": 0,
+      "to": 2,
+      "pf": 1
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918946",
+     "updated": "2026-12-17T01:58:45.454Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=jjaRjYn1hTI",
+    "title": "North Florida vs. Texas Tech Highlights | 2026-27 Monster Energy Big 12 Women's Basketball",
+    "channel": "Big 12 Conference",
+    "duration_s": 290,
+    "official": true
+   }
+  },
+  {
+   "id": "2026-12-16-northwestern-at-loyola-chicago",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-16T17:00Z",
+   "time_local": "11 a.m.",
+   "neutral": false,
+   "home": {
+    "name": "Loyola Chicago",
+    "team": "Loyola Chicago",
+    "score": 48,
+    "espn_id": "2350"
+   },
+   "away": {
+    "name": "Northwestern",
+    "team": null,
+    "score": 61,
+    "espn_id": "77"
+   },
+   "teams": [
+    "Loyola Chicago"
+   ],
+   "espn_event_id": "401911763",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401911763",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401911763",
+    "fac": {
+     "Loyola Chicago": {
+      "box": "https://loyolaramblers.com/sports/womens-basketball/stats/2026-27/northwestern/boxscore/7304",
+      "pbp": "https://loyolaramblers.com/sports/womens-basketball/stats/2026-27/northwestern/boxscore/7304#play-by-play"
+     }
+    },
+    "official_box": "https://loyolaramblers.com/sports/womens-basketball/stats/2026-27/northwestern/boxscore/7304"
+   },
+   "lines": {
+    "angela-le-faou": {
+     "player_id": "angela-le-faou",
+     "team": "Loyola Chicago",
+     "jersey": "10",
+     "status": "played",
+     "starter": true,
+     "reason": "",
+     "stats": {
+      "min": 18,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 4,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 2,
+      "oreb": 1,
+      "dreb": 1,
+      "reb": 2,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 2
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401911763",
+     "updated": "2026-12-17T01:58:51.172Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   },
+   "highlights": {
+    "url": null,
+    "checked": "2026-12-16",
+    "searched": "2026-12-16"
+   }
+  },
+  {
+   "id": "2026-12-16-syracuse-at-le-moyne",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-16T23:00Z",
+   "time_local": "6 PM",
+   "neutral": false,
+   "home": {
+    "name": "Le Moyne",
+    "team": null,
+    "score": 46,
+    "espn_id": "2330"
+   },
+   "away": {
+    "name": "Syracuse",
+    "team": "Syracuse",
+    "score": 69,
+    "espn_id": "183"
+   },
+   "teams": [
+    "Syracuse"
+   ],
+   "espn_event_id": "401919919",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401919919",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401919919",
+    "fac": {
+     "Syracuse": {
+      "box": "https://cuse.com/sports/womens-basketball/stats/2026-27/le-moyne/boxscore/18987",
+      "pbp": "https://cuse.com/sports/womens-basketball/stats/2026-27/le-moyne/boxscore/18987"
+     }
+    },
+    "official_box": "https://cuse.com/sports/womens-basketball/stats/2026-27/le-moyne/boxscore/18987"
+   },
+   "lines": {
+    "celaine-ricco": {
+     "player_id": "celaine-ricco",
+     "team": "Syracuse",
+     "jersey": "9",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 11,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 2,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 1,
+      "pf": 0
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401919919",
+     "updated": "2026-12-17T01:58:47.764Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=xLoISu50YC8",
+    "title": "Syracuse vs. Le Moyne Game Highlights | 2026-27 ACC Women's Basketball",
+    "channel": "ACC Digital Network",
+    "duration_s": 187,
+    "official": true
+   }
+  },
+  {
+   "id": "2026-12-16-ualbany-at-south-carolina",
+   "date_et": "2026-12-16",
+   "tipoff_utc": "2026-12-17T00:00Z",
+   "time_local": "",
+   "neutral": false,
+   "home": {
+    "name": "South Carolina",
+    "team": "South Carolina",
+    "score": 111,
+    "espn_id": "2579"
+   },
+   "away": {
+    "name": "UAlbany",
+    "team": null,
+    "score": 50,
+    "espn_id": "399"
+   },
+   "teams": [
+    "South Carolina"
+   ],
+   "espn_event_id": "401913808",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913808",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401913808"
+   },
+   "lines": {
+    "alicia-tournebize": {
+     "player_id": "alicia-tournebize",
+     "team": "South Carolina",
+     "jersey": "31",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 17,
+      "pts": 10,
+      "fgm": 3,
+      "fga": 5,
+      "tpm": 1,
+      "tpa": 1,
+      "ftm": 3,
+      "fta": 3,
+      "oreb": 2,
+      "dreb": 6,
+      "reb": 8,
+      "ast": 1,
+      "stl": 0,
+      "blk": 4,
+      "to": 1,
+      "pf": 2
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913808",
+     "updated": "2026-12-17T01:58:38.387Z"
+    },
+    "justine-loubens": {
+     "player_id": "justine-loubens",
+     "team": "South Carolina",
+     "jersey": "32",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 10,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 3,
+      "tpm": 0,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 1,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 1
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401913808",
+     "updated": "2026-12-17T01:58:38.387Z"
+    }
+   },
+   "sources": [
+    "espn"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-16"
+   },
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=cuwmJhfd6lY",
+    "title": "UAlbany vs South Carolina Game Highlights | DEC 16, 2026 | NCAA Women's College Basketball 2026",
+    "channel": "Ch Junaid aseel pegions ",
+    "duration_s": 825,
+    "official": false,
+    "searched": "2026-12-16"
    }
   }
  ]
