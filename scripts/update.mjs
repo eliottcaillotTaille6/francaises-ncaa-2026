@@ -396,6 +396,8 @@ const upcoming = new Map();
     for (const e of calendars[team]?.espn ?? []) {
       const t = Date.parse(e.tipoff_utc);
       if (onMain.has(String(e.espn_event_id)) || !(t > now - 3 * 86400e3 && t < now + 3 * 86400e3)) continue;
+      // match reporté, annulé ou suspendu (statut ESPN) : il ne se jouera pas à cette date
+      if (/POSTPONED|CANCELED|CANCELLED|SUSPENDED|FORFEIT/.test(e.status ?? '')) continue;
       const oppTracked = trackedTeamFor(e.opp.name, e.opp.espn_id);
       const g = upcoming.get(e.espn_event_id) ?? {
         espn_event_id: e.espn_event_id,
