@@ -1,132 +1,6 @@
 {
- "updated": "2026-12-17T01:59:21.013Z",
+ "updated": "2026-12-17T07:10:53.454Z",
  "games": [
-  {
-   "espn_event_id": "401918862",
-   "tipoff_utc": "2026-12-17T00:30Z",
-   "neutral": false,
-   "home": {
-    "name": "Mississippi State",
-    "team": "Mississippi State",
-    "espn_id": "344"
-   },
-   "away": {
-    "name": "Samford",
-    "team": null,
-    "espn_id": "2535"
-   },
-   "tv": [
-    "SECN+"
-   ],
-   "teams": [
-    "Mississippi State"
-   ],
-   "players": [
-    {
-     "id": "melissa-guillet",
-     "name": "Melissa Guillet",
-     "team": "Mississippi State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918862"
-  },
-  {
-   "espn_event_id": "401923336",
-   "tipoff_utc": "2026-12-17T00:30Z",
-   "neutral": false,
-   "home": {
-    "name": "Missouri State",
-    "team": null,
-    "espn_id": "2623"
-   },
-   "away": {
-    "name": "UT Arlington",
-    "team": "UT Arlington",
-    "espn_id": "250"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "UT Arlington"
-   ],
-   "players": [
-    {
-     "id": "morane-dossou",
-     "name": "Morane Dossou",
-     "team": "UT Arlington"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401923336"
-  },
-  {
-   "espn_event_id": "401903565",
-   "tipoff_utc": "2026-12-17T02:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Washington State",
-    "team": "Washington State",
-    "espn_id": "265"
-   },
-   "away": {
-    "name": "UNLV",
-    "team": null,
-    "espn_id": "2439"
-   },
-   "tv": [
-    "YouTube"
-   ],
-   "teams": [
-    "Washington State"
-   ],
-   "players": [
-    {
-     "id": "charlotte-abraham",
-     "name": "Charlotte Abraham",
-     "team": "Washington State"
-    },
-    {
-     "id": "tahara-magassa",
-     "name": "Tahara Magassa",
-     "team": "Washington State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401903565"
-  },
-  {
-   "espn_event_id": "401913732",
-   "tipoff_utc": "2026-12-17T02:30Z",
-   "neutral": true,
-   "home": {
-    "name": "USC",
-    "team": null,
-    "espn_id": "30"
-   },
-   "away": {
-    "name": "Miami",
-    "team": "Miami",
-    "espn_id": "2390"
-   },
-   "tv": [
-    "ION"
-   ],
-   "teams": [
-    "Miami"
-   ],
-   "players": [
-    {
-     "id": "dayana-mendes",
-     "name": "Dayana Mendes",
-     "team": "Miami"
-    },
-    {
-     "id": "jess-mine-zodia",
-     "name": "Jess-Mine Zodia",
-     "team": "Miami"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913732"
-  },
   {
    "espn_event_id": "401940406",
    "tipoff_utc": "2026-12-17T23:00Z",
@@ -1145,6 +1019,33 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401915936"
+  },
+  {
+   "espn_event_id": "401928315",
+   "tipoff_utc": "2026-12-20T03:00Z",
+   "neutral": true,
+   "home": {
+    "name": "Ball State",
+    "team": "Ball State",
+    "espn_id": "2050"
+   },
+   "away": {
+    "name": "Oregon State",
+    "team": null,
+    "espn_id": "204"
+   },
+   "tv": [],
+   "teams": [
+    "Ball State"
+   ],
+   "players": [
+    {
+     "id": "aniss-tagayi",
+     "name": "Aniss Tagayi",
+     "team": "Ball State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401928315"
   }
  ]
 }
