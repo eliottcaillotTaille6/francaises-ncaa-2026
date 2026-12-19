@@ -2020,6 +2020,12 @@
    },
    "current": [
     {
+     "id": "401917760",
+     "utc": "2026-12-19T05:30:00.000+00:00",
+     "opp": "vs San Francisco Dons",
+     "pts": 8
+    },
+    {
      "id": "401929144",
      "utc": "2026-12-09T16:00:00.000+00:00",
      "opp": "vs IU Indianapolis Jaguars",
@@ -2080,7 +2086,7 @@
      "pts": 5
     }
    ],
-   "read": "2026-12-12"
+   "read": "2026-12-19"
   },
   "mary-kate-tshibuabua": {
    "espn": "5240391",
