@@ -1,7 +1,7 @@
 // Source 2 : sites WMT Digital (API « website-api » + stats WMT v1 en XML ou v2 sur wmt.games).
 import { fetchJSON, fetchText } from '../lib/http.mjs';
 import { extractNuxtData } from '../lib/nuxt.mjs';
-import { etDate } from '../lib/time.mjs';
+import { gameDate } from '../lib/time.mjs';
 import { makeLine, pair } from '../lib/statline.mjs';
 
 const cleanOpp = (s) => String(s ?? '').replace(/^#\d+\s+/, '').replace(/\s*\(Exhibition\)\s*$/i, '').trim();
@@ -17,7 +17,7 @@ export async function schedule(src) {
     const res = hi === null ? null : { team_score: won ? hi : lo, opponent_score: won ? lo : hi };
     return {
       fac_game_id: String(e.id),
-      date_local: e.datetime ? etDate(e.datetime) : null,
+      date_local: e.datetime ? gameDate(e.datetime) : null,
       tipoff_utc: e.datetime ?? null,
       time_local: '',
       home_away: e.venue_type === 'neutral' ? 'N' : e.venue_type === 'away' ? 'A' : 'H',

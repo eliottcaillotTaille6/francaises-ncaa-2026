@@ -4,6 +4,16 @@ const etFmt = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', y
 
 export const etDate = (d) => etFmt.format(new Date(d));
 
+// Date d'un match à partir de son heure de début : la soirée US à laquelle il appartient. Un match qui commence
+// avant 6 h du matin à New York (fin de soirée à Hawaï, en Alaska ou sur la côte Ouest) compte pour la veille :
+// sinon il ouvrirait à lui seul une nouvelle journée (19/12/2026 : Ball State–San Francisco à Maui, 0 h 30 à New
+// York, seul sur la page d'accueil, les sept matchs de la soirée relégués au 18).
+const EVENING_SHIFT_MS = 6 * 3600 * 1000;
+export function gameDate(d) {
+  if (/^\d{4}-\d{2}-\d{2}$/.test(String(d))) return String(d); // date seule : déjà la bonne journée
+  return etDate(new Date(d).getTime() - EVENING_SHIFT_MS);
+}
+
 export function todayET() {
   return etDate(Date.now());
 }

@@ -43925,97 +43925,8 @@
    }
   },
   {
-   "id": "2026-12-18-tarleton-state-at-dallas-christian",
+   "id": "2026-12-18-san-francisco-at-ball-state",
    "date_et": "2026-12-18",
-   "tipoff_utc": "2026-12-18T18:00Z",
-   "time_local": "12 PM",
-   "neutral": false,
-   "home": {
-    "name": "Dallas Christian",
-    "team": null,
-    "score": 38,
-    "espn_id": "2937"
-   },
-   "away": {
-    "name": "Tarleton State",
-    "team": "Tarleton State",
-    "score": 107,
-    "espn_id": "2627"
-   },
-   "teams": [
-    "Tarleton State"
-   ],
-   "espn_event_id": "401918441",
-   "links": {
-    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918441",
-    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401918441",
-    "fac": {
-     "Tarleton State": {
-      "box": "https://tarletonsports.com/sports/womens-basketball/stats/2026-27/dallas-christian/boxscore/7666",
-      "pbp": "https://tarletonsports.com/sports/womens-basketball/stats/2026-27/dallas-christian/boxscore/7666#play-by-play"
-     }
-    },
-    "official_box": "https://tarletonsports.com/sports/womens-basketball/stats/2026-27/dallas-christian/boxscore/7666"
-   },
-   "lines": {
-    "rose-boisnel": {
-     "player_id": "rose-boisnel",
-     "team": "Tarleton State",
-     "jersey": "6",
-     "status": "dnp",
-     "starter": false,
-     "reason": "",
-     "stats": null,
-     "source": "espn",
-     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918441",
-     "updated": "2026-12-19T10:33:21.770Z"
-    },
-    "astrid-mukulumpe": {
-     "player_id": "astrid-mukulumpe",
-     "team": "Tarleton State",
-     "jersey": "16",
-     "status": "played",
-     "starter": false,
-     "reason": "",
-     "stats": {
-      "min": 8,
-      "pts": 6,
-      "fgm": 3,
-      "fga": 5,
-      "tpm": 0,
-      "tpa": 0,
-      "ftm": 0,
-      "fta": 0,
-      "oreb": 0,
-      "dreb": 0,
-      "reb": 0,
-      "ast": 0,
-      "stl": 1,
-      "blk": 0,
-      "to": 0,
-      "pf": 0
-     },
-     "source": "espn",
-     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918441",
-     "updated": "2026-12-19T10:33:21.771Z"
-    }
-   },
-   "sources": [
-    "espn",
-    "fac"
-   ],
-   "youtube": {
-    "url": null,
-    "checked": "2026-12-19"
-   },
-   "highlights": {
-    "url": null,
-    "checked": "2026-12-19"
-   }
-  },
-  {
-   "id": "2026-12-19-san-francisco-at-ball-state",
-   "date_et": "2026-12-19",
    "tipoff_utc": "2026-12-19T05:30Z",
    "time_local": "12:30 AM ET",
    "neutral": true,
@@ -44106,6 +44017,95 @@
     "url": null,
     "checked": "2026-12-19",
     "searched": "2026-12-19"
+   }
+  },
+  {
+   "id": "2026-12-18-tarleton-state-at-dallas-christian",
+   "date_et": "2026-12-18",
+   "tipoff_utc": "2026-12-18T18:00Z",
+   "time_local": "12 PM",
+   "neutral": false,
+   "home": {
+    "name": "Dallas Christian",
+    "team": null,
+    "score": 38,
+    "espn_id": "2937"
+   },
+   "away": {
+    "name": "Tarleton State",
+    "team": "Tarleton State",
+    "score": 107,
+    "espn_id": "2627"
+   },
+   "teams": [
+    "Tarleton State"
+   ],
+   "espn_event_id": "401918441",
+   "links": {
+    "espn_box": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918441",
+    "espn_pbp": "https://www.espn.com/womens-college-basketball/playbyplay/_/gameId/401918441",
+    "fac": {
+     "Tarleton State": {
+      "box": "https://tarletonsports.com/sports/womens-basketball/stats/2026-27/dallas-christian/boxscore/7666",
+      "pbp": "https://tarletonsports.com/sports/womens-basketball/stats/2026-27/dallas-christian/boxscore/7666#play-by-play"
+     }
+    },
+    "official_box": "https://tarletonsports.com/sports/womens-basketball/stats/2026-27/dallas-christian/boxscore/7666"
+   },
+   "lines": {
+    "rose-boisnel": {
+     "player_id": "rose-boisnel",
+     "team": "Tarleton State",
+     "jersey": "6",
+     "status": "dnp",
+     "starter": false,
+     "reason": "",
+     "stats": null,
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918441",
+     "updated": "2026-12-19T10:33:21.770Z"
+    },
+    "astrid-mukulumpe": {
+     "player_id": "astrid-mukulumpe",
+     "team": "Tarleton State",
+     "jersey": "16",
+     "status": "played",
+     "starter": false,
+     "reason": "",
+     "stats": {
+      "min": 8,
+      "pts": 6,
+      "fgm": 3,
+      "fga": 5,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 0,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 0
+     },
+     "source": "espn",
+     "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401918441",
+     "updated": "2026-12-19T10:33:21.771Z"
+    }
+   },
+   "sources": [
+    "espn",
+    "fac"
+   ],
+   "youtube": {
+    "url": null,
+    "checked": "2026-12-19"
+   },
+   "highlights": {
+    "url": null,
+    "checked": "2026-12-19"
    }
   }
  ]

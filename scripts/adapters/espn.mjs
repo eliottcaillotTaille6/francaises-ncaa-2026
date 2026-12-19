@@ -1,6 +1,6 @@
 // Source 1 : API publique (non officielle) d'ESPN.
 import { fetchJSON } from '../lib/http.mjs';
-import { etDate } from '../lib/time.mjs';
+import { gameDate } from '../lib/time.mjs';
 import { makeLine } from '../lib/statline.mjs';
 
 const BASE = 'https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball';
@@ -27,7 +27,7 @@ export async function teamSchedule(teamId) {
       if (!us || !them) continue;
       games.push({
         espn_event_id: e.id,
-        date_et: etDate(e.date),
+        date_et: gameDate(e.date),
         tipoff_utc: e.date,
         neutral: !!c.neutralSite,
         home_away: c.neutralSite ? 'N' : us.homeAway === 'home' ? 'H' : 'A',
