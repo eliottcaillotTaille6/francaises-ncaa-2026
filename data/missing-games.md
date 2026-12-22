@@ -5,8 +5,6 @@ Mis à jour le 2026-12-22. Référence : calendrier officiel de chaque fac (ou c
 - 27 novembre 2026 — **FIU** vs NIU vs Manhattan : date passée mais aucun résultat publié sur le calendrier. [Calendrier](https://fiusports.com/sports/womens-basketball/schedule/2026-27)
 - 29 novembre 2026 — **FIU** vs NIU vs North Dakota : date passée mais aucun résultat publié sur le calendrier. [Calendrier](https://fiusports.com/sports/womens-basketball/schedule/2026-27)
 - 15 décembre 2026 — **La Salle** vs Maryland Eastern Shore : date passée mais aucun résultat publié sur le calendrier. [Calendrier](https://goexplorers.com/sports/womens-basketball/schedule/2026-27)
-- 18 décembre 2026 — **FIU** vs Hampton vs NC Central : date passée mais aucun résultat publié sur le calendrier. [Calendrier](https://fiusports.com/sports/womens-basketball/schedule/2026-27)
-- 19 décembre 2026 — **FIU** vs Hampton vs Morgan State : date passée mais aucun résultat publié sur le calendrier. [Calendrier](https://fiusports.com/sports/womens-basketball/schedule/2026-27)
 
 ## Sources en échec ou désactivées
 
