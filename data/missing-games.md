@@ -8,4 +8,5 @@ Mis à jour le 2026-12-23. Référence : calendrier officiel de chaque fac (ou c
 
 ## Sources en échec ou désactivées
 
+- Calendrier site fac Tarleton State (https://tarletonsports.com/sports/womens-basketball/schedule/2026-27) : The operation was aborted due to timeout
 - Site fac South Carolina désactivé (blocked) : gamecocksonline.com renvoie 403 (protection anti-bot) : non contourné. Calendrier de référence = API ESPN.
