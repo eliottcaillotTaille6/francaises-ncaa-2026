@@ -1,4 +1,218 @@
 {
- "updated": "2026-12-25T14:30:17.906Z",
- "games": []
+ "updated": "2026-12-26T07:09:29.898Z",
+ "games": [
+  {
+   "espn_event_id": "401918562",
+   "tipoff_utc": "2026-12-28T21:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Mississippi State",
+    "team": "Mississippi State",
+    "espn_id": "344"
+   },
+   "away": {
+    "name": "Jackson State",
+    "team": null,
+    "espn_id": "2296"
+   },
+   "tv": [
+    "SECN+"
+   ],
+   "teams": [
+    "Mississippi State"
+   ],
+   "players": [
+    {
+     "id": "melissa-guillet",
+     "name": "Melissa Guillet",
+     "team": "Mississippi State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918562"
+  },
+  {
+   "espn_event_id": "401921398",
+   "tipoff_utc": "2026-12-28T22:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Dartmouth",
+    "team": "Dartmouth",
+    "espn_id": "159"
+   },
+   "away": {
+    "name": "Vermont",
+    "team": null,
+    "espn_id": "261"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Dartmouth"
+   ],
+   "players": [
+    {
+     "id": "maya-shifrin",
+     "name": "Maya Shifrin",
+     "team": "Dartmouth"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401921398"
+  },
+  {
+   "espn_event_id": "401911502",
+   "tipoff_utc": "2026-12-28T23:00Z",
+   "neutral": false,
+   "home": {
+    "name": "South Carolina",
+    "team": "South Carolina",
+    "espn_id": "2579"
+   },
+   "away": {
+    "name": "Gardner-Webb",
+    "team": null,
+    "espn_id": "2241"
+   },
+   "tv": [
+    "SECN+"
+   ],
+   "teams": [
+    "South Carolina"
+   ],
+   "players": [
+    {
+     "id": "alicia-tournebize",
+     "name": "Alicia Tournebize",
+     "team": "South Carolina"
+    },
+    {
+     "id": "justine-loubens",
+     "name": "Justine Loubens",
+     "team": "South Carolina"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401911502"
+  },
+  {
+   "espn_event_id": "401918268",
+   "tipoff_utc": "2026-12-28T23:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Duke",
+    "team": null,
+    "espn_id": "150"
+   },
+   "away": {
+    "name": "Syracuse",
+    "team": "Syracuse",
+    "espn_id": "183"
+   },
+   "tv": [
+    "ACC Network"
+   ],
+   "teams": [
+    "Syracuse"
+   ],
+   "players": [
+    {
+     "id": "celaine-ricco",
+     "name": "Célaine Ricco",
+     "team": "Syracuse"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918268"
+  },
+  {
+   "espn_event_id": "401913734",
+   "tipoff_utc": "2026-12-29T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "Miami",
+    "team": "Miami",
+    "espn_id": "2390"
+   },
+   "away": {
+    "name": "Bethune-Cookman",
+    "team": null,
+    "espn_id": "2065"
+   },
+   "tv": [
+    "ACCNX"
+   ],
+   "teams": [
+    "Miami"
+   ],
+   "players": [
+    {
+     "id": "dayana-mendes",
+     "name": "Dayana Mendes",
+     "team": "Miami"
+    },
+    {
+     "id": "jess-mine-zodia",
+     "name": "Jess-Mine Zodia",
+     "team": "Miami"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913734"
+  },
+  {
+   "espn_event_id": "401913910",
+   "tipoff_utc": "2026-12-29T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "West Florida",
+    "team": null,
+    "espn_id": "2697"
+   },
+   "away": {
+    "name": "UT Arlington",
+    "team": "UT Arlington",
+    "espn_id": "250"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "UT Arlington"
+   ],
+   "players": [
+    {
+     "id": "morane-dossou",
+     "name": "Morane Dossou",
+     "team": "UT Arlington"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401913910"
+  },
+  {
+   "espn_event_id": "401918654",
+   "tipoff_utc": "2026-12-29T00:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Arkansas",
+    "team": null,
+    "espn_id": "8"
+   },
+   "away": {
+    "name": "Louisiana-Monroe",
+    "team": "Louisiana-Monroe",
+    "espn_id": "2433"
+   },
+   "tv": [
+    "SECN+"
+   ],
+   "teams": [
+    "Louisiana-Monroe"
+   ],
+   "players": [
+    {
+     "id": "lea-nadolny",
+     "name": "Lea Nadolny",
+     "team": "Louisiana-Monroe"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401918654"
+  }
+ ]
 }
