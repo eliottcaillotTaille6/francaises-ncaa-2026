@@ -9,4 +9,3 @@ Mis à jour le 2026-12-29. Référence : calendrier officiel de chaque fac (ou c
 ## Sources en échec ou désactivées
 
 - Site fac South Carolina désactivé (blocked) : gamecocksonline.com renvoie 403 (protection anti-bot) : non contourné. Calendrier de référence = API ESPN.
-- Records maya-shifrin : 500 https://site.web.api.espn.com/apis/common/v3/sports/basketball/womens-college-basketball/athletes/5460923/gamelog?season=2027
