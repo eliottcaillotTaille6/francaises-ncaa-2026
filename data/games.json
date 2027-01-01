@@ -50525,8 +50525,12 @@
     "espn"
    ],
    "youtube": {
-    "url": null,
-    "checked": "2027-01-01"
+    "url": "https://www.youtube.com/watch?v=JjsoFSPaLLw",
+    "title": "Alabama vs South Carolina FULL GAME | Dec 31,2026 | NCAA Women's College Basketball 2026",
+    "kind": "full",
+    "duration_s": 3776,
+    "channel": "Phùng Tây Bắc",
+    "found": "recherche"
    },
    "highlights": {
     "url": "https://www.youtube.com/watch?v=OM9rxveGmYQ",

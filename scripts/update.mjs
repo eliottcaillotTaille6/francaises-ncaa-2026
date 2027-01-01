@@ -11,6 +11,7 @@ import * as sidearm from './adapters/sidearm.mjs';
 import * as wmt from './adapters/wmt.mjs';
 import * as youtube from './adapters/youtube.mjs';
 import * as highlights from './adapters/highlights.mjs';
+import * as fullgame from './adapters/fullgame.mjs';
 import * as ytapi from './lib/ytapi.mjs';
 import { fetchJSON } from './lib/http.mjs';
 import { addRecords } from './lib/records.mjs';
@@ -343,7 +344,7 @@ if (channels.length) {
       }
     }
     if (hit) { g.youtube = hit; ytFound++; }
-    else if (!failed) g.youtube = { url: null, checked: today };   // « vérifié » seulement si toutes les chaînes ont répondu
+    else if (!failed) g.youtube = { url: null, checked: today, ...(g.youtube?.searched ? { searched: g.youtube.searched } : {}) };   // « vérifié » seulement si toutes les chaînes ont répondu
   }
 }
 
@@ -379,6 +380,32 @@ let hlFound = 0;
     } catch (e) {
       if (!e.status || e.status === 403 || e.status === 429 || e.status >= 500) { ytFailed(e); continue; }
       errors.push(`Recherche du résumé YouTube (${g.id}) : ${e.message}`);
+    }
+  }
+
+  // ---------- match complet ailleurs que sur les chaînes de référence ----------
+  // Walter Gaming n'a plus rien publié après les matchs du 23/12/2026. Chaînes des conférences (ACC : « Full Game
+  // Replay »), puis recherche sur tout YouTube : une fois par match et par jour, matchs des 3 derniers jours, 25 au
+  // plus par passage (100 unités chacune, quota de 10 000 par jour). Les matchs les plus récents d'abord.
+  let searches = 0;
+  const recent = [...games.values()].filter((g) => g.date_et >= addDays(today, -5)
+    && Object.values(g.lines ?? {}).some((l) => l.status === 'played')).sort((a, b) => b.date_et.localeCompare(a.date_et));
+  for (const g of recent) {
+    if (ytDown()) break;
+    try {
+      // copie retirée de YouTube depuis : on l'oublie, et on en cherche une autre
+      if (g.youtube?.found === 'recherche' && ytapi.hasApi() && !(await fullgame.stillOnline(g.youtube.url))) g.youtube = { url: null, checked: today };
+      if (g.youtube?.url && g.youtube.kind === 'full') continue;
+      const allowSearch = g.date_et >= addDays(today, -3) && g.youtube?.searched !== today && searches < 25;
+      const { hit, searched } = await fullgame.findFullGame(g, { home: searchName(g.home), away: searchName(g.away) },
+        { home: extraOf(g.home), away: extraOf(g.away) }, today, { channels: siteConfig.highlight_channels, allowSearch });
+      if (searched) searches++;
+      if (hit) { g.youtube = hit; ytFound++; }
+      else if (searched) g.youtube = { ...(g.youtube ?? { url: null, checked: today }), searched: today };
+      ytFails = 0;
+    } catch (e) {
+      if (!e.status || e.status === 403 || e.status === 429 || e.status >= 500) { ytFailed(e); continue; }
+      errors.push(`Recherche du match complet YouTube (${g.id}) : ${e.message}`);
     }
   }
 }

@@ -32,7 +32,7 @@ const isoSeconds = (d) => {
 };
 
 /** Titre, chaîne, date de mise en ligne et durée de vidéos (50 au plus par appel). */
-async function details(ids) {
+export async function details(ids) {
   const out = [];
   for (let i = 0; i < ids.length; i += 50) {
     const j = await call('/videos', { part: 'snippet,contentDetails,liveStreamingDetails', id: ids.slice(i, i + 50).join(','), maxResults: 50 }, 1);

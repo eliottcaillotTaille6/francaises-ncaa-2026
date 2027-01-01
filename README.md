@@ -171,7 +171,8 @@ Tant que `update_workflow_url` est vide, le bouton recharge seulement les derni�
 En mode éditeur (`?admin`), chaque ligne de joueuse a un bouton **Clipper** quand le match a un play-by-play ESPN
 et une vidéo sûre :
 
-- **Clipper** : le match complet (chaîne Walter Gaming, titre « Full Game », au moins 45 min) ;
+- **Clipper** : le match complet (« Full Game », au moins 45 min) : chaîne Walter Gaming ou Pac-12, sinon chaînes des
+  conférences (« Full Game Replay » d'ACC Digital Network), sinon recherche sur tout YouTube ;
 - **Clipper (résumé)** : à défaut, le résumé du match (« Highlights », « Extended Highlights », « Condensed Game »).
   Seuls les paniers montrés dans le résumé seront retrouvés.
 
@@ -181,6 +182,12 @@ Le bouton ne fonctionne que sur le Mac où tourne l'outil.
 
 **Match complet** : le pipeline classe chaque vidéo de la chaîne de référence (`youtube.kind` dans `games.json`) :
 `full` (titre « Full Game » ou « match complet », au moins 45 min), `highlights` ou `other`.
+
+**Match complet hors chaînes de référence** (`scripts/adapters/fullgame.mjs`, depuis le 01/01/2027, Walter Gaming ne
+publiant plus rien depuis le 23/12/2026) : « Full Game » et match féminin annoncés dans le titre, les deux équipes
+reconnues exactement, 45 min à 2 h 45, mise en ligne dans les 5 jours, et date du match dans le titre pour une chaîne
+inconnue. Une recherche par match et par jour, matchs des 3 derniers jours, 25 au plus par passage. Une copie retirée
+de YouTube est oubliée (`youtube.found` = `recherche`) et le résumé reprend sa place.
 
 **Résumés** (`highlights` dans `games.json`, `scripts/adapters/highlights.mjs`) : pour chaque match où une Française
 a joué, recherche YouTube « équipe vs équipe women's basketball highlights » pendant 5 jours. Une vidéo n'est
