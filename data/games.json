@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T10:02:31.880Z",
+ "updated": "2027-01-02T14:15:26.899Z",
  "season": "2026-27",
  "games": [
   {
@@ -48917,7 +48917,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -48994,7 +48995,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -49075,7 +49077,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -49516,7 +49519,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -49597,7 +49601,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -49757,7 +49762,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -50056,7 +50062,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -50216,7 +50223,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -50296,7 +50304,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -50724,7 +50733,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -51494,7 +51504,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -51805,7 +51816,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   },
   {
@@ -51925,7 +51937,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401922066",
-     "updated": "2027-01-02T10:02:22.369Z"
+     "updated": "2027-01-02T14:15:05.224Z"
     },
     "kathy-emma-otto": {
      "player_id": "kathy-emma-otto",
@@ -51954,7 +51966,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401922066",
-     "updated": "2027-01-02T10:02:22.369Z"
+     "updated": "2027-01-02T14:15:05.224Z"
     }
    },
    "sources": [
@@ -52038,7 +52050,7 @@
      },
      "source": "espn",
      "source_url": "https://www.espn.com/womens-college-basketball/boxscore/_/gameId/401915331",
-     "updated": "2027-01-02T10:02:22.397Z"
+     "updated": "2027-01-02T14:15:05.243Z"
     }
    },
    "sources": [
@@ -52052,7 +52064,8 @@
    },
    "highlights": {
     "url": null,
-    "checked": "2027-01-02"
+    "checked": "2027-01-02",
+    "searched": "2027-01-02"
    }
   }
  ]
