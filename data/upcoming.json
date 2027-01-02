@@ -1,69 +1,6 @@
 {
- "updated": "2027-01-01T15:33:09.304Z",
+ "updated": "2027-01-02T06:03:03.756Z",
  "games": [
-  {
-   "espn_event_id": "401915331",
-   "tipoff_utc": "2027-01-01T18:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Princeton",
-    "team": "Princeton",
-    "espn_id": "163"
-   },
-   "away": {
-    "name": "Oregon State",
-    "team": null,
-    "espn_id": "204"
-   },
-   "tv": [
-    "ESPN+"
-   ],
-   "teams": [
-    "Princeton"
-   ],
-   "players": [
-    {
-     "id": "sarah-aldeguer",
-     "name": "Sarah Aldeguer",
-     "team": "Princeton"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401915331"
-  },
-  {
-   "espn_event_id": "401922066",
-   "tipoff_utc": "2027-01-01T19:00Z",
-   "neutral": false,
-   "home": {
-    "name": "Michigan State",
-    "team": "Michigan State",
-    "espn_id": "127"
-   },
-   "away": {
-    "name": "Iowa",
-    "team": null,
-    "espn_id": "2294"
-   },
-   "tv": [
-    "BTN"
-   ],
-   "teams": [
-    "Michigan State"
-   ],
-   "players": [
-    {
-     "id": "emma-broliron",
-     "name": "Emma Broliron",
-     "team": "Michigan State"
-    },
-    {
-     "id": "kathy-emma-otto",
-     "name": "Kathy-Emma Otto",
-     "team": "Michigan State"
-    }
-   ],
-   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401922066"
-  },
   {
    "espn_event_id": "401905516",
    "tipoff_utc": "2027-01-02T17:00Z",
@@ -684,7 +621,9 @@
     "team": null,
     "espn_id": "2459"
    },
-   "tv": [],
+   "tv": [
+    "ESPN+"
+   ],
    "teams": [
     "Robert Morris"
    ],
@@ -1185,6 +1124,182 @@
     }
    ],
    "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401915700"
+  },
+  {
+   "espn_event_id": "401905521",
+   "tipoff_utc": "2027-01-05T00:00Z",
+   "neutral": false,
+   "home": {
+    "name": "FIU",
+    "team": "FIU",
+    "espn_id": "2229"
+   },
+   "away": {
+    "name": "Sam Houston",
+    "team": null,
+    "espn_id": "2534"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "FIU"
+   ],
+   "players": [
+    {
+     "id": "madussou-bamba",
+     "name": "Madussou Bamba",
+     "team": "FIU"
+    },
+    {
+     "id": "mariss-miekountima",
+     "name": "Mariss Miekountima",
+     "team": "FIU"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401905521"
+  },
+  {
+   "espn_event_id": "401905520",
+   "tipoff_utc": "2027-01-05T00:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Missouri State",
+    "team": null,
+    "espn_id": "2623"
+   },
+   "away": {
+    "name": "New Mexico State",
+    "team": "New Mexico State",
+    "espn_id": "166"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "New Mexico State"
+   ],
+   "players": [
+    {
+     "id": "fanta-keita",
+     "name": "Fanta Keita",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "aissatou-keita",
+     "name": "Aissatou Keita",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "aimee-michel",
+     "name": "Aimée Michel",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "eva-agba",
+     "name": "Eva Agba",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "imane-loubibet",
+     "name": "Imane Loubibet",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "lilyana-fontcha",
+     "name": "Lilyana Fontcha",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "talia-kavoka",
+     "name": "Talia Kavoka",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "justine-mouyokolo",
+     "name": "Justine Mouyokolo",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "eva-hamlil",
+     "name": "Eva Hamlil",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "julia-saillard",
+     "name": "Julia Saillard",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "sena-sert",
+     "name": "Sena Sert",
+     "team": "New Mexico State"
+    },
+    {
+     "id": "stacy-chovino",
+     "name": "Stacy Chovino",
+     "team": "New Mexico State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401905520"
+  },
+  {
+   "espn_event_id": "401905519",
+   "tipoff_utc": "2027-01-05T00:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Middle Tennessee",
+    "team": "Middle Tennessee",
+    "espn_id": "2393"
+   },
+   "away": {
+    "name": "Kennesaw State",
+    "team": null,
+    "espn_id": "338"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Middle Tennessee"
+   ],
+   "players": [
+    {
+     "id": "nora-ahamadi",
+     "name": "Nora Ahamadi",
+     "team": "Middle Tennessee"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401905519"
+  },
+  {
+   "espn_event_id": "401905518",
+   "tipoff_utc": "2027-01-05T00:30Z",
+   "neutral": false,
+   "home": {
+    "name": "Western Kentucky",
+    "team": null,
+    "espn_id": "98"
+   },
+   "away": {
+    "name": "Jacksonville State",
+    "team": "Jacksonville State",
+    "espn_id": "55"
+   },
+   "tv": [
+    "ESPN+"
+   ],
+   "teams": [
+    "Jacksonville State"
+   ],
+   "players": [
+    {
+     "id": "kayna-chnina",
+     "name": "Kayna Chnina",
+     "team": "Jacksonville State"
+    }
+   ],
+   "espn_url": "https://www.espn.com/womens-college-basketball/game/_/gameId/401905518"
   }
  ]
 }
